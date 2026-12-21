@@ -1,0 +1,9 @@
+@layer sections {
+  .s-legal { padding-top: var(--space-m); }
+  .legal { max-width: 70ch; }
+  .legal-title { margin-bottom: 1rem; font-size: var(--fs-3); letter-spacing: -.02em; }
+  .legal-intro { color: var(--c-soft); font-size: var(--fs-1); line-height: 1.5; }
+  .legal h2 { margin: 2.25rem 0 .6rem; font-size: var(--fs-1); }
+  .legal p { line-height: 1.65; }
+  .legal p + p { margin-top: .75rem; }
+}

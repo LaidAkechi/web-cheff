@@ -1,0 +1,124 @@
+@layer components {
+  .i { display: inline-block; flex: none; width: 1.25em; height: 1.25em; vertical-align: -.22em; }
+
+  /* Botones */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6em;
+    min-height: 3rem;
+    padding: .75rem 1.35rem;
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    font: 700 1rem/1.15 var(--ff-text);
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .25s var(--ease), box-shadow .25s, border-color .25s, background-color .25s;
+  }
+  .btn:active { transform: translateY(1px) scale(.99); }
+  .btn-primary {
+    background: var(--c-accent);
+    color: var(--c-accent-ink);
+    box-shadow: 0 12px 32px -14px color-mix(in oklab, var(--c-accent) 80%, transparent);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -14px color-mix(in oklab, var(--c-accent) 90%, transparent); }
+  .btn-ghost {
+    border-color: var(--c-control);
+    background: transparent;
+    color: var(--c-text);
+  }
+  .btn-ghost:hover { border-color: var(--c-accent); background: color-mix(in oklab, var(--c-accent) 10%, transparent); }
+  .btn-ghost .i:last-child { transition: translate .25s var(--ease); }
+  .btn-ghost:hover .i:last-child { translate: 3px 0; }
+  .btn-lg { min-height: 3.5rem; padding-inline: 1.7rem; font-size: 1.05rem; }
+  .btn-sm { min-height: 2.5rem; padding: .45rem 1rem; font-size: .9rem; }
+  .btn-block { width: 100%; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+  .cta-center { justify-content: center; }
+  .micro { margin-top: .8rem; color: var(--c-muted); font-size: var(--fs--1); }
+  .micro-center { text-align: center; }
+
+  .link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .45em;
+    color: var(--c-accent);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .link-arrow:hover { text-decoration: underline; }
+  .link-arrow .i:last-child { transition: translate .25s var(--ease); }
+  .link-arrow:hover .i:last-child { translate: 4px 0; }
+  .link-sub { color: var(--c-muted); font-size: .9rem; }
+  .link-sub:hover { color: var(--c-text); }
+
+  .round-btn {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--c-control);
+    border-radius: 50%;
+    background: var(--c-surface);
+    color: var(--c-text);
+    transition: border-color .2s, background-color .2s, opacity .2s;
+  }
+  .round-btn:hover:not([aria-disabled="true"]) { border-color: var(--c-accent); }
+  .round-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
+
+  /* Etiquetas */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: .38rem .6rem;
+    border-radius: 3px;
+    font: 700 .7rem/1 var(--ff-mono);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .badge-example {
+    background: var(--c-tape);
+    color: var(--c-tape-ink);
+    rotate: -1.5deg;
+    box-shadow: 0 2px 6px rgb(0 0 0 / .2);
+  }
+
+  /* Controles de formulario */
+  input[type="text"], input[type="number"], input[type="date"], select, textarea {
+    width: 100%;
+    min-height: 3rem;
+    padding: .6rem .9rem;
+    border: 1.5px solid var(--c-control);
+    border-radius: var(--radius);
+    background: var(--c-bg);
+    color: var(--c-text);
+    transition: border-color .2s;
+  }
+  input:hover, select:hover, textarea:hover { border-color: var(--c-text); }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { border-color: var(--c-accent-2); outline-offset: 1px; }
+  ::placeholder { color: var(--c-muted); opacity: 1; }
+
+  /* Chips (filtro de dieta) */
+  .chip-input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    min-height: 2.5rem;
+    padding: .45rem 1rem;
+    border: 1px solid var(--c-control);
+    border-radius: 999px;
+    font-size: .9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color .2s, color .2s, border-color .2s;
+  }
+  .chip .i { width: 1rem; height: 1rem; color: var(--c-olive); }
+  .chip:hover { border-color: var(--c-text); }
+  .chip-input:checked + .chip { background: var(--c-text); border-color: var(--c-text); color: var(--c-bg); }
+  .chip-input:checked + .chip .i { color: inherit; }
+  .chip-input:focus-visible + .chip { outline: 3px solid var(--c-accent-2); outline-offset: 2px; }
+}

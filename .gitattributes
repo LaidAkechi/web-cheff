@@ -1,0 +1,10 @@
+# LF everywhere so builds (content hashes) are identical on Windows and Linux.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.avif binary
+*.mp4 binary
+*.webm binary

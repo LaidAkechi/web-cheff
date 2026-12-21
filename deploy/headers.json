@@ -1,0 +1,45 @@
+{
+  "$comment": "Fuente única de cabeceras. De aquí salen: <meta http-equiv=Content-Security-Policy> en cada página (sin las directivas que no admite <meta>), dist/_headers (Cloudflare Pages / Netlify) y las cabeceras de scripts/serve.js. 'analytics' se añade solo si site.analytics.provider != none. No repitas una misma cabecera en dos reglas que casen con la misma ruta: Cloudflare/Netlify concatenan los valores. Las páginas HTML usan la caché por defecto del hosting (revalidación).",
+  "csp": {
+    "default-src": ["'none'"],
+    "script-src": ["'self'"],
+    "style-src": ["'self'"],
+    "img-src": ["'self'", "data:"],
+    "font-src": ["'self'"],
+    "media-src": ["'self'"],
+    "manifest-src": ["'self'"],
+    "connect-src": ["'none'"],
+    "frame-src": ["'none'"],
+    "form-action": ["'none'"],
+    "base-uri": ["'none'"],
+    "object-src": ["'none'"],
+    "frame-ancestors": ["'none'"]
+  },
+  "metaExclude": ["frame-ancestors", "report-uri", "report-to", "sandbox"],
+  "analytics": {
+    "plausible": { "src": "https://plausible.io/js/script.js", "directives": ["script-src", "connect-src"] },
+    "umami": { "src": "https://cloud.umami.is/script.js", "directives": ["script-src", "connect-src"] }
+  },
+  "rules": [
+    {
+      "path": "/*",
+      "headers": {
+        "Content-Security-Policy": "@csp",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "X-Frame-Options": "DENY",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+      }
+    },
+    {
+      "path": "/assets/*",
+      "headers": { "Cache-Control": "public, max-age=31536000, immutable" }
+    },
+    {
+      "path": "/media/*",
+      "headers": { "Cache-Control": "public, max-age=604800" }
+    }
+  ]
+}

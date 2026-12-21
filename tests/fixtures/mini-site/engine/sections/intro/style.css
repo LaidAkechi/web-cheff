@@ -1,0 +1,4 @@
+@layer sections {
+  .intro { padding: 2rem 1rem; background: var(--c-bg); color: var(--c-text); }
+  .intro .from { color: var(--c-accent); }
+}

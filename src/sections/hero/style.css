@@ -1,0 +1,149 @@
+@layer sections {
+  .s-hero {
+    display: grid;
+    align-items: end;
+    min-height: min(100svh, 64rem);
+    margin-top: calc(var(--header-h) * -1);
+    padding-block: calc(var(--header-h) + var(--space-m)) clamp(3rem, 2rem + 4vw, 6rem);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .hero-media { position: absolute; inset: 0; z-index: -2; }
+  .hero-media > * { width: 100%; height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; object-fit: cover; }
+  .hero-media .ph { place-content: start end; justify-items: end; padding: calc(var(--header-h) + 1.5rem) var(--gutter) 1.5rem; }
+  .hero-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(100deg, var(--c-bg) 8%, color-mix(in oklab, var(--c-bg) 72%, transparent) 48%, color-mix(in oklab, var(--c-bg) 20%, transparent)),
+      linear-gradient(to top, var(--c-bg) 2%, transparent 45%);
+  }
+
+  /* Brillo de brasa: tres focos radiales que respiran (solo CSS). */
+  .hero-ember { position: absolute; inset: 20% -15% -35%; z-index: -1; pointer-events: none; filter: blur(30px); }
+  .hero-ember span {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, color-mix(in oklab, var(--c-glow) 75%, transparent), transparent);
+    mix-blend-mode: screen;
+    opacity: .55;
+    animation: ember 9s ease-in-out infinite alternate;
+  }
+  .hero-ember span:nth-child(1) { left: 0; bottom: 0; width: 70vmax; height: 38vmax; }
+  .hero-ember span:nth-child(2) { left: 30%; bottom: -6%; width: 42vmax; height: 26vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--c-accent-2) 65%, transparent), transparent); animation-duration: 6.5s; animation-delay: -2s; }
+  .hero-ember span:nth-child(3) { right: 5%; bottom: 10%; width: 26vmax; height: 20vmax; animation-duration: 11s; animation-delay: -5s; }
+  [data-theme="light"] .hero-ember span { mix-blend-mode: multiply; opacity: .22; }
+  @keyframes ember {
+    0% { transform: translate3d(0, 0, 0) scale(1); opacity: .45; }
+    45% { opacity: .8; }
+    100% { transform: translate3d(5%, -7%, 0) scale(1.18); opacity: .55; }
+  }
+
+  .hero-grid { display: grid; gap: var(--space-m); align-items: end; }
+  .hero-copy { max-width: 62rem; }
+  .hero-kicker::before { display: none; }
+  .hero-title {
+    max-width: 13.5ch;
+    margin-block: .25rem 1.5rem;
+    font-size: clamp(2.65rem, 1.05rem + 7vw, 8.25rem);
+    font-weight: 500;
+    line-height: .96;
+    letter-spacing: -.025em;
+  }
+  .hero-title em {
+    display: inline;
+    padding-inline-end: .12em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    color: var(--c-accent);
+    background: linear-gradient(100deg, var(--c-accent) 15%, var(--c-accent-2) 45%, var(--c-accent) 75%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-lead { max-width: 36rem; color: var(--c-soft); font-size: var(--fs-1); line-height: 1.5; }
+  .hero-from {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem .6rem;
+    margin-top: 1.5rem;
+    color: var(--c-muted);
+    font-size: var(--fs--1);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .hero-from strong { color: var(--c-text); font: 400 var(--fs-3)/1 var(--ff-display); letter-spacing: -.02em; text-transform: none; }
+
+  /* Sello giratorio (decorativo, aria-hidden). */
+  .hero-seal { position: relative; display: grid; place-items: center; width: clamp(7rem, 4.5rem + 9vw, 12.5rem); aspect-ratio: 1; color: var(--c-accent-2); }
+  .seal { width: 100%; height: 100%; overflow: visible; }
+  .seal-ring { fill: none; stroke: currentColor; stroke-opacity: .4; stroke-width: 1; }
+  .seal-ring-in { stroke-dasharray: 2 5; }
+  .seal-text { fill: currentColor; font: 700 14px var(--ff-text); letter-spacing: .12em; text-transform: uppercase; }
+  .seal-spin { transform-origin: 100px 100px; animation: spin 30s linear infinite; }
+  .seal-core { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: .1rem; }
+  .seal-core .i { width: 2.4rem; height: 2.4rem; color: var(--c-accent); }
+  .seal-year { color: var(--c-muted); font: 700 .68rem/1 var(--ff-mono); letter-spacing: .1em; text-transform: uppercase; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  @media (min-width: 60em) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr) auto; }
+    .hero-seal { align-self: start; margin-bottom: 4rem; }
+  }
+  /* Pausa del vídeo de fondo (solo existe si hay vídeo real). */
+  .video-toggle {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 1rem;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--c-control);
+    border-radius: 50%;
+    background: color-mix(in oklab, var(--c-bg) 70%, transparent);
+    color: var(--c-text);
+  }
+  .video-toggle .i-play, .video-toggle[aria-pressed="true"] .i-pause { display: none; }
+  .video-toggle[aria-pressed="true"] .i-play { display: block; }
+
+  /* Campaña de temporada: una línea fina sobre el kicker. Nota de reseñas bajo los CTA. */
+  .hero-campaign { margin-bottom: 1rem; font-size: var(--fs--1); line-height: 1.35; }
+  .hero-campaign a {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .2rem .6rem;
+    padding: .4rem .85rem;
+    border: 1px solid color-mix(in oklab, var(--c-accent-2) 55%, transparent);
+    border-radius: 999px;
+    background: color-mix(in oklab, var(--c-bg) 70%, transparent);
+    color: var(--c-text);
+    text-decoration: none;
+  }
+  .hero-campaign strong { display: inline-flex; align-items: center; gap: .3rem; color: var(--c-accent-2); }
+  .hero-campaign .i { width: 1rem; height: 1rem; }
+  .hero-campaign a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+  .hero-rating { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin-top: .5rem; color: var(--c-muted); font-size: var(--fs--1); }
+  .hero-rating a { display: inline-flex; align-items: center; gap: .4rem; color: inherit; text-underline-offset: .2em; }
+  .hero-rating a:hover { color: var(--c-text); }
+  .hero-rating .i { width: 1.1rem; height: 1.1rem; color: var(--c-accent-2); fill: currentColor; }
+
+  @media (max-width: 39.99em) {
+    .hero-seal { display: none; }
+  }
+  @media (min-width: 40em) and (max-width: 59.99em) {
+    .hero-seal { position: absolute; top: calc(var(--header-h) + .5rem); right: var(--gutter); width: 6.25rem; opacity: .9; }
+    .seal-year { display: none; }
+    .hero-copy { padding-top: 5.5rem; }
+  }
+  @media (max-width: 59.99em) {
+    /* Placeholder en móvil: solo la cinta, arriba a la izquierda, en la franja libre junto al sello
+       (la pista sigue en el aria-label). z-index 1: por encima de la veladura, por debajo del texto. */
+    .hero-media .ph { z-index: 1; place-content: start start; justify-items: start; padding: calc(var(--header-h) + .75rem) calc(var(--gutter) + 7rem) 0 var(--gutter); }
+    .hero-media .ph::before, .hero-media .ph-hint { display: none; }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Mini Bakery — cours de pâtisserie privés à Londres",
+    "description": "Site de test du moteur : pâtisserie privée à domicile à Londres, deux menus, une courte FAQ et un bloc de contact WhatsApp.",
+    "serviceName": "Cours de pâtisserie privé à domicile"
+  },
+  "nav": {
+    "faq": "FAQ",
+    "contact": "Contact",
+    "skip": "Aller au contenu",
+    "theme": "Changer de thème"
+  },
+  "intro": {
+    "title": "Pain et gâteau à votre table",
+    "lead": "Un petit site qui prouve que le moteur ne dépend pas de Mazicheff."
+  },
+  "menus": {
+    "items": {
+      "bread": {
+        "name": "Cours de pain",
+        "tagline": "Les bases du levain."
+      },
+      "cake": {
+        "name": "Cours de gâteau",
+        "tagline": "Gâteaux à étages."
+      }
+    }
+  },
+  "zones": {
+    "centre": {
+      "name": "Centre de Londres"
+    },
+    "outer": {
+      "name": "Banlieue de Londres"
+    }
+  },
+  "about": {
+    "jobTitle": "Pâtissière privée",
+    "facts": [
+      "Zone : Londres",
+      "Prix : de 12 à 20 £ par personne ; minimum de 40 £ par réservation",
+      "Allergènes : 14 déclarés"
+    ]
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Combien coûte un cours de pâtisserie privé à Londres ?",
+        "a": "À partir de 12 £ par personne, minimum deux personnes."
+      },
+      {
+        "q": "Apportez-vous les ingrédients ?",
+        "a": "Oui, tout est inclus."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Réserver",
+    "cta": "Réserver sur WhatsApp",
+    "message": "Bonjour ! Je voudrais réserver un cours & un gâteau."
+  },
+  "media": {
+    "intro.photo": "Pain frais sur une planche en bois"
+  },
+  "client": {
+    "whatsapp": {
+      "default": "Bonjour !",
+      "menu": "Menu : {menu}",
+      "comanda": "Commande {ref}"
+    },
+    "open": "Ouvrir"
+  },
+  "landings": {
+    "downtown": {
+      "meta": {
+        "title": "Mini Bakery Centre — pâtisserie au centre de Londres",
+        "description": "Landing de test : cours de pâtisserie privés au centre de Londres, fusionnés sur le contenu de base sans changer les sections."
+      },
+      "intro": {
+        "title": "Cours de pâtisserie au centre"
+      },
+      "landing": {
+        "name": "Centre-ville"
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Cette page n’existe pas ou a changé d’adresse.",
+    "cta": "Retour à l’accueil"
+  },
+  "ui": {
+    "ph": {
+      "photo": "PHOTO",
+      "video": "VIDÉO",
+      "review": "AVIS",
+      "pending": "En attente"
+    }
+  },
+  "extras": {
+    "coffee": {
+      "name": "Café"
+    }
+  },
+  "legalPages": {
+    "legalNotice": {
+      "title": "Mentions légales",
+      "intro": "Ce site appartient à {owner} ({brand}), {address}.",
+      "meta": {
+        "title": "Mentions légales · Mini Bakery",
+        "description": "Mentions légales du site de test Mini Bakery : titulaire, adresse fiscale et coordonnées du site."
+      }
+    }
+  }
+}

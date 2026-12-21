@@ -1,0 +1,22 @@
+{
+  "name": "mazicheff-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generador estático multi-sitio (motor en src/, instancias en sites/<slug>/). Node 22, cero dependencias.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node --watch-path=src --watch-path=sites --watch-path=deploy scripts/dev.js",
+    "serve": "node scripts/serve.js",
+    "validate": "node scripts/validate.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "verify": "node scripts/validate.js && node scripts/build.js && node --test \"tests/**/*.test.js\"",
+    "new-site": "node scripts/new-site.js",
+    "new-locale": "node scripts/new-locale.js",
+    "fetch-fonts": "node scripts/fetch-fonts.js",
+    "clean": "node scripts/clean.js"
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "title": "Private chef in Barcelona, at your home or villa · Mazicheff",
+    "description": "Private chef in Barcelona for homes, villas and holiday rentals: market and fire-cooked menus from €65 pp, shopping, service and clean-up included.",
+    "serviceName": "Private chef at home"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home": "home",
+    "nav": {
+      "label": "Sections",
+      "open": "Open menu",
+      "close": "Close menu"
+    },
+    "lang": {
+      "label": "Language"
+    },
+    "theme": {
+      "light": "Light mode"
+    },
+    "cta": {
+      "book": "Book",
+      "bookLong": "Book a date on WhatsApp",
+      "calc": "Price my dinner",
+      "send": "Send my order on WhatsApp",
+      "micro": "{deposit} deposit · Free cancellation up to {days} days before"
+    },
+    "fab": "Message me",
+    "example": "SAMPLE",
+    "exampleData": "SAMPLE DATA",
+    "ph": {
+      "photo": "PHOTO",
+      "video": "VIDEO",
+      "review": "REVIEW",
+      "pending": "Pending"
+    },
+    "video": {
+      "pause": "Pause background video"
+    }
+  },
+  "nav": {
+    "occasions": "Occasions",
+    "menus": "Menus",
+    "journey": "The evening",
+    "configurator": "Your order",
+    "about": "The chef",
+    "reviews": "Reviews",
+    "gallery": "Gallery",
+    "area": "Areas",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Private chef at home · Barcelona",
+    "title": "Private chef in Barcelona. *Your home is the restaurant.*",
+    "lead": "Marcos Mazi cooks for homes, villas and companies, for groups of 2 to 16. Market produce, table service and a spotless kitchen when he leaves.",
+    "fromLabel": "From",
+    "fromUnit": "per guest · VAT included",
+    "rating": "{rating} · {count} reviews on {source}",
+    "seal": "Private chef · {city} · at your place · ",
+    "since": "since {year}"
+  },
+  "campaign": {
+    "text": "Christmas, New Year's Eve and Epiphany at home · 24, 25 and 31 December, 5 and 6 January",
+    "cta": "Check a date"
+  },
+  "proof": {
+    "title": "Why Mazicheff",
+    "items": [
+      "Shopping, service and clean-up included",
+      "Menus adapted to all 14 EU allergens",
+      "Prices include VAT",
+      "You deal directly with the chef, no agency"
+    ],
+    "stats": {
+      "years": "years cooking in private homes",
+      "dinners": "dinners served",
+      "allergens": "allergens managed",
+      "local": "locally sourced produce"
+    }
+  },
+  "occasions": {
+    "kicker": "Occasions",
+    "title": "What are we *celebrating?*",
+    "lead": "Pick your occasion and I'll suggest a menu and group size to start.",
+    "suggest": "Suggested: {menu} · {guests} guests",
+    "cta": "Ask on WhatsApp",
+    "ctaGift": "Gift it on WhatsApp",
+    "ctaCalc": "Price it",
+    "items": {
+      "romantic": {
+        "title": "A dinner for two you'll both remember",
+        "text": "An anniversary, a proposal or just because. Nine courses, candlelight and nobody rushing you."
+      },
+      "friends": {
+        "title": "Friends around the fire",
+        "text": "The terrace lit up, sharing plates in the middle and conversation that lingers long after dinner. You get to sit down too."
+      },
+      "family": {
+        "title": "The whole family at one table",
+        "text": "Birthdays, christenings or long Sunday lunches. A menu for every age, with allergies taken care of."
+      },
+      "corporate": {
+        "title": "Your team, no restaurant booking needed",
+        "text": "Client dinners or team celebrations at home, in the office or in a rented venue."
+      },
+      "villa": {
+        "title": "Your holiday villa or rental",
+        "text": "You're on the coast and don't feel like going out. I shop the local market and cook for your group in your kitchen."
+      },
+      "class": {
+        "title": "Learn the dish, then eat it",
+        "text": "A hands-on cooking class before dinner: you cook with me, then sit down and enjoy it."
+      },
+      "gift": {
+        "title": "Gift an evening",
+        "text": "A gift card for the menu of your choice. The recipient picks the date."
+      }
+    }
+  },
+  "menus": {
+    "kicker": "Menus",
+    "title": "Three menus and one *made for you*",
+    "lead": "Prices per guest, VAT included. Every menu adapts to allergies and diets.",
+    "filter": {
+      "label": "Filter by diet",
+      "all": "All",
+      "veg": "Vegetarian",
+      "vegan": "Vegan",
+      "gf": "Gluten-free"
+    },
+    "featured": "House favourite",
+    "courses": "{n} courses",
+    "dietLabel": "Diets",
+    "diet": {
+      "vegetarian": "Vegetarian",
+      "vegetarianOption": "Vegetarian option",
+      "veganOption": "Vegan option",
+      "glutenFreeOption": "Gluten-free option"
+    },
+    "perGuest": "per guest",
+    "withWine": "With wine pairing: +{amount} per guest",
+    "min": "Minimum {n} guests",
+    "cta": "I want this menu",
+    "fullMenu": "See the full menu",
+    "includesTitle": "Every menu includes",
+    "includes": [
+      "Same-day shopping at the market",
+      "Cooking in your kitchen, with my own equipment",
+      "Table service, course by course",
+      "A clean kitchen and rubbish taken out at the end"
+    ],
+    "allergens": "Information on the 14 EU allergens is available for every dish, in line with Regulation (EU) 1169/2011.",
+    "items": {
+      "mercado": {
+        "name": "Market Menu",
+        "tagline": "Whatever looked best at the market today, cooked in your home.",
+        "dishes": [
+          "Catalan country bread, hanging tomatoes and Arbequina olive oil",
+          "Chilled seasonal soup",
+          "Creamy rice of the day",
+          "Fish fresh from the fish market, baked a la llauna",
+          "Crema catalana, caramelised to order"
+        ]
+      },
+      "brasa": {
+        "name": "Fire Menu",
+        "tagline": "Live fire on your terrace: the charcoal does half the work.",
+        "dishes": [
+          "House gilda and vermouth",
+          "Chargrilled octopus with smoked potato",
+          "Vegetables roasted in the embers",
+          "Ibérico pork presa or whole fish over charcoal",
+          "Ember-baked potatoes with allioli",
+          "Grilled pineapple with vanilla ice cream"
+        ],
+        "note": "Needs a terrace, garden or barbecue. If there isn't one, I cook it on the plancha."
+      },
+      "autor": {
+        "name": "Signature Menu",
+        "tagline": "Nine courses for a night to remember.",
+        "dishes": [
+          "Olive, anchovy and guindilla pepper in one bite",
+          "Crisp coca flatbread with escalivada",
+          "Oyster with cava granita",
+          "Red prawn tartare with citrus",
+          "Slow-cooked egg with wild mushrooms",
+          "Market fish al pil-pil",
+          "Lamb royale with its own jus",
+          "Yoghurt and red berry pre-dessert",
+          "Chocolate, olive oil and salt"
+        ]
+      },
+      "medida": {
+        "name": "Bespoke Menu",
+        "tagline": "For villas, companies and celebrations: we design it together.",
+        "dishes": [
+          "Villas and holiday homes: dinners for your group during your stay",
+          "Companies: client or team dinners, invoiced",
+          "Celebrations and groups of more than 16, with a fixed quote on WhatsApp"
+        ]
+      }
+    },
+    "onRequest": "On request"
+  },
+  "journey": {
+    "kicker": "The evening",
+    "title": "From the market to the *last glass*",
+    "lead": "An evening with Mazicheff, hour by hour. You just enjoy it.",
+    "steps": [
+      {
+        "time": "18:30",
+        "title": "I arrive with the market",
+        "text": "Produce, equipment and charcoal if needed. All you do is show me the kitchen."
+      },
+      {
+        "time": "19:30",
+        "title": "Cocktail and first bite",
+        "text": "You welcome your guests, drink in hand, while the first bites come out."
+      },
+      {
+        "time": "20:30",
+        "title": "The main courses",
+        "text": "Table service at the pace of the conversation. I tell you what you're eating and where it comes from."
+      },
+      {
+        "time": "22:30",
+        "title": "No rush to leave the table",
+        "text": "Dessert and coffee. Meanwhile, I quietly clear up."
+      },
+      {
+        "time": "23:15",
+        "title": "A spotless kitchen",
+        "text": "Everything washed and the rubbish out. The night is still yours."
+      }
+    ]
+  },
+  "configurator": {
+    "kicker": "Your order",
+    "title": "Write your *order*",
+    "lead": "Choose a menu, number of guests and area to see the price of your evening instantly, VAT included. For more than {max} guests, we plan a bespoke event.",
+    "form": {
+      "menu": "Menu",
+      "guests": "Guests",
+      "less": "One fewer guest",
+      "more": "One more guest",
+      "guestsHint": "{min} to {max} guests online; for more, a bespoke event.",
+      "date": "Date",
+      "dateHint": "At least {days} days in advance.",
+      "zone": "Area",
+      "extras": "Extras",
+      "allergies": "Allergies or intolerances",
+      "allergiesPh": "E.g. gluten-free, one vegetarian…"
+    },
+    "zoneQuote": "on request",
+    "zoneFree": "no supplement",
+    "perGuestShort": "per guest",
+    "table": {
+      "caption": "Indicative total price in Barcelona city, VAT included",
+      "menu": "Menu",
+      "guests": "{n} guests",
+      "note": "* Includes the minimum per booking ({min}) or the menu's minimum number of guests. Message me and we'll fine-tune it."
+    },
+    "ticket": {
+      "title": "Order · estimate",
+      "noDate": "Date to be decided",
+      "total": "Total",
+      "note": "Indicative estimate, VAT included. Your final quote comes by WhatsApp.",
+      "thanks": "Thank you and enjoy your meal"
+    },
+    "terms": {
+      "deposit": "Deposit on confirmation",
+      "cancel": "Free cancellation up to",
+      "lead": "Minimum notice",
+      "minimum": "Minimum per booking",
+      "days": "{n} days",
+      "daysBefore": "{n} days before"
+    },
+    "privacyNote": "Sending opens WhatsApp (a Meta service) with your order. See how we handle your data in our",
+    "privacyLink": "privacy policy"
+  },
+  "extras": {
+    "wine": {
+      "name": "Wine pairing",
+      "text": "Four wines from small producers in Penedès and Priorat."
+    },
+    "cocktails": {
+      "name": "Welcome cocktail",
+      "text": "Vermouth or a signature cocktail to greet your guests."
+    },
+    "tableware": {
+      "name": "Tableware and linen",
+      "text": "Ceramics, glassware and linen. You don't need to provide a thing."
+    },
+    "waiter": {
+      "name": "Waiter",
+      "text": "Looks after the table and serves the wine. Recommended from 10 guests."
+    },
+    "class": {
+      "name": "Cooking class",
+      "text": "45 minutes cooking with me before dinner."
+    }
+  },
+  "zones": {
+    "bcn": {
+      "name": "Barcelona city",
+      "short": "Barcelona",
+      "places": "Ciutat Vella, Eixample, Gràcia, Sarrià-Sant Gervasi, Les Corts, Sant Martí and every other neighbourhood."
+    },
+    "metro": {
+      "name": "Greater Barcelona",
+      "short": "Greater Barcelona",
+      "places": "L'Hospitalet, Badalona, Sant Cugat, Esplugues, Castelldefels, El Prat and surrounding areas."
+    },
+    "coast": {
+      "name": "Maresme, Sitges and Garraf",
+      "short": "Maresme · Garraf",
+      "places": "Sitges, Vilanova i la Geltrú, Alella, El Masnou, Mataró, Arenys de Mar and the coast."
+    },
+    "other": {
+      "name": "Somewhere else",
+      "short": "Somewhere else",
+      "places": "Costa Brava, Penedès wine country, Montseny, Cerdanya… tell me where and we'll look into it."
+    }
+  },
+  "client": {
+    "comanda": {
+      "lineMenu": "{menu} × {guests}",
+      "lineMinimum": "Minimum adjustment ({min})",
+      "lineZone": "Travel · {zone}",
+      "quote": "on request",
+      "free": "included",
+      "perPerson": "{amount} per guest",
+      "custom": "Bespoke",
+      "customText": "More than {max} guests: a bespoke event, let's talk.",
+      "zoneShort": "travel",
+      "noDate": "Date to be decided",
+      "status": "Estimated total: {total}",
+      "warn": {
+        "minGuests": "This menu starts at {n} guests: the price is calculated for {n}.",
+        "waiter": "From {from} guests I recommend adding a waiter.",
+        "zoneQuote": "I'll confirm the travel supplement for this area on WhatsApp.",
+        "minimum": "The minimum per booking is {min} (excluding travel).",
+        "belowMin": "Calculated for the minimum number of guests.",
+        "leadTime": "I need at least {days} days' notice: please pick a later date."
+      },
+      "quoteMenu": "Bespoke menu: I'll send you a quote on WhatsApp."
+    },
+    "whatsapp": {
+      "default": "Hi {chef}, I'd like to book an evening with {brand}. Which dates do you have available?\n\nRef: {ref}",
+      "menu": "Hi {chef}, I'm interested in the {menu} for {guests} guests. Are you available?\n\nRef: {ref}",
+      "occasion": "Hi {chef}, I'm writing about “{occasion}”. I was thinking of the {menu} for {guests} guests. Which dates do you have?\n\nRef: {ref}",
+      "comanda": "Hi {chef}, here's my order:\n• Menu: {menu}\n• Guests: {guests}\n• Date: {date}\n• Area: {zone}\n• Extras: {extras}\n• Website estimate: {total} ({perPerson}/guest)\n• Allergies: {allergies}\n\nRef: {ref}",
+      "custom": "Hi {chef}, I'd like to plan a bespoke event for {guests} guests.\n• Date: {date}\n• Area: {zone}\n• Reference menu: {menu}\n• Allergies: {allergies}\n\nRef: {ref}",
+      "gift": "Hi {chef}, I'd like to gift an evening ({menu}) to someone special. How does the gift card work?\n\nRef: {ref}",
+      "campaign": "Hi {chef}, I'd like an evening at home over the holidays (Christmas, New Year's Eve or Epiphany). Which dates do you have available?\n\nRef: {ref}"
+    }
+  },
+  "about": {
+    "kicker": "The chef",
+    "title": "Marcos Mazi, *cooking with fire*",
+    "lead": "I swapped restaurant service for my clients' kitchens.",
+    "body": [
+      "I trained in kitchens in Barcelona and the Basque Country. Every morning I shop at the market and from small Maresme and Penedès producers, and I cook by one rule: great produce, well-handled fire, and don't spoil it."
+    ],
+    "credential": "Eight years in restaurant kitchens in Barcelona and San Sebastián, two of them at a Michelin-starred restaurant.",
+    "quote": "The best thing about cooking at home is that the table never has a closing time.",
+    "sign": "— Marcos",
+    "factsTitle": "Quick facts",
+    "facts": [
+      "Chef: Marcos Mazi, private chef in Barcelona, trained in kitchens in Barcelona and the Basque Country; modern Mediterranean and Catalan cooking",
+      "Area: Barcelona city (no supplement), Greater Barcelona (+€30), Maresme, Sitges and Garraf (+€60); other areas on request",
+      "Price: set menus at €65, €85 and €120 per guest, VAT included; bespoke menu on request; minimum €240 per booking",
+      "Guests: 2 to 16 (larger groups, bespoke event)",
+      "Included: market shopping, cooking in your home or villa, table service and clean-up",
+      "Allergies: menus adapted to all 14 EU allergens; vegetarian, vegan and gluten-free options",
+      "Languages: English, Spanish and Catalan",
+      "Booking: on WhatsApp, at least 3 days ahead, with a 30% deposit on confirmation"
+    ],
+    "bio": "Marcos Mazi is a private chef in Barcelona and the founder of Mazicheff. He trained in kitchens in Barcelona and the Basque Country, then left restaurant service to cook in homes, villas and offices for 2 to 16 guests. His cooking is modern Mediterranean and Catalan, with live fire and produce he buys each morning at the market and from small growers in the Maresme and Penedès.",
+    "jobTitle": "Private chef"
+  },
+  "reviews": {
+    "kicker": "Reviews",
+    "title": "What they say at the *table*",
+    "lead": "From people who have already dined with Mazicheff at home.",
+    "summary": "· {count} reviews on {source}",
+    "videoCaption": "Video review from a client (still to be filmed).",
+    "trackLabel": "Client reviews",
+    "exampleNote": "SAMPLE",
+    "prev": "Previous review",
+    "next": "Next review",
+    "seeAll": "See them all on {source}",
+    "write": "Leave a review",
+    "origin": "Reviews from {source}.",
+    "items": [
+      {
+        "text": "Our anniversary dinner was perfect, and the kitchen was cleaner than before.",
+        "meta": "Sample client · Anniversary · 2 guests"
+      },
+      {
+        "text": "The Fire Menu on the terrace was the heart of the party. We'll be back.",
+        "meta": "Sample client · Birthday · 8 guests"
+      },
+      {
+        "text": "He adapted the whole menu to a shellfish allergy and nobody noticed.",
+        "meta": "Sample client · Family dinner · 6 guests"
+      }
+    ]
+  },
+  "gallery": {
+    "kicker": "Gallery",
+    "title": "Fire, market and *table*",
+    "lead": "Real dishes, hands and tables from clients' homes. No stock photos."
+  },
+  "area": {
+    "kicker": "Service area",
+    "title": "Will you come to *my place?* Yes.",
+    "lead": "I cook in Barcelona and the surrounding area, including holiday homes on the coast. The travel supplement depends on the area and you see it before you book.",
+    "fee": {
+      "free": "No supplement",
+      "plus": "+{amount}",
+      "quote": "On request"
+    },
+    "maps": "Open the area in Google Maps",
+    "sea": "Mediterranean Sea"
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "What everyone *asks*",
+    "more": "Can't find your question? Ask me directly: I answer every message myself.",
+    "ask": "Ask on WhatsApp",
+    "items": [
+      {
+        "q": "How much does a private chef in Barcelona cost?",
+        "a": "Between €65 and €120 per guest depending on the menu, VAT included, with a minimum of €240 per booking. The bespoke menu is quoted with you. There's no travel supplement in Barcelona city."
+      },
+      {
+        "q": "What does the price include?",
+        "a": "Market shopping, cooking in your home, table service and a clean kitchen at the end. Wine pairing, welcome cocktail, tableware, waiter and cooking class are optional extras."
+      },
+      {
+        "q": "Can you adapt the menu to allergies, intolerances or diets?",
+        "a": "Yes. Every menu adapts to the 14 EU allergens, with vegetarian, vegan and gluten-free options. Tell me when you book and I plan for it from the shopping onwards. Allergen information for each dish is available on request."
+      },
+      {
+        "q": "Which areas do you cover?",
+        "a": "Barcelona city with no supplement, Greater Barcelona +€30, and the Maresme, Sitges and Garraf coast +€60. Costa Brava, Penedès and other areas on request."
+      },
+      {
+        "q": "How do I book, pay and cancel?",
+        "a": "On WhatsApp, at least 3 days ahead. A 30% deposit secures the date and the rest is paid on the day. Cancellation is free up to 7 days before, with the deposit refunded."
+      },
+      {
+        "q": "How many guests can you cook for?",
+        "a": "From 2 to 16 guests with the menus on this site; larger groups get a bespoke menu. From 10 guests I recommend adding a waiter."
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Shall we talk about your *date?*",
+    "lead": "Tell me what you're celebrating, how many of you there are and where. I'll reply personally on WhatsApp.",
+    "gift": {
+      "title": "Gift an evening",
+      "text": "A gift card for the menu of your choice. The recipient picks the date.",
+      "cta": "Gift it on WhatsApp"
+    },
+    "email": "Email",
+    "phone": "Phone",
+    "hoursTitle": "Response hours",
+    "hours": "Every day, 10:00 to 23:00",
+    "follow": "Follow me"
+  },
+  "footer": {
+    "tagline": "Fine dining, lit up in your home.",
+    "demo": "Demo website · example data",
+    "napTitle": "Contact",
+    "hours": "I reply every day from 10:00 to 23:00",
+    "socialTitle": "Social",
+    "langTitle": "Languages",
+    "legalTitle": "Legal",
+    "legal": {
+      "legalNotice": "Legal notice",
+      "privacy": "Privacy",
+      "cookies": "Cookies"
+    },
+    "noCookies": "This website uses no cookies.",
+    "landingsTitle": "Areas and events"
+  },
+  "notFound": {
+    "title": "This table doesn't exist",
+    "text": "The page you're looking for lost its booking. Head back home and I'll show you the menus.",
+    "cta": "Back to home"
+  },
+  "media": {
+    "hero": "Silent looping video: glowing embers, hands plating and a candlelit table. 8–12 s",
+    "about.portrait": "Portrait of Marcos in a client's kitchen, warm side light, looking at the camera",
+    "about.detail": "Detail: hands holding market produce (tomatoes, herbs, olive oil)",
+    "menu.mercado": "Market Menu: creamy rice on the table, overhead shot, candlelight",
+    "menu.brasa": "Fire Menu: whole fish over the embers, smoke and a terrace at sunset",
+    "menu.autor": "Signature Menu: plated red prawn tartare, dark background",
+    "gallery.1": "Vertical: the chef's hands on a chopping board, knife and herbs",
+    "gallery.2": "Horizontal video: charcoal flame and grill, slow motion",
+    "gallery.3": "Finished dish, overhead shot",
+    "gallery.4": "Wine glass and candlelight on the table",
+    "gallery.5": "Wide shot: long table with guests laughing after dinner",
+    "gallery.6": "Vertical: market produce in wooden crates",
+    "gallery.7": "Dessert detail with a blowtorch",
+    "reviews.video": "Vertical video review from a real client, 20–30 s, with subtitles",
+    "contact.bg": "Ambient video: candlelit after-dinner table, out of focus",
+    "menu.medida": "Bespoke Menu: a notebook with the menu proposal, a pencil and a glass of wine"
+  },
+  "landings": {
+    "sitges": {
+      "landing": {
+        "name": "Sitges and Garraf"
+      },
+      "meta": {
+        "title": "Private chef in Sitges for villas and homes · Mazicheff",
+        "description": "Private chef in Sitges, Vilanova and the Garraf coast: market or fire-cooked dinner at your villa or holiday home from €65 pp, clean-up included."
+      },
+      "hero": {
+        "kicker": "Private chef at home · Sitges and Garraf",
+        "title": "Private chef in Sitges. *Tonight, dinner is on your terrace.*",
+        "lead": "At your holiday villa or home in Sitges, Vilanova or Sant Pere de Ribes: a market dinner, table service and a spotless kitchen at the end. Travel from Barcelona: +€60.",
+        "seal": "Private chef · Sitges · at your place · "
+      }
+    },
+    "maresme": {
+      "landing": {
+        "name": "Maresme coast"
+      },
+      "meta": {
+        "title": "Private chef on the Maresme coast · Mazicheff",
+        "description": "Private chef at home in Alella, El Masnou, Mataró and along the Maresme coast: garden, seafood and fire menus from €65 pp, service and clean-up included."
+      },
+      "hero": {
+        "kicker": "Private chef at home · Maresme coast",
+        "title": "Private chef on the Maresme coast: *garden and sea, served at your table.*",
+        "lead": "I cook in your home or holiday rental with local produce, from Alella to Arenys de Mar, via El Masnou and Mataró. Table service and a clean kitchen when I leave. Travel: +€60.",
+        "seal": "Private chef · Maresme · at your place · "
+      }
+    },
+    "empresas": {
+      "landing": {
+        "name": "Corporate events"
+      },
+      "meta": {
+        "title": "Private chef for corporate events in Barcelona · Mazicheff",
+        "description": "Corporate and client dinners in Barcelona: a private chef at your office, home or rented venue. 2 to 16 guests, VAT included, with a proper invoice."
+      },
+      "hero": {
+        "kicker": "Corporate events · Barcelona",
+        "title": "A private chef for your company event, *no restaurant booking needed.*",
+        "lead": "Client dinners or team celebrations in Barcelona, with a bespoke menu. At your office, at home or in a rented venue, with an invoice."
+      }
+    }
+  },
+  "legalPages": {
+    "legalNotice": {
+      "meta": {
+        "title": "Legal notice · Mazicheff",
+        "description": "Mazicheff legal notice: owner, tax ID, address and contact details, terms of use, intellectual property and allergen information (Spanish LSSI-CE)."
+      },
+      "title": "Legal notice",
+      "intro": "Template for guidance only (SAMPLE): review it with your legal adviser before publishing. Information required by article 10 of Spanish Law 34/2002 on information society services (LSSI-CE). Last updated: {updated}.",
+      "blocks": [
+        {
+          "h": "Website owner",
+          "p": [
+            "The website {site} is owned by {owner}, tax ID (NIF) {taxId}, with registered address at {address}.",
+            "Contact email: {email}."
+          ]
+        },
+        {
+          "h": "Business activity",
+          "p": [
+            "Under the {brand} brand, the owner provides private chef services at the client's home or venue, including food shopping, table service and clean-up.",
+            "Published prices include VAT and are for guidance. The final quote is confirmed in writing before booking."
+          ]
+        },
+        {
+          "h": "Terms of use",
+          "p": [
+            "Access to this website is free and needs no registration. By using it you accept this legal notice and agree to use it lawfully, without harming its operation or content.",
+            "The configurator estimate is not a binding offer: a booking is only made once the owner confirms date, menu and price and the deposit is paid."
+          ]
+        },
+        {
+          "h": "Intellectual and industrial property",
+          "p": [
+            "The texts, photos, videos, design and the {brand} brand belong to the owner or are used under licence. They may not be reproduced, distributed or altered without express permission, except for personal, private use."
+          ]
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "The owner takes care that the information is accurate and up to date, but cannot guarantee it is error-free or that the website is always available.",
+            "The owner is not liable for damage caused by misuse, nor for the content of linked third-party services (WhatsApp, social networks, Google Maps), which have their own terms."
+          ]
+        },
+        {
+          "h": "Allergen information",
+          "p": [
+            "Under Regulation (EU) 1169/2011 and Spanish Royal Decree 126/2015, information on the 14 mandatory allergens in each dish is available on request, before booking and on the day of service. Please tell us about any allergies or intolerances when you book."
+          ]
+        },
+        {
+          "h": "Governing law and jurisdiction",
+          "p": [
+            "This legal notice is governed by Spanish law. Any dispute will be heard by the courts that have jurisdiction under the law; if you are a consumer, those of your place of residence."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Privacy policy · Mazicheff",
+        "description": "How Mazicheff handles your data when you book via WhatsApp, email or phone: purposes, legal basis, retention and your rights (GDPR and Spanish LOPDGDD)."
+      },
+      "title": "Privacy policy",
+      "intro": "Template for guidance only (SAMPLE): review it with your legal adviser before publishing. This explains how we process your personal data under Regulation (EU) 2016/679 (GDPR) and Spanish Organic Law 3/2018 (LOPDGDD). Last updated: {updated}.",
+      "blocks": [
+        {
+          "h": "Data controller",
+          "p": [
+            "{owner}, tax ID (NIF) {taxId}, {address}. For any privacy matter: {email}."
+          ]
+        },
+        {
+          "h": "What data we process",
+          "p": [
+            "This website has no forms that send data to our server. We only process the data you send us by WhatsApp, email or phone: name, phone or email, date and place of the service, number of guests, chosen menu and extras, and anything else you decide to tell us.",
+            "Allergies, intolerances or dietary needs are health data (a special category). We only process them with your explicit consent (art. 9.2.a GDPR), which you give by sharing them with us for this purpose, and only to prepare your menu safely.",
+            "Our hosting provider may log technical access data (IP address, date and page visited) for security purposes."
+          ]
+        },
+        {
+          "h": "Why we use it",
+          "p": [
+            "To answer your enquiries and send you availability and a quote; to manage the booking, deposit, service and invoice; to adapt the menu to your allergies or diet; and to meet our legal obligations.",
+            "We do not send advertising or share your data for marketing purposes."
+          ]
+        },
+        {
+          "h": "Legal basis",
+          "p": [
+            "Steps taken at your request before entering into a contract, and performance of the service contract (art. 6.1.b GDPR): enquiries, quote and booking.",
+            "Explicit consent (arts. 6.1.a and 9.2.a GDPR): health data about allergies or intolerances. You can withdraw it at any time without affecting earlier processing; without it we cannot guarantee an adapted menu.",
+            "Legal obligation (art. 6.1.c GDPR): invoicing and accounting. Legitimate interest (art. 6.1.f GDPR): website security."
+          ]
+        },
+        {
+          "h": "How long we keep it",
+          "p": [
+            "Enquiries that don't lead to a booking: up to 12 months after the last contact. Client data: for as long as the relationship lasts and then for the legal retention periods (for example, 6 years for invoices and accounting records).",
+            "Allergy data: until the day of the service and at most 3 months afterwards, unless you ask us to keep it for future bookings."
+          ]
+        },
+        {
+          "h": "Recipients and international transfers",
+          "p": [
+            "We do not sell or share your data. Only the following have access to it:",
+            "WhatsApp (Meta Platforms Ireland Ltd.), if you contact us on that channel. Meta acts as a third party under its own privacy policy and may transfer data outside the European Economic Area (for example, to the US) with appropriate safeguards: the EU-US Data Privacy Framework and the European Commission's standard contractual clauses.",
+            "Our web hosting and email providers, as processors under contract (art. 28 GDPR), and our tax adviser or public authorities when required by law."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can exercise your rights of access, rectification, erasure, objection, restriction of processing and portability, and withdraw your consent at any time, by writing to {email}. If needed, we will ask you to prove your identity. We reply within one month."
+          ]
+        },
+        {
+          "h": "Complaints to the AEPD",
+          "p": [
+            "If you think we have not handled your data properly, you can lodge a complaint with the Spanish Data Protection Agency (aepd.es). We would appreciate it if you contacted us first so we can try to sort it out."
+          ]
+        },
+        {
+          "h": "Automated decisions",
+          "p": [
+            "We make no automated decisions and do no profiling. The configurator calculates a price estimate in your browser; nothing is stored or sent anywhere until you choose to send it on WhatsApp."
+          ]
+        },
+        {
+          "h": "Minors",
+          "p": [
+            "Our services are booked by adults. If you are under 14, please do not send us personal data without the consent of your parents or guardians (art. 7 LOPDGDD). If we find data from a minor without that consent, we will delete it."
+          ]
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "We may update this policy to reflect changes in the law or in our service. The date of the latest version is shown at the top."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Cookie policy · Mazicheff",
+        "description": "Mazicheff uses no cookies: no analytics, no third parties. We only store your light or dark theme preference in your browser, and explain how to clear it."
+      },
+      "title": "Cookie policy",
+      "intro": "Template for guidance only (SAMPLE): review it with your legal adviser before publishing. In short: this website uses no cookies. Last updated: {updated}.",
+      "blocks": [
+        {
+          "h": "Does this website use cookies?",
+          "p": [
+            "No. {site} sets no first-party or third-party cookies: no analytics, advertising or social media cookies. That's why you won't see a cookie banner."
+          ]
+        },
+        {
+          "h": "What we store in your browser",
+          "p": [
+            "Just one thing: if you switch between light and dark mode, we save that preference in your browser's local storage (localStorage) so it is remembered on your next visit.",
+            "It is technical data that does not identify you, is never sent to a server and is only saved when you ask for it. It is therefore exempt from consent (art. 22.2 LSSI-CE)."
+          ]
+        },
+        {
+          "h": "No analytics or third-party services",
+          "p": [
+            "We use no analytics tools, tracking pixels or embedded third-party content. Fonts are served from our own server, so your browser does not connect to external services when the site loads."
+          ]
+        },
+        {
+          "h": "External links",
+          "p": [
+            "WhatsApp buttons and links to social networks or Google Maps take you to third-party services. Once you open them, their own privacy and cookie policies apply."
+          ]
+        },
+        {
+          "h": "How to clear the saved preference",
+          "p": [
+            "You can delete it at any time by clearing this site's data in your browser settings (usually under Privacy › Clear browsing data › Cookies and other site data). The website will keep working with the default theme."
+          ]
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "If we ever add cookies that need your consent, such as analytics, we will update this policy and ask for your permission before setting them."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Mini Bakery — private baking classes in London",
+    "description": "Fixture site for the engine tests: private baking at home in London, two menus, a short FAQ and a contact block with WhatsApp.",
+    "serviceName": "Private baking class at home"
+  },
+  "nav": {
+    "faq": "FAQ",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "theme": "Toggle theme"
+  },
+  "intro": {
+    "title": "Bread & cake at your table",
+    "lead": "A tiny site that proves the engine does not depend on Mazicheff."
+  },
+  "menus": {
+    "items": {
+      "bread": {
+        "name": "Bread class",
+        "tagline": "Sourdough basics."
+      },
+      "cake": {
+        "name": "Cake class",
+        "tagline": "Layer cakes."
+      }
+    }
+  },
+  "zones": {
+    "centre": {
+      "name": "Central London"
+    },
+    "outer": {
+      "name": "Outer London"
+    }
+  },
+  "about": {
+    "jobTitle": "Private baker",
+    "facts": [
+      "Area: London",
+      "Price: from £12 to £20 per guest; minimum per booking £40",
+      "Allergens: 14 declared"
+    ]
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "How much does a private baking class cost in London?",
+        "a": "From £12 per guest, minimum two guests."
+      },
+      {
+        "q": "Do you bring the ingredients?",
+        "a": "Yes, everything is included."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Book",
+    "cta": "Book on WhatsApp",
+    "message": "Hi! I'd like to book a class & a cake."
+  },
+  "media": {
+    "intro.photo": "Fresh loaf on a wooden board"
+  },
+  "client": {
+    "whatsapp": {
+      "default": "Hi!",
+      "menu": "Menu: {menu}",
+      "comanda": "Order {ref}"
+    },
+    "open": "Open"
+  },
+  "landings": {
+    "downtown": {
+      "meta": {
+        "title": "Mini Bakery Downtown — baking classes in central London",
+        "description": "Landing fixture: private baking classes in central London, merged over the base content so sections stay unchanged."
+      },
+      "intro": {
+        "title": "Baking classes downtown"
+      },
+      "landing": {
+        "name": "Downtown"
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or has moved.",
+    "cta": "Back to home"
+  },
+  "ui": {
+    "ph": {
+      "photo": "PHOTO",
+      "video": "VIDEO",
+      "review": "REVIEW",
+      "pending": "Pending"
+    }
+  },
+  "extras": {
+    "coffee": {
+      "name": "Coffee"
+    }
+  },
+  "legalPages": {
+    "legalNotice": {
+      "title": "Legal notice",
+      "intro": "This website belongs to {owner} ({brand}), {address}.",
+      "meta": {
+        "title": "Legal notice · Mini Bakery",
+        "description": "Legal notice of the Mini Bakery fixture: owner, fiscal address and contact details of the website."
+      }
+    }
+  }
+}

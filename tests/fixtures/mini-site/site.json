@@ -1,0 +1,64 @@
+{
+  "$comment": "Fixture del motor: 2 idiomas, 3 secciones, motor propio en ./engine. Demuestra que src/core no depende de Mazicheff.",
+  "demo": true,
+  "verified": false,
+  "engine": "engine",
+
+  "site": {
+    "brand": "Mini Bakery",
+    "chefName": "Ada Baker",
+    "url": "https://mini.example",
+    "defaultLocale": "en",
+    "locales": ["en", "fr"],
+    "localeNames": { "en": "English", "fr": "Français" },
+    "leadTimeDays": 1
+  },
+
+  "contact": {
+    "whatsapp": "441234567890",
+    "phone": "+44 1234 567890",
+    "email": "hello@mini.example",
+    "address": { "street": "Fixture Street 99", "showStreet": false, "postalCode": "N1 1AA", "locality": "London", "region": "England", "country": "GB" },
+    "geo": { "lat": 51.5, "lng": -0.12 },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=London",
+    "openingHours": ["Mo-Fr 09:00-18:00"]
+  },
+
+  "social": [{ "network": "instagram", "url": "https://instagram.com/minibakery" }],
+
+  "theme": {
+    "defaultMode": "light",
+    "tokens": {
+      "light": { "--c-bg": "#FFFFFF", "--c-text": "#111111", "--c-accent": "#0B5FFF" },
+      "dark": { "--c-bg": "#111111", "--c-text": "#FFFFFF", "--c-accent": "#7FA8FF" }
+    }
+  },
+
+  "seo": { "ogImage": "", "aiCrawlers": "block", "includeRatingSchema": false },
+  "analytics": { "provider": "none" },
+
+  "legalEntity": { "name": "Ada Baker", "taxId": "GB123456789", "address": "Fiscal Road 1, London N1 1AB", "email": "legal@mini.example" },
+  "pages": [{ "slug": "legal", "type": "legal", "key": "legalNotice" }],
+
+  "landings": [{ "slug": "downtown", "zone": "centre", "sections": ["intro", "faq"] }],
+
+  "budgets": { "htmlKb": 20, "cssKb": 5, "jsKb": 5, "fontsKb": 150 },
+
+  "sections": [
+    { "id": "intro", "enabled": true },
+    { "id": "faq", "enabled": true, "nav": true },
+    { "id": "contact", "enabled": true, "nav": true }
+  ],
+
+  "media": {
+    "intro.photo": { "type": "photo", "src": "", "ratio": "4/3", "focal": "center" }
+  },
+
+  "menus": [
+    { "id": "bread", "pricePerGuest": 12, "minGuests": 2, "courses": 2 },
+    { "id": "cake", "pricePerGuest": 20, "minGuests": 4, "courses": 3 }
+  ],
+  "extras": [{ "id": "coffee", "pricePerGuest": 3 }],
+  "zones": [{ "id": "centre", "fee": 0, "areaServed": ["Islington", "Camden"] }, { "id": "outer", "fee": null }],
+  "pricing": { "currency": "GBP", "minGuests": 2, "quoteMaxGuests": 10, "defaultGuests": 4, "defaultMenu": "bread", "minimumSpend": 40, "vatIncluded": true }
+}

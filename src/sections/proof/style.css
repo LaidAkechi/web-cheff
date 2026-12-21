@@ -1,0 +1,26 @@
+@layer sections {
+  .s-proof {
+    padding-block: clamp(1.25rem, 1rem + 1vw, 2rem);
+    border-block: 1px solid var(--c-line);
+    background: var(--c-surface);
+  }
+  .proof-list { display: grid; gap: .75rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .proof-list li { display: flex; align-items: flex-start; gap: .6rem; font-size: .95rem; font-weight: 700; }
+  .proof-list .i { margin-top: .1rem; color: var(--c-olive); }
+  .stats-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2rem;
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed var(--c-line-strong);
+  }
+  .stats { flex: 1 1 32rem; display: grid; gap: 1rem 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat { display: flex; flex-direction: column-reverse; }
+  .stat dd { color: var(--c-accent-2); font: 400 var(--fs-3)/1 var(--ff-display); letter-spacing: -.02em; }
+  .stat dt { color: var(--c-muted); font-size: var(--fs--1); }
+  @media (min-width: 48em) {
+    .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+}

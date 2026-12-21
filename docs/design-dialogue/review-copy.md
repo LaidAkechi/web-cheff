@@ -1,0 +1,15 @@
+# Revisión de copy (corrector de estilo) — problemas que dependen del código
+
+Revisado el texto visible de `dist/` (22 páginas, es/ca/en) tras `npm run build`. No quedan `*`, `{}`, `⟦`, `undefined`, `NaN`, dobles espacios ni « ,» / « .» de origen en el contenido. Los `*` que aparecen junto a «240 €*» o «340 €*» son llamadas de nota intencionadas de la tabla de precios.
+
+Lo siguiente no se arregla desde `content/*.json`:
+
+1. **Claves técnicas visibles en los placeholders**: `src/core/media.js:24` pinta `<code class="ph-key">menu.mercado</code>` (también `hero`, `contact.bg`, `reviews.video`…), y `src/styles/07-media.css:64` lo muestra con opacidad .7. El visitante ve claves internas. Propuesta: mostrarlo solo en `dev` o con `vh`.
+2. **A la nota de privacidad del configurador le falta el punto final**: `src/sections/configurator/index.js:128` añade el enlace detrás de `privacyNote` sin puntuación de cierre, así que se lee «…tus datos en la política de privacidad» sin punto. Propuesta: añadir `.` tras `</a>`.
+3. **Porcentaje sin espacio en es/ca**: `src/sections/proof/index.js:17` y `src/sections/about/index.js:20` concatenan `s.suffix` («%», de `site.json`) sin espacio, y sale «90%». La RAE y el IEC piden «90 %» (con espacio duro). En inglés «90%» es correcto. Propuesta: usar `Intl.NumberFormat(locale, { style: 'percent' })` o meter un espacio fino o duro en es/ca.
+4. **La región no está traducida en el pie**: el pie (NAP) muestra `contact.address.region` de `site.json` («Catalunya») en las tres lenguas. En es debería ser «Cataluña» y en en «Catalonia». Propuesta: permitir `region` por idioma, o tomarla de `content`.
+5. **Texto pegado en el resumen de reseñas**: `src/sections/reviews/index.js:21` coloca `<strong>4,9</strong><span>· 127 reseñas…</span>` sin espacio en el marcado. Se ve bien gracias al `gap` de flex, pero el lector de pantalla y el copiar/pegar dan «4,9· 127». Pasa lo mismo en la tarjeta de menú (`src/sections/menus/index.js:53`): «65 €por persona». Propuesta: un espacio de texto entre los elementos.
+6. **El separador de miles cambia según el idioma** (informativo): `Intl` es-ES da «1020 €» y ca-ES da «1.020 €» en la tabla. Las dos formas son normativas (la RAE no agrupa los números de 4 cifras), pero en la misma tabla parece incoherente. Si se quiere uniformar, hay que hacerlo en `ctx.money` (`useGrouping`).
+7. **Sello del hero en las landings** (informativo): `hero.seal` recibe `{city}` = «Barcelona» también en Sitges y Maresme. Si se quiere la zona de la landing, hay que pasarla en `src/sections/hero`.
+
+Cambios de contenido hechos (resumen): tuteo, vocativos y concordancia (chef hombre: «yo mismo»); en es se quitaron los anglicismos «ticket» y «email» y se puso «a petición» en lugar de «bajo petición»; «Videorreseña»/«Videoressenya»; cita legal completa de la LSSI-CE; marcas de demo unificadas en EJEMPLO / EXEMPLE / SAMPLE; precios «por persona» en lugar de «/ persona»; comillas tipográficas “” en en; títulos meta en inglés en *sentence case*; meta.description de la landing de empresas (es) bajada de 156 a 154 caracteres.

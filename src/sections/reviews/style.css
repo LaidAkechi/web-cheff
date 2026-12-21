@@ -1,0 +1,58 @@
+@layer sections {
+  .rv-summary { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; margin: calc(var(--space-m) * -.5) 0 1.25rem; color: var(--c-muted); }
+  .rv-summary .i { width: 1.5rem; height: 1.5rem; color: var(--c-accent-2); fill: currentColor; }
+  .rv-summary strong { color: var(--c-text); font: 400 var(--fs-2)/1 var(--ff-display); }
+  .rv-layout { display: grid; gap: 1.5rem; }
+  .rv-video { display: grid; gap: .5rem; align-content: start; justify-self: center; width: min(100%, 14rem); margin: 0; }
+  .rv-video figcaption { color: var(--c-muted); font-size: .8rem; }
+  @media (max-width: 59.99em) { .rv-video { order: 2; width: min(100%, 11rem); } }
+  .rv-carousel { display: grid; gap: 1rem; align-content: start; min-width: 0; }
+  .rv-track {
+    display: grid;
+    grid-auto-columns: min(86%, 23rem);
+    grid-auto-flow: column;
+    gap: 1rem;
+    padding: .25rem .25rem 1rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: var(--c-line-strong) transparent;
+    scrollbar-width: thin;
+  }
+  .rv-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    padding: 1.25rem;
+    border: 1px solid var(--c-line);
+    border-radius: var(--radius-lg);
+    background: var(--c-surface);
+    scroll-snap-align: start;
+  }
+  .rv-card[data-placeholder] { border-style: dashed; border-color: var(--c-line-strong); }
+  .rv-tape {
+    align-self: flex-start;
+    padding: .35rem .6rem;
+    background: var(--c-tape);
+    color: var(--c-tape-ink);
+    font: 600 .68rem/1.35 var(--ff-mono);
+    rotate: -1.5deg;
+    box-shadow: 0 2px 6px rgb(0 0 0 / .2);
+  }
+  .rv-text { flex: 1; margin: 0; }
+  .rv-text p { font: 400 1.08rem/1.45 var(--ff-display); }
+  .rv-text p::before { content: "“"; display: block; height: .55em; color: var(--c-accent); font-size: 3em; line-height: 1; }
+  .rv-meta { color: var(--c-muted); font: .78rem/1.4 var(--ff-mono); }
+  .rv-nav { display: flex; justify-content: flex-end; gap: .5rem; }
+  .rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.25rem; }
+  .rv-origin { color: var(--c-muted); font-size: .82rem; }
+  /* Escritorio: vídeo estrecho + las 3 reseñas a la vez (sin carrusel); la altura la marca el vídeo. */
+  @media (min-width: 56em) {
+    .rv-layout { grid-template-columns: minmax(11rem, 13rem) minmax(0, 1fr); align-items: stretch; }
+    .rv-video { width: 100%; }
+    .rv-carousel { align-content: stretch; }
+    .rv-track { grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); padding: 0; overflow: visible; }
+    .rv-nav { display: none; }
+  }
+}

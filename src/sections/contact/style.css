@@ -1,0 +1,46 @@
+@layer sections {
+  .s-contact { overflow: hidden; isolation: isolate; }
+  .ct-bg { position: absolute; inset: 0; z-index: -1; opacity: .4; }
+  .ct-bg > * { width: 100%; height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; object-fit: cover; }
+  .ct-bg .ph { place-content: start end; justify-items: end; padding: 1rem var(--gutter); }
+  .ct-bg .ph-hint { display: none; }
+  .ct-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(60% 55% at 50% 100%, color-mix(in oklab, var(--c-glow) 30%, transparent), transparent 70%),
+      linear-gradient(var(--c-bg), color-mix(in oklab, var(--c-bg) 55%, transparent) 35%, color-mix(in oklab, var(--c-bg) 55%, transparent) 65%, var(--c-bg));
+  }
+  .ct-inner { display: grid; justify-items: center; }
+  .s-contact .s-head { margin-bottom: 0; }
+  .s-contact .s-title { font-size: var(--fs-4); letter-spacing: -.035em; }
+  .ct-cards { display: grid; gap: 1rem; width: 100%; max-width: 60rem; margin-top: var(--space-m); grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+  .ct-gift {
+    display: grid;
+    justify-items: start;
+    gap: .65rem;
+    padding: clamp(1.25rem, 1rem + 1vw, 2rem);
+    border: 1px solid color-mix(in oklab, var(--c-accent) 45%, transparent);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, color-mix(in oklab, var(--c-accent) 20%, var(--c-surface)), var(--c-surface) 70%);
+  }
+  .ct-gift h3 { font-size: var(--fs-2); }
+  .ct-gift p { color: var(--c-soft); }
+  .ct-ways {
+    display: grid;
+    align-content: center;
+    gap: 1.1rem;
+    padding: clamp(1.25rem, 1rem + 1vw, 2rem);
+    border: 1px solid var(--c-line);
+    border-radius: var(--radius-lg);
+    background: color-mix(in oklab, var(--c-surface) 92%, transparent);
+  }
+  .ct-ways li { display: flex; align-items: flex-start; gap: .9rem; }
+  .ct-ways .i { margin-top: .2rem; color: var(--c-accent); }
+  .ct-ways span { display: grid; min-width: 0; }
+  .ct-ways b { color: var(--c-muted); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; }
+  .ct-ways a { overflow-wrap: anywhere; text-decoration: none; }
+  .ct-ways a:hover { color: var(--c-accent); }
+  .ct-follow .social { margin-top: .5rem; }
+}

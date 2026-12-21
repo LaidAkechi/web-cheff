@@ -1,0 +1,89 @@
+@layer sections {
+  .s-journey { background: radial-gradient(70% 50% at 0% 40%, color-mix(in oklab, var(--c-accent) 11%, transparent), transparent 70%); }
+  .j-grid { display: flex; flex-direction: column; gap: var(--space-m); }
+  .j-clock { --hd: 555deg; --md: 6660deg; display: flex; align-items: center; gap: 1rem; }
+  .clock { width: clamp(3rem, 2rem + 6vw, 9rem); height: auto; }
+  .clock-face { fill: var(--c-surface); stroke: var(--c-line-strong); stroke-width: 1.5; }
+  .clock-ticks line { stroke: var(--c-muted); stroke-width: 2; stroke-linecap: round; }
+  .hand { stroke-linecap: round; transform-origin: 60px 60px; transition: transform 1.4s var(--ease); }
+  .hand-h { stroke: var(--c-text); stroke-width: 4.5; transform: rotate(var(--hd)); }
+  .hand-m { stroke: var(--c-accent); stroke-width: 2.5; transform: rotate(var(--md)); }
+  .clock-pin { fill: var(--c-accent); }
+  .j-time { font: 400 clamp(2rem, 1rem + 5vw, 6rem)/1 var(--ff-display); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+  .j-span { color: var(--c-muted); font: .8rem var(--ff-mono); }
+
+  /* Móvil: el reloj es una píldora sticky sobre los pasos (j-aside se «disuelve» en el flex). */
+  @media (max-width: 55.99em) {
+    .j-aside { display: contents; }
+    .j-clock {
+      position: sticky;
+      top: calc(var(--header-h) - .25rem);
+      z-index: 3;
+      align-self: flex-start;
+      padding: .4rem 1.1rem .4rem .45rem;
+      border: 1px solid var(--c-line);
+      border-radius: 999px;
+      background: color-mix(in oklab, var(--c-bg) 86%, transparent);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+    }
+    .j-clock .j-span { display: none; }
+  }
+  .j-steps { position: relative; display: grid; gap: clamp(1.5rem, 1rem + 2vw, 2.5rem); padding-left: 2.75rem; }
+  .j-steps::before, .j-steps::after {
+    content: "";
+    position: absolute;
+    top: .6rem;
+    bottom: .6rem;
+    left: .6rem;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--c-line);
+  }
+  .j-steps::after { background: linear-gradient(var(--c-accent-2), var(--c-accent)); transform-origin: top; transform: scaleY(0); }
+  .j-step { position: relative; }
+  .j-step::before {
+    content: "";
+    position: absolute;
+    top: .2rem;
+    left: -2.75rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid var(--c-line-strong);
+    border-radius: 50%;
+    background: var(--c-bg);
+    transition: background-color .4s, border-color .4s, box-shadow .4s;
+  }
+  .j-step[data-active]::before { border-color: var(--c-accent); background: var(--c-accent); box-shadow: 0 0 0 6px color-mix(in oklab, var(--c-accent) 22%, transparent); }
+  .j-step-time { color: var(--c-accent); font: 600 .85rem/1 var(--ff-mono); letter-spacing: .1em; }
+  .j-step-title { margin-block: .45rem .4rem; font-size: var(--fs-1); }
+  .j-step-text { max-width: 34rem; color: var(--c-muted); font-size: .92rem; }
+
+  /* Escritorio: cabecera + reloj en una fila y los pasos en horizontal (línea de tiempo arriba). Hover/foco mueve el reloj. */
+  @media (min-width: 56em) {
+    .j-grid { gap: var(--space-m) 3rem; display: grid; grid-template-columns: 1fr auto; }
+    .j-aside { display: contents; }
+    .j-aside .s-head { margin-bottom: 0; }
+    .j-clock { gap: 1.25rem; align-self: end; }
+    .clock { width: 6rem; }
+    .j-time { font-size: clamp(2.5rem, 1.5rem + 2.5vw, 4rem); }
+    .j-steps { grid-column: 1 / -1; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 1.5rem; padding: 2.25rem 0 0; }
+    .j-steps::before, .j-steps::after { top: .55rem; bottom: auto; left: 0; right: 0; width: auto; height: 2px; }
+    .j-steps::after { transform-origin: left; transform: scaleX(0); }
+    .j-step::before { top: -2.25rem; left: 0; }
+    .j-step { cursor: default; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .j-steps::after { animation: j-fill linear both; animation-timeline: view(); animation-range: cover 20% cover 80%; }
+      .j-step { animation: j-in linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+      @keyframes j-fill { to { transform: scaleY(1); } }
+      @media (min-width: 56em) {
+        .j-steps::after { animation-name: j-fill-x; animation-range: entry 40% cover 55%; }
+        @keyframes j-fill-x { to { transform: scaleX(1); } }
+      }
+      @keyframes j-in { from { opacity: .2; translate: 0 2rem; } }
+    }
+  }
+}

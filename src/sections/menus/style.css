@@ -30,6 +30,7 @@
     .menu-grid { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-inline: 0; padding: 0; overflow: visible; }
   }
   .menu-card {
+    position: relative; /* contiene los .vh absolutos: sin esto desbordan el carril y ensanchan la página en móvil */
     display: flex;
     flex-direction: column;
     overflow: hidden;

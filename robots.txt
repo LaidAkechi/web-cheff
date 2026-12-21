@@ -1,0 +1,3 @@
+# demo:true → no indexar nada (DECISIONS §1)
+User-agent: *
+Disallow: /

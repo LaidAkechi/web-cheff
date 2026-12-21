@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
-<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEFFB"/><stop offset="1" stop-color="#B9DDF4"/></linearGradient></defs>
-<rect width="800" height="1000" fill="url(#b)"/>
-<circle cx="400" cy="390" r="140" fill="#8FB6D3"/>
-<path d="M140 1000c0-210 116-330 260-330s260 120 260 330z" fill="#8FB6D3"/>
-<rect x="190" y="780" width="420" height="96" rx="14" fill="#0B1722" fill-opacity=".85"/>
-<text x="400" y="842" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="6" fill="#F2EBE1">PORTADA PERSONA</text>
-</svg>

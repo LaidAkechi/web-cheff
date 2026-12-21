@@ -9,7 +9,7 @@ import { buildTo, readDist, fixtureVariant, tags, scripts, undefinedVars, FIXTUR
 
 const targets = [
   ['fixture mini-site', FIXTURE],
-  ['sites/mazicheff', SITE],
+  ['sites/mazixeff', SITE],
 ];
 
 for (const [name, siteDir] of targets) {

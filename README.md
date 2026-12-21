@@ -1,7 +1,7 @@
-# Mazicheff — web estática multi-sitio
+# MaziXeff — web estática multi-sitio
 
 Generador estático en **Node 22 sin dependencias**. `src/` es el motor y `sites/<slug>/` cada instancia
-(la primera es `sites/mazicheff/`, un chef privado en Barcelona). El build produce HTML completo por idioma,
+(la primera es `sites/mazixeff/`, un chef privado en Barcelona). El build produce HTML completo por idioma,
 un CSS y un JS con hash, y funciona tanto en un hosting estático como abriendo `dist/index.html` con doble clic.
 
 El contrato que manda está en [`docs/DECISIONS.md`](docs/DECISIONS.md).
@@ -17,13 +17,13 @@ El contrato que manda está en [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
 | Comando | Qué hace |
 |---|---|
-| `npm run build` | Construye `sites/mazicheff` en `dist/`. Opciones: `-- --site sites/<slug> --out <dir> --target web\|file --strict` |
+| `npm run build` | Construye `sites/mazixeff` en `dist/`. Opciones: `-- --site sites/<slug> --out <dir> --target web\|file --strict` |
 | `npm run dev` | Build en modo dev y servidor en <http://127.0.0.1:4321>. `node --watch-path` reinicia el proceso al guardar en `src/`, `sites/` o `deploy/` (recarga con F5) |
 | `npm run serve` | Sirve `dist/` con las mismas cabeceras que producción (CSP incluida) |
 | `npm run validate` | Valida `site.json` y el contenido, y lista los medios que siguen sin `src`. `-- --strict` = listo para publicar |
 | `npm test` | Tests (`node:test`): configuración, i18n, HTML/a11y/SEO, build, cabeceras, bundle y los unitarios |
 | `npm run verify` | `validate` + `build` + `test`. Es exactamente lo que ejecuta CI |
-| `npm run new-site -- <slug>` | Copia `sites/mazicheff` a `sites/<slug>` con `demo:true` y los medios vacíos |
+| `npm run new-site -- <slug>` | Copia `sites/mazixeff` a `sites/<slug>` con `demo:true` y los medios vacíos |
 | `npm run new-locale -- <código>` | Crea `content/<código>.json` con todos los textos marcados `⟦TODO⟧` y lo añade a `site.locales` |
 | `npm run fetch-fonts` | Descarga **una vez** Spectral (estática 400/500/600 + cursivas reales) y Manrope (variable) a `sites/<slug>/fonts/` con `fonts.lock.json` y `OFL.txt` |
 | `npm run clean` | Borra `dist/`, `dist-*/` y `reports/` |
@@ -114,7 +114,7 @@ Si activas analítica (`analytics.provider: plausible|umami`), su script y su do
 ### Claves de `site.json` que lee devops
 | Clave | Uso |
 |---|---|
-| `engine` *(opcional)* | Carpeta del motor relativa al sitio (por defecto `src/`). Solo la usa `tests/fixtures/mini-site` para demostrar que el núcleo no depende de Mazicheff |
+| `engine` *(opcional)* | Carpeta del motor relativa al sitio (por defecto `src/`). Solo la usa `tests/fixtures/mini-site` para demostrar que el núcleo no depende de MaziXeff |
 | `zones[].areaServed` *(opcional)* | Municipios de la zona (`["Sitges", "Vilanova i la Geltrú"]`): un `City` cada uno en el JSON-LD y la lista en `llms.txt`. Sin ella se usan el nombre y `places` de la zona |
 | `contact.openingHours` | `["Mo-Su 10:00-23:00"]`: horas de respuesta para reservas (`contactPoint.hoursAvailable`) |
 | `seo.ogImage`, `landings[].ogImage` | Ruta dentro de `dist` (`media/og.jpg`) de una imagen de 1200×630. Si no existe, el build falla |

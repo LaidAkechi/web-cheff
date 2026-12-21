@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run build [-- --site sites/mazicheff --out dist --target web|file --strict]
+// npm run build [-- --site sites/mazixeff --out dist --target web|file --strict]
 import { build } from '../src/core/build.js';
 import { args, ROOT, fail, kb, rel } from './_cli.js';
 

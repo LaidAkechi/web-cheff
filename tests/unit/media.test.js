@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { renderMedia, RATIOS } from '../../src/core/media.js';
 
-const site = JSON.parse(readFileSync(new URL('../../sites/mazicheff/site.json', import.meta.url), 'utf8'));
+const site = JSON.parse(readFileSync(new URL('../../sites/mazixeff/site.json', import.meta.url), 'utf8'));
 // Independiente de los medios de demo del sitio: todo sin src y los huecos de vídeo como vídeo.
 for (const m of Object.values(site.media)) { m.src = ''; delete m.width; delete m.height; }
 site.media.hero.type = 'video';

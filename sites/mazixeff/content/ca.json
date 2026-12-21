@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "title": "Xef a domicili a Barcelona · MaziXeff",
+    "description": "Xef privat a domicili a Barcelona: arrossos, marisc i menús de mercat des de 65 €/pers., amb compra, servei i neteja inclosos. Reserva per WhatsApp.",
+    "serviceName": "Xef a domicili"
+  },
+  "ui": {
+    "skip": "Salta al contingut",
+    "home": "inici",
+    "nav": {
+      "label": "Seccions",
+      "open": "Obre el menú",
+      "close": "Tanca el menú"
+    },
+    "lang": {
+      "label": "Idioma"
+    },
+    "theme": {
+      "light": "Mode clar"
+    },
+    "cta": {
+      "book": "Reserva",
+      "bookLong": "Reserva una data per WhatsApp",
+      "calc": "Calcula la teva vetllada",
+      "send": "Envia la comanda per WhatsApp",
+      "micro": "Senyal del {deposit} · Cancel·lació gratuïta fins a {days} dies abans"
+    },
+    "fab": "Escriu-me",
+    "example": "EXEMPLE",
+    "exampleData": "DADES D'EXEMPLE",
+    "ph": {
+      "photo": "FOTO",
+      "video": "VÍDEO",
+      "review": "RESSENYA",
+      "pending": "Pendent"
+    },
+    "video": {
+      "pause": "Pausa el vídeo de fons"
+    }
+  },
+  "nav": {
+    "occasions": "Ocasions",
+    "menus": "Menús",
+    "journey": "La vetllada",
+    "configurator": "La comanda",
+    "about": "El xef",
+    "reviews": "Ressenyes",
+    "gallery": "Galeria",
+    "area": "Zones",
+    "faq": "Preguntes",
+    "contact": "Contacte"
+  },
+  "hero": {
+    "kicker": "Xef privat a domicili · Barcelona",
+    "title": "Xef a domicili a Barcelona. *Casa teva és el restaurant.*",
+    "lead": "L'Alex Maza cuina a cases, vil·les i empreses per a grups de 2 a 16 persones. Cuina saludable i trapella, servei a taula i la teva cuina, impecable quan se'n va.",
+    "fromLabel": "Des de",
+    "fromUnit": "per persona · IVA inclòs",
+    "rating": "{rating} · {count} ressenyes a {source}",
+    "seal": "Chef privé · {city} · a domicili · ",
+    "since": "des de {year}"
+  },
+  "campaign": {
+    "text": "Nadal, Cap d'Any i Reis a casa · 24, 25 i 31 de desembre, 5 i 6 de gener",
+    "cta": "Consultar data"
+  },
+  "proof": {
+    "title": "Per què MaziXeff",
+    "items": [
+      "Compra, servei i neteja inclosos",
+      "Menús adaptats als 14 al·lèrgens",
+      "Preus amb IVA inclòs",
+      "Tracte directe amb el xef, sense intermediaris"
+    ],
+    "stats": {
+      "years": "anys cuinant a cases",
+      "dinners": "vetllades servides",
+      "allergens": "al·lèrgens controlats",
+      "local": "producte de proximitat"
+    }
+  },
+  "occasions": {
+    "kicker": "Ocasions",
+    "title": "Què *celebrem?*",
+    "lead": "Tria la teva ocasió i et proposo menú i comensals per començar.",
+    "suggest": "Suggeriment: {menu} · {guests} pers.",
+    "cta": "Demana-ho per WhatsApp",
+    "ctaGift": "Regala-ho per WhatsApp",
+    "ctaCalc": "Calcula",
+    "items": {
+      "romantic": {
+        "title": "Un sopar per a dos que no s'oblidi",
+        "text": "Aniversari, petició de mà o perquè sí. Nou passis, espelmes i ningú que us faci córrer."
+      },
+      "friends": {
+        "title": "Amics al voltant del foc",
+        "text": "La terrassa encesa, plats al mig i una sobretaula que s'allarga. Tu també seus a taula."
+      },
+      "family": {
+        "title": "La família, per fi a taula",
+        "text": "Aniversaris, bateigs o diumenges llargs. Menú per a totes les edats i al·lèrgies controlades."
+      },
+      "corporate": {
+        "title": "El teu equip, sense reservar restaurant",
+        "text": "Sopars amb clients o celebracions d'equip a casa, a l'oficina o en un espai llogat."
+      },
+      "villa": {
+        "title": "La teva vil·la o apartament de vacances",
+        "text": "Ets a la costa i no et ve de gust sortir. Cuino de mercat per al teu grup, a la teva cuina."
+      },
+      "class": {
+        "title": "Aprèn el plat i després menja-te'l",
+        "text": "Una classe pràctica abans de sopar: cuineu amb mi i després us asseieu a gaudir-ne."
+      },
+      "gift": {
+        "title": "Regala una vetllada",
+        "text": "Una targeta regal amb el menú que triïs. Qui la rep tria la data."
+      }
+    }
+  },
+  "menus": {
+    "kicker": "Menús",
+    "title": "Tres menús i un *a mida*",
+    "lead": "Preu per persona, IVA inclòs. Tots s'adapten a al·lèrgies i dietes.",
+    "filter": {
+      "label": "Filtra per dieta",
+      "all": "Tots",
+      "veg": "Vegetarià",
+      "vegan": "Vegà",
+      "gf": "Sense gluten"
+    },
+    "featured": "El preferit de la casa",
+    "courses": "{n} passis",
+    "dietLabel": "Dietes",
+    "diet": {
+      "vegetarian": "Vegetarià",
+      "vegetarianOption": "Opció vegetariana",
+      "veganOption": "Opció vegana",
+      "glutenFreeOption": "Opció sense gluten"
+    },
+    "perGuest": "per persona",
+    "withWine": "Amb maridatge: +{amount} per persona",
+    "min": "Mínim {n} persones",
+    "cta": "Vull aquest menú",
+    "fullMenu": "Veure la carta completa",
+    "includesTitle": "Tots els menús inclouen",
+    "includes": [
+      "Compra al mercat el mateix dia",
+      "Cuina a casa teva, amb els meus estris",
+      "Servei a taula, passi a passi",
+      "Cuina neta i escombraries fora en acabar"
+    ],
+    "allergens": "Informació sobre els 14 al·lèrgens disponible per a cada plat, d'acord amb el Reglament (UE) 1169/2011.",
+    "items": {
+      "mercado": {
+        "name": "Menú Mercat",
+        "tagline": "El que avui lluïa al mercat, cuinat a casa teva.",
+        "dishes": [
+          "Pa de pagès, tomàquet de penjar i arbequina",
+          "Crema freda de temporada",
+          "Arròs melós del dia",
+          "Peix de llotja a la llauna",
+          "Crema catalana cremada al moment"
+        ]
+      },
+      "brasa": {
+        "name": "Menú Brasa",
+        "tagline": "Foc viu a la teva terrassa: el carbó fa la meitat de la feina.",
+        "dishes": [
+          "Gilda de la casa i vermut",
+          "Pop a la brasa amb patata fumada",
+          "Verdures al caliu",
+          "Presa ibèrica o peix sencer al carbó",
+          "Patates de la cendra amb allioli",
+          "Pinya rostida amb gelat de vainilla"
+        ],
+        "note": "Cal terrassa, jardí o barbacoa. Si no n'hi ha, ho cuino a la planxa."
+      },
+      "autor": {
+        "name": "Menú Autor",
+        "tagline": "Nou passis per a una nit que es recorda.",
+        "dishes": [
+          "Oliva, anxova i piparra en un mos",
+          "Coca cruixent d'escalivada",
+          "Ostra amb granissat de cava",
+          "Tàrtar de gamba vermella amb cítrics",
+          "Ou a baixa temperatura i bolets",
+          "Peix de llotja al pil-pil",
+          "Royal de xai amb el seu suc",
+          "Prepostres de iogurt i fruits vermells",
+          "Xocolata, oli i sal"
+        ]
+      },
+      "medida": {
+        "name": "Menú a mida",
+        "tagline": "Per a viles, empreses i celebracions: el dissenyem junts.",
+        "dishes": [
+          "Viles i cases de vacances: sopars per al teu grup durant l'estada",
+          "Empreses: sopars amb clients o d'equip, amb factura",
+          "Celebracions i grups de més de 16, amb pressupost tancat per WhatsApp"
+        ]
+      }
+    },
+    "onRequest": "A consultar"
+  },
+  "journey": {
+    "kicker": "La vetllada",
+    "title": "Del mercat a la *sobretaula*",
+    "lead": "Una nit amb MaziXeff, hora a hora. Tu només gaudeixes.",
+    "steps": [
+      {
+        "time": "18:30",
+        "title": "Arribo amb el mercat",
+        "text": "Producte, estris i carbó si cal. Només cal que m'ensenyis la cuina."
+      },
+      {
+        "time": "19:30",
+        "title": "Còctel i primer mos",
+        "text": "Reps els teus amb una copa mentre surten els aperitius."
+      },
+      {
+        "time": "20:30",
+        "title": "Els plats forts",
+        "text": "Servei a taula al ritme de la conversa. T'explico què mengeu i d'on ve."
+      },
+      {
+        "time": "22:30",
+        "title": "Sobretaula sense pressa",
+        "text": "Postres i cafè. Mentrestant, recullo sense fer soroll."
+      },
+      {
+        "time": "23:15",
+        "title": "Cuina impecable",
+        "text": "Tot rentat i les escombraries fora. La nit continua sent vostra."
+      }
+    ]
+  },
+  "configurator": {
+    "kicker": "La comanda",
+    "title": "Escriu la teva *comanda*",
+    "lead": "Tria menú, comensals i zona i veuràs a l'instant el preu de la teva vetllada, IVA inclòs. Per a més de {max} comensals, esdeveniment a mida.",
+    "form": {
+      "menu": "Menú",
+      "guests": "Comensals",
+      "less": "Una persona menys",
+      "more": "Una persona més",
+      "guestsHint": "De {min} a {max} des del web; per a més, esdeveniment a mida.",
+      "date": "Data",
+      "dateHint": "Amb un mínim de {days} dies d'antelació.",
+      "zone": "Zona",
+      "extras": "Extres",
+      "allergies": "Al·lèrgies o intoleràncies",
+      "allergiesPh": "Ex.: sense gluten, un vegetarià…"
+    },
+    "zoneQuote": "a consultar",
+    "zoneFree": "sense suplement",
+    "perGuestShort": "per persona",
+    "table": {
+      "caption": "Preu total orientatiu a Barcelona ciutat, IVA inclòs",
+      "menu": "Menú",
+      "guests": "{n} pers.",
+      "note": "* Inclou el mínim per servei ({min}) o el mínim de comensals del menú. Escriu-me i ho ajustem."
+    },
+    "ticket": {
+      "title": "Comanda · estimació",
+      "noDate": "Data per decidir",
+      "total": "Total",
+      "note": "Estimació orientativa amb IVA inclòs. El pressupost final t'arriba per WhatsApp.",
+      "thanks": "Gràcies i bon profit"
+    },
+    "terms": {
+      "deposit": "Senyal en confirmar",
+      "cancel": "Cancel·lació gratuïta fins a",
+      "lead": "Antelació mínima",
+      "minimum": "Mínim per servei",
+      "days": "{n} dies",
+      "daysBefore": "{n} dies abans"
+    },
+    "privacyNote": "En enviar s'obrirà WhatsApp (servei de Meta) amb la teva comanda. Consulta com tractem les teves dades a la",
+    "privacyLink": "política de privadesa"
+  },
+  "extras": {
+    "wine": {
+      "name": "Maridatge de vins",
+      "text": "Quatre vins de petits productors del Penedès i el Priorat."
+    },
+    "cocktails": {
+      "name": "Còctel de benvinguda",
+      "text": "Vermut o còctel d'autor per rebre els convidats."
+    },
+    "tableware": {
+      "name": "Vaixella i parament de taula",
+      "text": "Ceràmica, cristalleria i lli. Tu no hi poses res."
+    },
+    "waiter": {
+      "name": "Cambrer de sala",
+      "text": "Atén la taula i serveix el vi. Recomanat a partir de 10 comensals."
+    },
+    "class": {
+      "name": "Classe de cuina",
+      "text": "45 minuts cuinant amb mi abans de sopar."
+    }
+  },
+  "zones": {
+    "bcn": {
+      "name": "Barcelona ciutat",
+      "short": "Barcelona",
+      "places": "Ciutat Vella, l'Eixample, Gràcia, Sarrià-Sant Gervasi, les Corts, Sant Martí i la resta de barris."
+    },
+    "metro": {
+      "name": "Àrea metropolitana",
+      "short": "Àrea metropolitana",
+      "places": "L'Hospitalet, Badalona, Sant Cugat, Esplugues, Castelldefels, el Prat i rodalia."
+    },
+    "coast": {
+      "name": "Maresme, Sitges i Garraf",
+      "short": "Maresme · Garraf",
+      "places": "Sitges, Vilanova i la Geltrú, Alella, el Masnou, Mataró, Arenys de Mar i la costa."
+    },
+    "other": {
+      "name": "Una altra zona",
+      "short": "Una altra zona",
+      "places": "Costa Brava, Penedès, Montseny, Cerdanya… digues-me on i ho mirem."
+    }
+  },
+  "client": {
+    "comanda": {
+      "lineMenu": "{menu} × {guests}",
+      "lineMinimum": "Ajust al mínim ({min})",
+      "lineZone": "Desplaçament · {zone}",
+      "quote": "a consultar",
+      "free": "inclòs",
+      "perPerson": "{amount} per persona",
+      "custom": "A mida",
+      "customText": "Més de {max} comensals: esdeveniment a mida, en parlem.",
+      "zoneShort": "desplaçament",
+      "noDate": "Data per decidir",
+      "status": "Total estimat: {total}",
+      "warn": {
+        "minGuests": "Aquest menú es cuina a partir de {n} persones: el preu es calcula per a {n}.",
+        "waiter": "A partir de {from} comensals et recomano afegir cambrer de sala.",
+        "zoneQuote": "El desplaçament a aquesta zona te'l confirmo per WhatsApp.",
+        "minimum": "El mínim per servei és de {min} (sense comptar el desplaçament).",
+        "belowMin": "Calculat per al mínim de comensals.",
+        "leadTime": "Necessito un mínim de {days} dies d'antelació: tria una data posterior."
+      },
+      "quoteMenu": "Menú a mida: t'envio el pressupost per WhatsApp."
+    },
+    "whatsapp": {
+      "default": "Hola, {chef}! M'agradaria reservar una vetllada amb {brand}. Quines dates tens lliures?\n\nRef: {ref}",
+      "menu": "Hola, {chef}! M'interessa el {menu} per a {guests} persones. Tens disponibilitat?\n\nRef: {ref}",
+      "occasion": "Hola, {chef}! T'escric per «{occasion}». Havia pensat en el {menu} per a {guests} persones. Quines dates tens?\n\nRef: {ref}",
+      "comanda": "Hola, {chef}! Aquesta és la meva comanda:\n• Menú: {menu}\n• Persones: {guests}\n• Data: {date}\n• Zona: {zone}\n• Extres: {extras}\n• Estimació web: {total} ({perPerson}/pers.)\n• Al·lèrgies: {allergies}\n\nRef: {ref}",
+      "custom": "Hola, {chef}! Vull organitzar un esdeveniment a mida per a {guests} persones.\n• Data: {date}\n• Zona: {zone}\n• Menú de referència: {menu}\n• Al·lèrgies: {allergies}\n\nRef: {ref}",
+      "gift": "Hola, {chef}! Vull regalar una vetllada ({menu}) a algú especial. Com funciona la targeta regal?\n\nRef: {ref}",
+      "campaign": "Hola, {chef}! M'agradaria una vetllada a casa aquestes festes (Nadal, Cap d'Any o Reis). Quines dates tens lliures?\n\nRef: {ref}"
+    }
+  },
+  "about": {
+    "kicker": "El xef",
+    "title": "Alex Maza, *cuina saludable i trapella*",
+    "lead": "Arrels tradicionals, mirada actual i provocadora.",
+    "body": [
+      "MaziXeff és el nom amb què dono vida a una cuina precisa, lliure i cuidada al detall. Amb una base sòlida en la tradició, però sense etiquetes: el clàssic es reinterpreta sense por, amb respecte pel producte i ganes de sorprendre.",
+      "És per a qui busca una experiència honesta, sense floritures i amb caràcter propi, a casa seva."
+    ],
+    "quote": "Cada plat és una declaració d'intencions: tècnica, sabor i actitud.",
+    "sign": "— Alex",
+    "factsTitle": "Fitxa ràpida",
+    "facts": [
+      "Xef: Alex Maza, xef privat a domicili a Barcelona i creador de MaziXeff; cuina saludable i trapella, d'arrels tradicionals i mirada actual",
+      "Zona: Barcelona ciutat (sense suplement), àrea metropolitana (+30 €), Maresme, Sitges i Garraf (+60 €); altres zones, a consultar",
+      "Preu: menús de 65, 85 i 120 € per persona, IVA inclòs; menú a mida, a consultar; mínim per servei de 240 €",
+      "Comensals: de 2 a 16 (grups més grans, esdeveniment a mida)",
+      "Inclou: compra al mercat, cuina a casa teva, servei a taula i neteja",
+      "Al·lèrgies: menús adaptats als 14 al·lèrgens; opcions vegetariana, vegana i sense gluten",
+      "Idiomes: català, castellà i anglès",
+      "Reserva: per WhatsApp, amb un mínim de 3 dies d'antelació i paga i senyal del 30 % en confirmar"
+    ],
+    "bio": "Alex Maza és xef privat a domicili a Barcelona i creador de MaziXeff, una cuina precisa, lliure i cuidada al detall que combina arrels tradicionals amb una mirada actual i provocadora. La seva cuina és saludable i trapella: reinterpreta el clàssic amb respecte pel producte, a cases, vil·les i empreses, per a taules de 2 a 16 persones.",
+    "jobTitle": "Xef privat"
+  },
+  "reviews": {
+    "kicker": "Ressenyes",
+    "title": "El que es diu a la *sobretaula*",
+    "lead": "Opinions dels qui ja han sopat amb MaziXeff a casa.",
+    "summary": "· {count} ressenyes a {source}",
+    "videoCaption": "Videoressenya d'un client (pendent de gravar).",
+    "trackLabel": "Ressenyes de clients",
+    "exampleNote": "EXEMPLE",
+    "prev": "Ressenya anterior",
+    "next": "Ressenya següent",
+    "seeAll": "Mira-les totes a {source}",
+    "write": "Deixa la teva ressenya",
+    "origin": "Ressenyes procedents de {source}.",
+    "items": [
+      {
+        "text": "El sopar d'aniversari va ser perfecte i la cuina va quedar més neta que abans.",
+        "meta": "Client d'exemple · Aniversari de parella · 2 pers."
+      },
+      {
+        "text": "El Menú Brasa a la terrassa va ser el centre de la festa. Repetirem.",
+        "meta": "Client d'exemple · Festa d'aniversari · 8 pers."
+      },
+      {
+        "text": "Va adaptar tot el menú a una al·lèrgia al marisc sense que es notés.",
+        "meta": "Client d'exemple · Sopar familiar · 6 pers."
+      }
+    ]
+  },
+  "gallery": {
+    "kicker": "Galeria",
+    "title": "Arrossos, mar i *taula*",
+    "lead": "Plats reals de l'Alex, tal com arriben a taula."
+  },
+  "area": {
+    "kicker": "Zona de servei",
+    "title": "Véns a *casa meva?* Sí.",
+    "lead": "Cuino a Barcelona i rodalia. El suplement de desplaçament depèn de la zona i el veus abans de reservar.",
+    "fee": {
+      "free": "Sense suplement",
+      "plus": "+{amount}",
+      "quote": "A consultar"
+    },
+    "maps": "Obre la zona a Google Maps",
+    "sea": "Mar Mediterrània"
+  },
+  "faq": {
+    "kicker": "Preguntes freqüents",
+    "title": "El que tothom *pregunta*",
+    "more": "No hi trobes el teu dubte? Pregunta-m'ho directament: et responc jo mateix.",
+    "ask": "Pregunta per WhatsApp",
+    "items": [
+      {
+        "q": "Quant costa un xef privat a domicili a Barcelona?",
+        "a": "Entre 65 i 120 € per persona segons el menú, IVA inclòs, amb un mínim de 240 € per servei. El menú a mida es pressuposta amb tu. A Barcelona ciutat no hi ha suplement de desplaçament."
+      },
+      {
+        "q": "Què inclou el preu?",
+        "a": "La compra al mercat, la cuina a casa teva, el servei a taula i la cuina neta en acabar. Maridatge, còctel, vaixella, cambrer i classe de cuina són extres opcionals."
+      },
+      {
+        "q": "Adaptes el menú a al·lèrgies, intoleràncies o dietes?",
+        "a": "Sí. Tots els menús s'adapten als 14 al·lèrgens i hi ha opcions vegetarianes, veganes i sense gluten. Digues-m'ho en reservar i ho tinc en compte des de la compra. La informació d'al·lèrgens de cada plat està disponible a petició."
+      },
+      {
+        "q": "A quines zones et desplaces?",
+        "a": "Barcelona ciutat sense suplement, àrea metropolitana +30 € i Maresme, Sitges i Garraf +60 €. Costa Brava, Penedès i altres zones, a consultar."
+      },
+      {
+        "q": "Com es reserva, es paga i es cancel·la?",
+        "a": "Per WhatsApp, amb un mínim de 3 dies d'antelació. La data queda reservada amb una paga i senyal del 30 % i la resta es paga el dia de la vetllada. La cancel·lació és gratuïta fins a 7 dies abans, amb devolució de la paga i senyal."
+      },
+      {
+        "q": "Per a quantes persones cuines?",
+        "a": "De 2 a 16 comensals amb els menús del web; per a grups més grans, menú a mida. A partir de 10 comensals recomano afegir cambrer de sala."
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "Contacte",
+    "title": "Parlem de la teva *data?*",
+    "lead": "Explica'm què celebres, quants sereu i on. Et responc jo mateix per WhatsApp.",
+    "gift": {
+      "title": "Regala una vetllada",
+      "text": "Una targeta regal amb el menú que triïs. Qui la rep tria la data.",
+      "cta": "Regala-ho per WhatsApp"
+    },
+    "email": "Correu",
+    "phone": "Telèfon",
+    "hoursTitle": "Horari de resposta",
+    "hours": "Cada dia, de 10:00 a 23:00",
+    "follow": "Segueix-me a les xarxes"
+  },
+  "footer": {
+    "tagline": "Alta cuina que s'encén a casa teva.",
+    "demo": "Web de demostració · dades d'exemple",
+    "napTitle": "Contacte",
+    "hours": "Responc cada dia de 10:00 a 23:00",
+    "socialTitle": "Xarxes",
+    "langTitle": "Idiomes",
+    "legalTitle": "Legal",
+    "legal": {
+      "legalNotice": "Avís legal",
+      "privacy": "Privadesa",
+      "cookies": "Galetes"
+    },
+    "noCookies": "Aquest web no fa servir galetes.",
+    "landingsTitle": "Zones i esdeveniments"
+  },
+  "notFound": {
+    "title": "Aquesta taula no existeix",
+    "text": "La pàgina que busques s'ha quedat sense reserva. Torna a l'inici i t'ensenyo els menús.",
+    "cta": "Torna a l'inici"
+  },
+  "media": {
+    "hero": "L'Alex Maza emplatant una sèrie de plats a la cuina",
+    "about.portrait": "Alex Maza, xef privat de MaziXeff, amb jaqueta de cuina granat a l'aire lliure",
+    "about.detail": "Detall: mans amb producte del mercat (tomàquets, herbes, oli)",
+    "menu.mercado": "Arròs melós amb cloïsses",
+    "menu.brasa": "Gambes a la planxa",
+    "menu.autor": "Ceviche amb mango i ceba morada",
+    "gallery.1": "Arròs de muntanya amb presa ibèrica a la paella",
+    "gallery.2": "Vídeo horitzontal: flama del carbó i graella, càmera lenta",
+    "gallery.3": "Arròs caldós",
+    "gallery.4": "Risotto amb pernil ibèric",
+    "gallery.5": "Calamars farcits amb salsa i brots",
+    "gallery.6": "Mariscada amb gamba vermella, escamarlans i vieires",
+    "gallery.7": "Porció de pastís de formatge",
+    "reviews.video": "Videoressenya vertical d'un client real, 20–30 s, amb subtítols",
+    "contact.bg": "Arròs amb carn emplatat",
+    "menu.medida": "Bufet d'un esdeveniment a mida davant del mar"
+  },
+  "landings": {
+    "sitges": {
+      "landing": {
+        "name": "Sitges i Garraf"
+      },
+      "meta": {
+        "title": "Xef privat a Sitges i el Garraf, a domicili · MaziXeff",
+        "description": "Xef a domicili a Sitges, Vilanova i el Garraf: sopar de mercat o brasa a casa teva o a la vil·la des de 65 €/pers., servei i neteja inclosos."
+      },
+      "hero": {
+        "kicker": "Xef privat a domicili · Sitges i Garraf",
+        "title": "Xef privat a Sitges. *Aquesta nit, el restaurant és la teva terrassa.*",
+        "lead": "A casa teva o a la vil·la de vacances a Sitges, Vilanova o Sant Pere de Ribes: sopar de mercat, servei a taula i la cuina impecable en acabar. Desplaçament des de Barcelona: +60 €.",
+        "seal": "Xef privat · Sitges · a domicili · "
+      }
+    },
+    "maresme": {
+      "landing": {
+        "name": "Maresme"
+      },
+      "meta": {
+        "title": "Xef a domicili al Maresme · MaziXeff",
+        "description": "Xef privat a domicili a Alella, el Masnou, Mataró i tot el Maresme: menús d'horta, mar i brasa des de 65 €/pers., servei i neteja inclosos."
+      },
+      "hero": {
+        "kicker": "Xef privat a domicili · Maresme",
+        "title": "Xef a domicili al Maresme: *l'horta i el mar, a la teva taula.*",
+        "lead": "Cuino a casa teva amb producte de la comarca, d'Alella a Arenys de Mar, passant pel Masnou i Mataró. Servei a taula i cuina neta quan me'n vaig. Desplaçament: +60 €.",
+        "seal": "Xef privat · Maresme · a domicili · "
+      }
+    },
+    "empresas": {
+      "landing": {
+        "name": "Empreses"
+      },
+      "meta": {
+        "title": "Xef privat per a esdeveniments d'empresa a Barcelona",
+        "description": "Sopars d'empresa i amb clients a Barcelona: xef privat a l'oficina, a casa o en un espai llogat. De 2 a 16 persones, IVA inclòs i amb factura."
+      },
+      "hero": {
+        "kicker": "Esdeveniments d'empresa · Barcelona",
+        "title": "Xef privat per al teu esdeveniment d'empresa, *sense reservar restaurant.*",
+        "lead": "Sopars amb clients o celebracions d'equip a Barcelona, amb menú a mida. A l'oficina, a casa o en un espai llogat, amb factura."
+      }
+    }
+  },
+  "legalPages": {
+    "legalNotice": {
+      "meta": {
+        "title": "Avís legal · MaziXeff",
+        "description": "Avís legal de MaziXeff: titular, NIF, domicili i contacte, condicions d'ús, propietat intel·lectual i informació d'al·lèrgens (LSSI-CE)."
+      },
+      "title": "Avís legal",
+      "intro": "Model orientatiu (EXEMPLE): revisa'l amb el teu assessor legal abans de publicar. Informació exigida per l'article 10 de la Llei 34/2002, de serveis de la societat de la informació i de comerç electrònic (LSSI-CE). Última actualització: {updated}.",
+      "blocks": [
+        {
+          "h": "Titular del lloc web",
+          "p": [
+            "El lloc web {site} és titularitat de {owner}, amb NIF {taxId} i domicili a {address}.",
+            "Correu de contacte: {email}."
+          ]
+        },
+        {
+          "h": "Activitat",
+          "p": [
+            "Sota la marca {brand}, el titular presta serveis de xef privat a domicili: elaboració de menús a la casa o l'espai del client, amb compra de producte, servei a taula i neteja.",
+            "Els preus publicats inclouen IVA i són orientatius. El pressupost definitiu es confirma per escrit abans de reservar."
+          ]
+        },
+        {
+          "h": "Condicions d'ús",
+          "p": [
+            "L'accés a aquest web és gratuït i no requereix registre. En fer-lo servir acceptes aquest avís legal i et comprometes a usar-lo de manera lícita, sense perjudicar-ne el funcionament ni els continguts.",
+            "L'estimació del configurador no és una oferta vinculant: la reserva només queda tancada quan el titular confirma data, menú i preu i s'abona la paga i senyal."
+          ]
+        },
+        {
+          "h": "Propietat intel·lectual i industrial",
+          "p": [
+            "Els textos, fotografies, vídeos, disseny i la marca {brand} pertanyen al titular o s'utilitzen amb llicència. No es permet reproduir-los, distribuir-los ni transformar-los sense autorització expressa, excepte per a ús personal i privat."
+          ]
+        },
+        {
+          "h": "Responsabilitat",
+          "p": [
+            "El titular procura que la informació sigui correcta i actualitzada, però no garanteix l'absència d'errors ni la disponibilitat contínua del web.",
+            "No respon dels danys derivats d'un ús indegut ni del contingut dels serveis de tercers enllaçats (WhatsApp, xarxes socials, Google Maps), que es regeixen per les seves pròpies condicions."
+          ]
+        },
+        {
+          "h": "Informació sobre al·lèrgens",
+          "p": [
+            "D'acord amb el Reglament (UE) 1169/2011 i el Reial decret 126/2015, la informació sobre els 14 al·lèrgens de declaració obligatòria presents a cada plat està disponible a petició, abans de reservar i el dia del servei. Indica les teves al·lèrgies o intoleràncies en fer la reserva."
+          ]
+        },
+        {
+          "h": "Legislació i jurisdicció",
+          "p": [
+            "Aquest avís legal es regeix per la legislació espanyola. Qualsevol controvèrsia se sotmetrà als jutjats i tribunals que corresponguin segons la llei; si actues com a consumidor, als del teu domicili."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Política de privadesa · MaziXeff",
+        "description": "Com tracta MaziXeff les teves dades quan reserves per WhatsApp, correu o telèfon: finalitats, base jurídica, conservació i drets (RGPD i LOPDGDD)."
+      },
+      "title": "Política de privadesa",
+      "intro": "Model orientatiu (EXEMPLE): revisa'l amb el teu assessor legal abans de publicar. T'expliquem com tractem les teves dades personals d'acord amb el Reglament (UE) 2016/679 (RGPD) i la Llei orgànica 3/2018 (LOPDGDD). Última actualització: {updated}.",
+      "blocks": [
+        {
+          "h": "Responsable del tractament",
+          "p": [
+            "{owner}, amb NIF {taxId} i domicili a {address}. Per a qualsevol qüestió de privadesa: {email}."
+          ]
+        },
+        {
+          "h": "Quines dades tractem",
+          "p": [
+            "Aquest web no té formularis que enviïn dades al nostre servidor. Només tractem les dades que ens envies per WhatsApp, correu o telèfon: nom, telèfon o correu, data i lloc del servei, nombre de comensals, menú i extres triats, i el que decideixis explicar-nos.",
+            "Les al·lèrgies, intoleràncies o necessitats dietètiques són dades de salut (categoria especial). Només les tractem amb el teu consentiment explícit (art. 9.2.a RGPD), que ens dones en comunicar-nos-les per a aquesta finalitat, i únicament per preparar el teu menú amb seguretat.",
+            "El proveïdor d'allotjament pot registrar dades tècniques d'accés (adreça IP, data i pàgina visitada) amb finalitats de seguretat."
+          ]
+        },
+        {
+          "h": "Per a què les fem servir",
+          "p": [
+            "Respondre les teves consultes i enviar-te disponibilitat i pressupost; gestionar la reserva, la paga i senyal, el servei i la factura; adaptar el menú a les teves al·lèrgies o dietes, i complir les nostres obligacions legals.",
+            "No enviem publicitat ni cedim les teves dades amb finalitats comercials."
+          ]
+        },
+        {
+          "h": "Base jurídica",
+          "p": [
+            "Mesures precontractuals a petició teva i execució del contracte de servei (art. 6.1.b RGPD): consultes, pressupost i reserva.",
+            "Consentiment explícit (arts. 6.1.a i 9.2.a RGPD): dades de salut sobre al·lèrgies o intoleràncies. Pots retirar-lo quan vulguis, sense que afecti el que s'hagi tractat abans; sense aquesta dada no podrem garantir un menú adaptat.",
+            "Obligació legal (art. 6.1.c RGPD): facturació i comptabilitat. Interès legítim (art. 6.1.f RGPD): seguretat del web."
+          ]
+        },
+        {
+          "h": "Quant de temps les conservem",
+          "p": [
+            "Consultes que no acaben en reserva: fins a 12 mesos des de l'últim contacte. Dades de clients: mentre duri la relació i, després, durant els terminis legals (per exemple, 6 anys per a factures i documentació comptable).",
+            "Dades d'al·lèrgies: fins al dia del servei i, com a màxim, 3 mesos després, tret que ens demanis guardar-les per a properes reserves."
+          ]
+        },
+        {
+          "h": "Destinataris i transferències internacionals",
+          "p": [
+            "No venem ni cedim les teves dades. Només hi accedeixen:",
+            "WhatsApp (Meta Platforms Ireland Ltd.), si ens escrius per aquest canal. Meta actua com a tercer sota la seva pròpia política de privadesa i pot transferir dades fora de l'Espai Econòmic Europeu (per exemple, als EUA) amb garanties adequades: el Marc de Privadesa de Dades UE-EUA i clàusules contractuals tipus de la Comissió Europea.",
+            "Els proveïdors d'allotjament web i de correu, com a encarregats del tractament amb contracte (art. 28 RGPD), i l'assessoria fiscal o les administracions públiques quan la llei ho exigeixi."
+          ]
+        },
+        {
+          "h": "Els teus drets",
+          "p": [
+            "Pots exercir els drets d'accés, rectificació, supressió, oposició, limitació del tractament i portabilitat, i retirar el teu consentiment en qualsevol moment, escrivint a {email}. Si cal, et demanarem que acreditis la teva identitat. Et responem en el termini d'un mes."
+          ]
+        },
+        {
+          "h": "Reclamació davant l'AEPD",
+          "p": [
+            "Si creus que no hem tractat bé les teves dades, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es). T'agrairem que abans ens escriguis per intentar resoldre-ho."
+          ]
+        },
+        {
+          "h": "Decisions automatitzades",
+          "p": [
+            "No prenem decisions automatitzades ni elaborem perfils. El configurador calcula una estimació de preu al teu navegador; no es desa ni s'envia enlloc fins que tu decideixes enviar-la per WhatsApp."
+          ]
+        },
+        {
+          "h": "Menors d'edat",
+          "p": [
+            "Els nostres serveis els contracten persones majors d'edat. Si tens menys de 14 anys, no ens enviïs dades personals sense el consentiment dels teus pares o tutors (art. 7 LOPDGDD). Si detectem dades d'un menor sense aquest consentiment, les esborrarem."
+          ]
+        },
+        {
+          "h": "Canvis en aquesta política",
+          "p": [
+            "Podem actualitzar aquesta política per adaptar-la a canvis legals o del servei. La data de l'última versió apareix al principi."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Política de galetes · MaziXeff",
+        "description": "MaziXeff no fa servir galetes: ni analítica ni tercers. Només desem la teva preferència de tema clar o fosc al navegador, i t'expliquem com esborrar-la."
+      },
+      "title": "Política de galetes",
+      "intro": "Model orientatiu (EXEMPLE): revisa'l amb el teu assessor legal abans de publicar. En resum: aquest web no fa servir galetes (cookies). Última actualització: {updated}.",
+      "blocks": [
+        {
+          "h": "Aquest web fa servir galetes?",
+          "p": [
+            "No. {site} no instal·la galetes pròpies ni de tercers: ni d'anàlisi, ni de publicitat, ni de xarxes socials. Per això no veuràs cap bàner de galetes."
+          ]
+        },
+        {
+          "h": "Què desem al teu navegador",
+          "p": [
+            "Només una cosa: si canvies entre mode clar i fosc, desem aquesta preferència a l'emmagatzematge local (localStorage) del teu navegador per recordar-la a la propera visita.",
+            "És una dada tècnica que no t'identifica, no s'envia a cap servidor i només es desa quan tu ho demanes. Per això està exempta de consentiment (art. 22.2 LSSI-CE)."
+          ]
+        },
+        {
+          "h": "Sense analítica ni serveis de tercers",
+          "p": [
+            "No fem servir eines d'analítica, píxels de seguiment ni continguts incrustats de tercers. Les tipografies se serveixen des del nostre propi servidor, de manera que en carregar el web el teu navegador no es connecta a serveis externs."
+          ]
+        },
+        {
+          "h": "Enllaços externs",
+          "p": [
+            "Els botons de WhatsApp i els enllaços a xarxes socials o a Google Maps et porten a serveis de tercers. En obrir-los s'apliquen les seves pròpies polítiques de privadesa i de galetes."
+          ]
+        },
+        {
+          "h": "Com esborrar la preferència desada",
+          "p": [
+            "Pots eliminar-la quan vulguis esborrant les dades d'aquest lloc a la configuració del teu navegador (normalment a Privadesa › Esborra les dades de navegació › Galetes i altres dades de llocs). El web continuarà funcionant amb el tema per defecte."
+          ]
+        },
+        {
+          "h": "Canvis en aquesta política",
+          "p": [
+            "Si algun dia incorporem galetes que necessitin el teu consentiment, com les d'analítica, actualitzarem aquesta política i et demanarem permís abans d'instal·lar-les."
+          ]
+        }
+      ]
+    }
+  }
+}

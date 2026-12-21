@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run new-site -- <slug> [--from sites/mazicheff]
+// npm run new-site -- <slug> [--from sites/mazixeff]
 // Copies an instance to sites/<slug> (site.json, content, static, fonts; media empty) with demo:true.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -7,7 +7,7 @@ import { copyTree } from '../src/core/assets.js';
 import { args, ROOT, fail, rel } from './_cli.js';
 
 try {
-  const a = args({ from: { type: 'string', default: 'sites/mazicheff' } });
+  const a = args({ from: { type: 'string', default: 'sites/mazixeff' } });
   const slug = a.positionals[0];
   if (!slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('Uso: npm run new-site -- <slug>   (minúsculas, dígitos y guiones)');
   const from = resolve(ROOT, a.from);

@@ -22,7 +22,7 @@ for (const dir of instances) {
   });
 }
 
-// ---- negative cases on the fixture (deterministic, independent of Mazicheff)
+// ---- negative cases on the fixture (deterministic, independent of MaziXeff)
 const base = loadSite(FIXTURE);
 const { registry: reg } = await loadEngine(engineDir({ root: ROOT, siteDir: FIXTURE, site: base.site }));
 const check = (mutate, { strict = false } = {}) => {

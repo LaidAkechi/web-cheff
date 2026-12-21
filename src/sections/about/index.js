@@ -1,4 +1,4 @@
-// Sobre el chef: un retrato, historia, credencial verificable (about.credential, EJEMPLO mientras verified:false), cifras integradas y ficha rápida citable (about.facts[], texto plano para GEO)
+// Sobre el chef: un retrato, historia, credencial verificable opcional (about.credential, solo si existe; EJEMPLO mientras verified:false), cifras integradas y ficha rápida citable (about.facts[], texto plano para GEO)
 // plegada en <details> para no alargar la página (el texto sigue en el HTML).
 import { html } from '../../core/html.js';
 import { formatStat } from '../../lib/format.js';

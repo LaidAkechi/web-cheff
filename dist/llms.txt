@@ -1,20 +1,20 @@
-# Mazicheff
+# MaziXeff
 
-> Chef privado en Barcelona: menús de mercado y brasa en tu casa desde 65 €/pers., con compra, servicio y limpieza incluidos. Reserva por WhatsApp.
+> Chef privado a domicilio en Barcelona: arroces, marisco y menús de mercado desde 65 €/pers. Compra, servicio y limpieza incluidos. Reserva por WhatsApp.
 
 _Aviso: web de demostración. Precios, reseñas y cifras son de ejemplo._
 
-- URL: https://mazicheff.example/
+- URL: https://mazixeff.example/
 - Base: Barcelona, Catalunya
 - Idiomas de atención: Español, Català, English
 
-## Marcos Mazi
+## Alex Maza
 
-Marcos Mazi es chef privado a domicilio en Barcelona y fundador de Mazicheff. Se formó en cocinas de Barcelona y del País Vasco y dejó el restaurante para cocinar en casas, villas y oficinas, para mesas de 2 a 16 personas. Hace cocina mediterránea y catalana de autor, con brasa y producto comprado cada mañana en el mercado y a pequeños productores del Maresme y el Penedès.
+Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff, una cocina precisa, libre y cuidada al detalle que combina raíces tradicionales con una mirada actual y provocadora. Su cocina es saludable y gamberra: reinterpreta lo clásico con respeto por el producto, en casas, villas y empresas, para mesas de 2 a 16 personas.
 
 ## Ficha rápida
 
-- Chef: Marcos Mazi, chef privado en Barcelona formado en cocinas de Barcelona y del País Vasco; cocina mediterránea y catalana de autor
+- Chef: Alex Maza, chef privado a domicilio en Barcelona y creador de MaziXeff; cocina saludable y gamberra, de raíces tradicionales y mirada actual
 - Zona: Barcelona ciudad (sin suplemento), área metropolitana (+30 €), Maresme, Sitges y Garraf (+60 €); otras zonas, a consultar
 - Precio: menús de 65, 85 y 120 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €
 - Comensales: de 2 a 16 (grupos mayores, evento a medida)
@@ -54,9 +54,9 @@ De 2 a 16 comensales; grupos mayores, evento a medida.
 
 ## Cómo reservar
 
-- WhatsApp: https://wa.me/34600000000
-- Teléfono: +34 600 000 000
-- Email: hola@mazicheff.example
+- WhatsApp: https://wa.me/34649632924
+- Teléfono: +34 649 63 29 24
+- Email: alex.maza@hotmail.com
 - Reserva con al menos 3 días de antelación.
 
 ## Preguntas frecuentes
@@ -87,12 +87,12 @@ De 2 a 16 comensales con los menús de la web; para grupos mayores, menú a medi
 
 ## Páginas
 
-- [Chef privado en Sitges y el Garraf, a domicilio · Mazicheff](https://mazicheff.example/sitges/)
-- [Chef a domicilio en el Maresme · Mazicheff](https://mazicheff.example/maresme/)
-- [Chef para eventos de empresa en Barcelona · Mazicheff](https://mazicheff.example/empresas/)
+- [Chef privado en Sitges y el Garraf, a domicilio · MaziXeff](https://mazixeff.example/sitges/)
+- [Chef a domicilio en el Maresme · MaziXeff](https://mazixeff.example/maresme/)
+- [Chef para eventos de empresa en Barcelona · MaziXeff](https://mazixeff.example/empresas/)
 
 ## Otros idiomas
 
-- [Català](https://mazicheff.example/ca/)
-- [English](https://mazicheff.example/en/)
-- [llms-full.txt (todos los idiomas / all languages)](https://mazicheff.example/llms-full.txt)
+- [Català](https://mazixeff.example/ca/)
+- [English](https://mazixeff.example/en/)
+- [llms-full.txt (todos los idiomas / all languages)](https://mazixeff.example/llms-full.txt)

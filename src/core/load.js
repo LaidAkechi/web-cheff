@@ -4,7 +4,7 @@
 // Engine (default <root>/src): sections/index.js (registry), layout/page.js (renderPage, modules),
 //   styles/*.css, client/{boot.js, theme-init.js, modules/*.js}. media.js and lib/format.js are always src/.
 // site.json may set "engine": "<dir relative to the site>" (only tests/fixtures/mini-site uses it, to prove
-// the core does not depend on Mazicheff).
+// the core does not depend on MaziXeff).
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';

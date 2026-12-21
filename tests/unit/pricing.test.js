@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { estimate, findMenu, fromPriceCents, priceTable, ticketLines } from '../../src/lib/pricing.js';
 
-const site = JSON.parse(readFileSync(new URL('../../sites/mazicheff/site.json', import.meta.url), 'utf8'));
+const site = JSON.parse(readFileSync(new URL('../../sites/mazixeff/site.json', import.meta.url), 'utf8'));
 
 test('trabaja en céntimos enteros a partir de euros', () => {
   const e = estimate(site, { menu: 'brasa', guests: 6, zone: 'bcn', extras: [] });

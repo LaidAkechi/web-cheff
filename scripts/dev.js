@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run dev [-- --site sites/mazicheff --out dist --port 4321]
+// npm run dev [-- --site sites/mazixeff --out dist --port 4321]
 // Builds (mode dev, unminified CSS) and serves dist/ with the production headers. package.json runs it with
 // `node --watch-path=src --watch-path=sites --watch-path=deploy`: Node restarts the process on every change
 // (also after a failed build). Reload the browser manually (F5): no live-reload in v1.

@@ -1,5 +1,5 @@
 {
-  "name": "mazicheff-web",
+  "name": "mazixeff-web",
   "version": "1.0.0",
   "private": true,
   "description": "Generador estático multi-sitio (motor en src/, instancias en sites/<slug>/). Node 22, cero dependencias.",

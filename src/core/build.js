@@ -64,7 +64,7 @@ function pageContent(contents, locale, page) {
 
 export async function build(opts = {}) {
   const root = resolve(opts.root || ROOT);
-  const siteDir = resolve(root, opts.siteDir || 'sites/mazicheff');
+  const siteDir = resolve(root, opts.siteDir || 'sites/mazixeff');
   const outDir = resolve(root, opts.outDir || 'dist');
   const target = opts.target || 'web';
   const strict = !!opts.strict;

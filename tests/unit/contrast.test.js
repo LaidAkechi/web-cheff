@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const site = JSON.parse(readFileSync(new URL('../../sites/mazicheff/site.json', import.meta.url), 'utf8'));
+const site = JSON.parse(readFileSync(new URL('../../sites/mazixeff/site.json', import.meta.url), 'utf8'));
 
 export function luminance(hex) {
   const h = hex.replace('#', '');

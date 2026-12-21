@@ -8,7 +8,7 @@ import { walk } from '../src/core/assets.js';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const FIXTURE = join(ROOT, 'tests', 'fixtures', 'mini-site');
-export const SITE = join(ROOT, 'sites', 'mazicheff');
+export const SITE = join(ROOT, 'sites', 'mazixeff');
 
 export function tmp(prefix = 'web-test-') {
   return mkdtempSync(join(tmpdir(), prefix));

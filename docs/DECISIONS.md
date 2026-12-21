@@ -9,7 +9,7 @@ Si durante la implementación hace falta cambiar el contrato, se anota en `docs/
 | Tema | Postura de cada rol | Decisión |
 |---|---|---|
 | JS en el navegador | Fullstack (ronda 1) quería ESM nativo. Arquitecto, devops y marketing preferían un script clásico | El código fuente se escribe en ESM y el build genera **un único IIFE clásico** `assets/app.<hash>.js` cargado con `defer`. Así funciona también en `file://` |
-| Motor e instancia | Arquitecto: `sites/<slug>`. Los demás lo adoptaron | `src/` es el motor y `sites/mazicheff/` la instancia. `--site` permite construir otra |
+| Motor e instancia | Arquitecto: `sites/<slug>`. Los demás lo adoptaron | `src/` es el motor y `sites/mazixeff/` la instancia. `--site` permite construir otra |
 | Menús: tarjetas o pestañas | Fullstack: pestañas. Arquitecto y marketing: tarjetas | **Tarjetas** (`variant:"cards"`). Las pestañas pasan a v2 |
 | Palabra rotatoria en el H1 | Marketing y arquitecto en contra | **Fuera**. El H1 es estático |
 | Sello SVG giratorio | Marketing a favor (decorativo). Fullstack en contra | **Entra**: solo CSS, con `aria-hidden` y respetando `prefers-reduced-motion`, sin JS |
@@ -37,7 +37,7 @@ src/layout/{page,header,footer,fab}.js      FULLSTACK
 src/sections/index.js + src/sections/<id>/{index.js,style.css}  FULLSTACK
 src/styles/NN-*.css                  FULLSTACK
 src/client/boot.js, src/client/theme-init.js, src/client/modules/<name>.js  FULLSTACK
-sites/mazicheff/{site.json*,content/{es,ca,en}.json,media/,fonts/,static/}     FULLSTACK (contenido, con la copy de marketing)
+sites/mazixeff/{site.json*,content/{es,ca,en}.json,media/,fonts/,static/}     FULLSTACK (contenido, con la copy de marketing)
 tests/unit/*.test.js (pricing, whatsapp, format, i18n, media, contrast)   FULLSTACK
 tests/{config,i18n,html,build,headers,bundle}.test.js + tests/fixtures/mini-site/  DEVOPS
 README.md                            DEVOPS (sección de operación) + FULLSTACK (sección de personalización)

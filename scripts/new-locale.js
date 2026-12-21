@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run new-locale -- <code> [--site sites/mazicheff] [--name "Français"]
+// npm run new-locale -- <code> [--site sites/mazixeff] [--name "Français"]
 // Copies the default-locale content to content/<code>.json with every string prefixed "⟦TODO⟧ "
 // and adds <code> to site.locales. The i18n test fails while any ⟦TODO⟧ remains.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';

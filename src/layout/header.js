@@ -11,7 +11,7 @@ export function renderLangs(ctx, cls = 'langs') {
 }
 
 export function brandMark(ctx) {
-  return html`<span class="brand-mark">${icon('flame', 'brand-flame')}<span class="brand-word">${ctx.site.site.brand}</span></span>`;
+  return html`<span class="brand-mark">${icon('cloche', 'brand-flame')}<span class="brand-word">${ctx.site.site.brand}</span></span>`;
 }
 
 export function renderHeader(ctx) {

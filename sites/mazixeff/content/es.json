@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "title": "Chef privado a domicilio en Barcelona · MaziXeff",
+    "description": "Chef privado a domicilio en Barcelona: arroces, marisco y menús de mercado desde 65 €/pers. Compra, servicio y limpieza incluidos. Reserva por WhatsApp.",
+    "serviceName": "Chef privado a domicilio"
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "home": "inicio",
+    "nav": {
+      "label": "Secciones",
+      "open": "Abrir menú",
+      "close": "Cerrar menú"
+    },
+    "lang": {
+      "label": "Idioma"
+    },
+    "theme": {
+      "light": "Modo claro"
+    },
+    "cta": {
+      "book": "Reservar",
+      "bookLong": "Reservar fecha por WhatsApp",
+      "calc": "Calcular mi velada",
+      "send": "Enviar comanda por WhatsApp",
+      "micro": "Señal del {deposit} · Cancelación gratuita hasta {days} días antes"
+    },
+    "fab": "Escríbeme",
+    "example": "EJEMPLO",
+    "exampleData": "DATOS DE EJEMPLO",
+    "ph": {
+      "photo": "FOTO",
+      "video": "VÍDEO",
+      "review": "RESEÑA",
+      "pending": "Pendiente"
+    },
+    "video": {
+      "pause": "Pausar el vídeo de fondo"
+    }
+  },
+  "nav": {
+    "occasions": "Ocasiones",
+    "menus": "Menús",
+    "journey": "La velada",
+    "configurator": "La comanda",
+    "about": "El chef",
+    "reviews": "Reseñas",
+    "gallery": "Galería",
+    "area": "Zonas",
+    "faq": "Preguntas",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "kicker": "Chef privado a domicilio · Barcelona",
+    "title": "Chef privado en Barcelona. *Tu casa es el restaurante.*",
+    "lead": "Alex Maza cocina en casas, villas y empresas para grupos de 2 a 16 personas. Cocina saludable y gamberra, servicio en mesa y tu cocina, impecable cuando se va.",
+    "fromLabel": "Desde",
+    "fromUnit": "por persona · IVA incluido",
+    "rating": "{rating} · {count} reseñas en {source}",
+    "seal": "Chef privé · {city} · a domicilio · ",
+    "since": "desde {year}"
+  },
+  "campaign": {
+    "text": "Navidad, Fin de Año y Reyes en casa · 24, 25 y 31 de diciembre, 5 y 6 de enero",
+    "cta": "Consultar fecha"
+  },
+  "proof": {
+    "title": "Por qué MaziXeff",
+    "items": [
+      "Compra, servicio y limpieza incluidos",
+      "Menús adaptados a los 14 alérgenos",
+      "Precios con IVA incluido",
+      "Trato directo con el chef, sin intermediarios"
+    ],
+    "stats": {
+      "years": "años cocinando en casas",
+      "dinners": "veladas servidas",
+      "allergens": "alérgenos controlados",
+      "local": "producto de proximidad"
+    }
+  },
+  "occasions": {
+    "kicker": "Ocasiones",
+    "title": "¿Qué *celebramos?*",
+    "lead": "Elige tu ocasión y te propongo menú y comensales para empezar.",
+    "suggest": "Sugerencia: {menu} · {guests} pers.",
+    "cta": "Pedir por WhatsApp",
+    "ctaGift": "Regalar por WhatsApp",
+    "ctaCalc": "Calcular",
+    "items": {
+      "romantic": {
+        "title": "Una cena para dos que no se olvide",
+        "text": "Aniversario, pedida o porque sí. Nueve pases, velas y nadie que os meta prisa."
+      },
+      "friends": {
+        "title": "Amigos alrededor del fuego",
+        "text": "La terraza encendida, platos al centro y la sobremesa que se alarga. Tú también te sientas."
+      },
+      "family": {
+        "title": "La familia, por fin a la mesa",
+        "text": "Cumpleaños, bautizos o domingos largos. Menú para todas las edades y alergias controladas."
+      },
+      "corporate": {
+        "title": "Tu equipo, sin reservar restaurante",
+        "text": "Cenas con clientes o celebraciones de equipo en casa, en la oficina o en un espacio alquilado."
+      },
+      "villa": {
+        "title": "Tu villa o apartamento de vacaciones",
+        "text": "Estás en la costa y no quieres salir. Cocino de mercado para tu grupo, en tu cocina."
+      },
+      "class": {
+        "title": "Aprende el plato, cómelo después",
+        "text": "Una clase práctica antes de cenar: cocináis conmigo y luego os sentáis a disfrutarlo."
+      },
+      "gift": {
+        "title": "Regala una velada",
+        "text": "Una tarjeta regalo con el menú que elijas. Quien la recibe elige la fecha."
+      }
+    }
+  },
+  "menus": {
+    "kicker": "Menús",
+    "title": "Tres menús y uno *a medida*",
+    "lead": "Precio por persona, IVA incluido. Todos se adaptan a alergias y dietas.",
+    "filter": {
+      "label": "Filtrar por dieta",
+      "all": "Todos",
+      "veg": "Vegetariano",
+      "vegan": "Vegano",
+      "gf": "Sin gluten"
+    },
+    "featured": "Favorito de la casa",
+    "courses": "{n} pases",
+    "dietLabel": "Dietas",
+    "diet": {
+      "vegetarian": "Vegetariano",
+      "vegetarianOption": "Opción vegetariana",
+      "veganOption": "Opción vegana",
+      "glutenFreeOption": "Opción sin gluten"
+    },
+    "perGuest": "por persona",
+    "withWine": "Con maridaje: +{amount} por persona",
+    "min": "Mínimo {n} personas",
+    "cta": "Quiero este menú",
+    "fullMenu": "Ver la carta completa",
+    "includesTitle": "Todos los menús incluyen",
+    "includes": [
+      "Compra en el mercado el mismo día",
+      "Cocina en tu casa, con mis utensilios",
+      "Servicio en mesa, pase a pase",
+      "Cocina limpia y basura fuera al terminar"
+    ],
+    "allergens": "Información sobre los 14 alérgenos disponible para cada plato, conforme al Reglamento (UE) 1169/2011.",
+    "items": {
+      "mercado": {
+        "name": "Menú Mercado",
+        "tagline": "Lo que hoy brillaba en el mercado, cocinado en tu casa.",
+        "dishes": [
+          "Pan de payés, tomate de colgar y arbequina",
+          "Crema fría de temporada",
+          "Arroz meloso del día",
+          "Pescado de lonja a la llauna",
+          "Crema catalana quemada al momento"
+        ]
+      },
+      "brasa": {
+        "name": "Menú Brasa",
+        "tagline": "Fuego vivo en tu terraza: el carbón hace la mitad del trabajo.",
+        "dishes": [
+          "Gilda de la casa y vermut",
+          "Pulpo a la brasa con patata ahumada",
+          "Verduras al rescoldo",
+          "Presa ibérica o pescado entero al carbón",
+          "Patatas de la ceniza con alioli",
+          "Piña asada con helado de vainilla"
+        ],
+        "note": "Necesita terraza, jardín o barbacoa. Si no hay, lo cocino a la plancha."
+      },
+      "autor": {
+        "name": "Menú Autor",
+        "tagline": "Nueve pases para una noche que se recuerda.",
+        "dishes": [
+          "Aceituna, anchoa y piparra en un bocado",
+          "Coca crujiente de escalivada",
+          "Ostra con granizado de cava",
+          "Tartar de gamba roja con cítricos",
+          "Huevo a baja temperatura y setas",
+          "Pescado de lonja al pil-pil",
+          "Royal de cordero con su jugo",
+          "Prepostre de yogur y frutos rojos",
+          "Chocolate, aceite y sal"
+        ]
+      },
+      "medida": {
+        "name": "Menú a medida",
+        "tagline": "Para villas, empresas y celebraciones: lo diseñamos juntos.",
+        "dishes": [
+          "Villas y casas de vacaciones: cenas para tu grupo durante la estancia",
+          "Empresas: cenas con clientes o de equipo, con factura",
+          "Celebraciones y grupos de más de 16, con presupuesto cerrado por WhatsApp"
+        ]
+      }
+    },
+    "onRequest": "A consultar"
+  },
+  "journey": {
+    "kicker": "La velada",
+    "title": "Del mercado a la *sobremesa*",
+    "lead": "Una noche con MaziXeff, hora a hora. Tú solo disfrutas.",
+    "steps": [
+      {
+        "time": "18:30",
+        "title": "Llego con el mercado",
+        "text": "Producto, utensilios y carbón si hace falta. Solo tienes que enseñarme la cocina."
+      },
+      {
+        "time": "19:30",
+        "title": "Cóctel y primer bocado",
+        "text": "Recibes a los tuyos con una copa mientras salen los aperitivos."
+      },
+      {
+        "time": "20:30",
+        "title": "Los platos fuertes",
+        "text": "Servicio en mesa al ritmo de la conversación. Te cuento qué coméis y de dónde viene."
+      },
+      {
+        "time": "22:30",
+        "title": "Sobremesa sin prisa",
+        "text": "Postre y café. Mientras, recojo sin hacer ruido."
+      },
+      {
+        "time": "23:15",
+        "title": "Cocina impecable",
+        "text": "Todo lavado y la basura fuera. La noche sigue siendo vuestra."
+      }
+    ]
+  },
+  "configurator": {
+    "kicker": "La comanda",
+    "title": "Escribe tu *comanda*",
+    "lead": "Elige menú, comensales y zona, y verás al momento el precio de tu velada, IVA incluido. Para más de {max} comensales, evento a medida.",
+    "form": {
+      "menu": "Menú",
+      "guests": "Comensales",
+      "less": "Una persona menos",
+      "more": "Una persona más",
+      "guestsHint": "De {min} a {max} desde la web; para más, evento a medida.",
+      "date": "Fecha",
+      "dateHint": "Con al menos {days} días de antelación.",
+      "zone": "Zona",
+      "extras": "Extras",
+      "allergies": "Alergias o intolerancias",
+      "allergiesPh": "Ej.: sin gluten, un vegetariano…"
+    },
+    "zoneQuote": "a consultar",
+    "zoneFree": "sin suplemento",
+    "perGuestShort": "por persona",
+    "table": {
+      "caption": "Precio total orientativo en Barcelona ciudad, IVA incluido",
+      "menu": "Menú",
+      "guests": "{n} pers.",
+      "note": "* Incluye el mínimo por servicio ({min}) o el mínimo de comensales del menú. Escríbeme y lo ajustamos."
+    },
+    "ticket": {
+      "title": "Comanda · estimación",
+      "noDate": "Fecha por decidir",
+      "total": "Total",
+      "note": "Estimación orientativa con IVA incluido. El presupuesto final te llega por WhatsApp.",
+      "thanks": "Gracias y buen provecho"
+    },
+    "terms": {
+      "deposit": "Señal al confirmar",
+      "cancel": "Cancelación gratis hasta",
+      "lead": "Antelación mínima",
+      "minimum": "Mínimo por servicio",
+      "days": "{n} días",
+      "daysBefore": "{n} días antes"
+    },
+    "privacyNote": "Al enviar se abrirá WhatsApp (servicio de Meta) con tu comanda. Consulta cómo tratamos tus datos en la",
+    "privacyLink": "política de privacidad"
+  },
+  "extras": {
+    "wine": {
+      "name": "Maridaje de vinos",
+      "text": "Cuatro vinos de pequeños productores del Penedès y el Priorat."
+    },
+    "cocktails": {
+      "name": "Cóctel de bienvenida",
+      "text": "Vermut o cóctel de autor para recibir a los invitados."
+    },
+    "tableware": {
+      "name": "Vajilla y mantelería",
+      "text": "Cerámica, cristalería y lino. Tú no pones nada."
+    },
+    "waiter": {
+      "name": "Camarero de sala",
+      "text": "Atiende la mesa y sirve el vino. Recomendado a partir de 10 comensales."
+    },
+    "class": {
+      "name": "Clase de cocina",
+      "text": "45 minutos cocinando conmigo antes de cenar."
+    }
+  },
+  "zones": {
+    "bcn": {
+      "name": "Barcelona ciudad",
+      "short": "Barcelona",
+      "places": "Ciutat Vella, Eixample, Gràcia, Sarrià-Sant Gervasi, Les Corts, Sant Martí y el resto de barrios."
+    },
+    "metro": {
+      "name": "Área metropolitana",
+      "short": "Área metropolitana",
+      "places": "L'Hospitalet, Badalona, Sant Cugat, Esplugues, Castelldefels, El Prat y alrededores."
+    },
+    "coast": {
+      "name": "Maresme, Sitges y Garraf",
+      "short": "Maresme · Garraf",
+      "places": "Sitges, Vilanova i la Geltrú, Alella, El Masnou, Mataró, Arenys de Mar y la costa."
+    },
+    "other": {
+      "name": "Otra zona",
+      "short": "Otra zona",
+      "places": "Costa Brava, Penedès, Montseny, Cerdanya… dime dónde y lo miramos."
+    }
+  },
+  "client": {
+    "comanda": {
+      "lineMenu": "{menu} × {guests}",
+      "lineMinimum": "Ajuste al mínimo ({min})",
+      "lineZone": "Desplazamiento · {zone}",
+      "quote": "a consultar",
+      "free": "incluido",
+      "perPerson": "{amount} por persona",
+      "custom": "A medida",
+      "customText": "Más de {max} comensales: evento a medida, hablamos.",
+      "zoneShort": "desplazamiento",
+      "noDate": "Fecha por decidir",
+      "status": "Total estimado: {total}",
+      "warn": {
+        "minGuests": "Este menú se cocina a partir de {n} personas: el precio se calcula para {n}.",
+        "waiter": "Desde {from} comensales recomiendo añadir camarero de sala.",
+        "zoneQuote": "El desplazamiento a esta zona te lo confirmo por WhatsApp.",
+        "minimum": "El mínimo por servicio es de {min} (sin contar el desplazamiento).",
+        "belowMin": "Calculado para el mínimo de comensales.",
+        "leadTime": "Necesito al menos {days} días de antelación: elige una fecha posterior."
+      },
+      "quoteMenu": "Menú a medida: te envío el presupuesto por WhatsApp."
+    },
+    "whatsapp": {
+      "default": "Hola, {chef}. Me gustaría reservar una velada con {brand}. ¿Qué fechas tienes libres?\n\nRef: {ref}",
+      "menu": "Hola, {chef}. Me interesa el {menu} para {guests} personas. ¿Tienes disponibilidad?\n\nRef: {ref}",
+      "occasion": "Hola, {chef}. Te escribo por «{occasion}». Había pensado en el {menu} para {guests} personas. ¿Qué fechas tienes?\n\nRef: {ref}",
+      "comanda": "Hola, {chef}. Esta es mi comanda:\n• Menú: {menu}\n• Personas: {guests}\n• Fecha: {date}\n• Zona: {zone}\n• Extras: {extras}\n• Estimación web: {total} ({perPerson}/pers.)\n• Alergias: {allergies}\n\nRef: {ref}",
+      "custom": "Hola, {chef}. Quiero organizar un evento a medida para {guests} personas.\n• Fecha: {date}\n• Zona: {zone}\n• Menú de referencia: {menu}\n• Alergias: {allergies}\n\nRef: {ref}",
+      "gift": "Hola, {chef}. Quiero regalar una velada ({menu}) a alguien especial. ¿Cómo funciona la tarjeta regalo?\n\nRef: {ref}",
+      "campaign": "Hola, {chef}. Me gustaría una velada en casa estas fiestas (Navidad, Fin de Año o Reyes). ¿Qué fechas tienes libres?\n\nRef: {ref}"
+    }
+  },
+  "about": {
+    "kicker": "El chef",
+    "title": "Alex Maza, *cocina saludable y gamberra*",
+    "lead": "Raíces tradicionales, mirada actual y provocadora.",
+    "body": [
+      "MaziXeff es el nombre bajo el que doy vida a una cocina precisa, libre y cuidada al detalle. Con una base sólida en la tradición, pero sin etiquetas: lo clásico se reinterpreta sin miedo, con respeto por el producto y ganas de sorprender.",
+      "Es para quien busca una experiencia honesta, sin adornos innecesarios y con carácter propio, en su propia mesa."
+    ],
+    "quote": "Cada plato es una declaración de intenciones: técnica, sabor y actitud.",
+    "sign": "— Alex",
+    "factsTitle": "Ficha rápida",
+    "facts": [
+      "Chef: Alex Maza, chef privado a domicilio en Barcelona y creador de MaziXeff; cocina saludable y gamberra, de raíces tradicionales y mirada actual",
+      "Zona: Barcelona ciudad (sin suplemento), área metropolitana (+30 €), Maresme, Sitges y Garraf (+60 €); otras zonas, a consultar",
+      "Precio: menús de 65, 85 y 120 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €",
+      "Comensales: de 2 a 16 (grupos mayores, evento a medida)",
+      "Incluye: compra en el mercado, cocina en tu casa, servicio en mesa y limpieza",
+      "Alergias: menús adaptados a los 14 alérgenos; opciones vegetariana, vegana y sin gluten",
+      "Idiomas: castellano, catalán e inglés",
+      "Reserva: por WhatsApp, con al menos 3 días de antelación y señal del 30 % al confirmar"
+    ],
+    "bio": "Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff, una cocina precisa, libre y cuidada al detalle que combina raíces tradicionales con una mirada actual y provocadora. Su cocina es saludable y gamberra: reinterpreta lo clásico con respeto por el producto, en casas, villas y empresas, para mesas de 2 a 16 personas.",
+    "jobTitle": "Chef privado"
+  },
+  "reviews": {
+    "kicker": "Reseñas",
+    "title": "Lo que se dice en la *sobremesa*",
+    "lead": "Opiniones de quienes ya han cenado con MaziXeff en casa.",
+    "summary": "· {count} reseñas en {source}",
+    "videoCaption": "Videorreseña de un cliente (pendiente de grabar).",
+    "trackLabel": "Reseñas de clientes",
+    "exampleNote": "EJEMPLO",
+    "prev": "Reseña anterior",
+    "next": "Reseña siguiente",
+    "seeAll": "Ver todas en {source}",
+    "write": "Deja tu reseña",
+    "origin": "Reseñas procedentes de {source}.",
+    "items": [
+      {
+        "text": "La cena de aniversario fue perfecta y la cocina quedó más limpia que antes.",
+        "meta": "Cliente de ejemplo · Aniversario · 2 pers."
+      },
+      {
+        "text": "El Menú Brasa en la terraza fue el centro de la fiesta. Repetiremos.",
+        "meta": "Cliente de ejemplo · Cumpleaños · 8 pers."
+      },
+      {
+        "text": "Adaptó todo el menú a una alergia al marisco sin que se notara.",
+        "meta": "Cliente de ejemplo · Cena familiar · 6 pers."
+      }
+    ]
+  },
+  "gallery": {
+    "kicker": "Galería",
+    "title": "Arroces, mar y *mesa*",
+    "lead": "Platos reales de Alex, tal como llegan a la mesa."
+  },
+  "area": {
+    "kicker": "Zona de servicio",
+    "title": "¿Vienes a *mi casa?* Sí.",
+    "lead": "Cocino en Barcelona y alrededores. El suplemento de desplazamiento depende de la zona y lo ves antes de reservar.",
+    "fee": {
+      "free": "Sin suplemento",
+      "plus": "+{amount}",
+      "quote": "A consultar"
+    },
+    "maps": "Abrir la zona en Google Maps",
+    "sea": "Mar Mediterráneo"
+  },
+  "faq": {
+    "kicker": "Preguntas frecuentes",
+    "title": "Lo que todo el mundo *pregunta*",
+    "more": "¿No encuentras tu duda? Pregúntame directamente: te respondo yo mismo.",
+    "ask": "Preguntar por WhatsApp",
+    "items": [
+      {
+        "q": "¿Cuánto cuesta un chef privado a domicilio en Barcelona?",
+        "a": "Entre 65 y 120 € por persona según el menú, IVA incluido, con un mínimo de 240 € por servicio. El menú a medida se presupuesta contigo. En Barcelona ciudad no hay suplemento de desplazamiento."
+      },
+      {
+        "q": "¿Qué incluye el precio?",
+        "a": "La compra en el mercado, la cocina en tu casa, el servicio en mesa y la cocina limpia al terminar. Maridaje, cóctel, vajilla, camarero y clase de cocina son extras opcionales."
+      },
+      {
+        "q": "¿Adaptas el menú a alergias, intolerancias o dietas?",
+        "a": "Sí. Todos los menús se adaptan a los 14 alérgenos y hay opciones vegetarianas, veganas y sin gluten. Dímelo al reservar y lo tengo en cuenta desde la compra. La información de alérgenos de cada plato está disponible a petición."
+      },
+      {
+        "q": "¿A qué zonas te desplazas?",
+        "a": "Barcelona ciudad sin suplemento, área metropolitana +30 € y Maresme, Sitges y Garraf +60 €. Costa Brava, Penedès y otras zonas, a consultar."
+      },
+      {
+        "q": "¿Cómo se reserva, se paga y se cancela?",
+        "a": "Por WhatsApp, con al menos 3 días de antelación. La fecha queda reservada con una señal del 30 % y el resto se paga el día de la velada. La cancelación es gratuita hasta 7 días antes, con devolución de la señal."
+      },
+      {
+        "q": "¿Para cuántas personas cocinas?",
+        "a": "De 2 a 16 comensales con los menús de la web; para grupos mayores, menú a medida. Desde 10 comensales recomiendo añadir camarero de sala."
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "Contacto",
+    "title": "¿Hablamos de tu *fecha?*",
+    "lead": "Cuéntame qué celebras, cuántos seréis y dónde. Te respondo yo mismo por WhatsApp.",
+    "gift": {
+      "title": "Regala una velada",
+      "text": "Una tarjeta regalo con el menú que elijas. Quien la recibe elige la fecha.",
+      "cta": "Regalar por WhatsApp"
+    },
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "hoursTitle": "Horario de respuesta",
+    "hours": "Todos los días, de 10:00 a 23:00",
+    "follow": "Sígueme en redes"
+  },
+  "footer": {
+    "tagline": "Alta cocina que se enciende en tu casa.",
+    "demo": "Web de demostración · datos de ejemplo",
+    "napTitle": "Contacto",
+    "hours": "Respondo todos los días de 10:00 a 23:00",
+    "socialTitle": "Redes",
+    "langTitle": "Idiomas",
+    "legalTitle": "Legal",
+    "legal": {
+      "legalNotice": "Aviso legal",
+      "privacy": "Privacidad",
+      "cookies": "Cookies"
+    },
+    "noCookies": "Esta web no usa cookies.",
+    "landingsTitle": "Zonas y eventos"
+  },
+  "notFound": {
+    "title": "Esta mesa no existe",
+    "text": "La página que buscas se ha quedado sin reserva. Vuelve al inicio y te enseño los menús.",
+    "cta": "Volver al inicio"
+  },
+  "media": {
+    "hero": "Alex Maza emplatando una serie de platos en la cocina",
+    "about.portrait": "Alex Maza, chef privado de MaziXeff, con chaqueta de cocina granate al aire libre",
+    "about.detail": "Detalle: manos con producto del mercado (tomates, hierbas, aceite)",
+    "menu.mercado": "Arroz meloso con almejas",
+    "menu.brasa": "Gambas a la plancha",
+    "menu.autor": "Ceviche con mango y cebolla morada",
+    "gallery.1": "Arroz de montaña con presa ibérica en paella",
+    "gallery.2": "Vídeo horizontal: llama del carbón y parrilla, cámara lenta",
+    "gallery.3": "Arroz caldoso",
+    "gallery.4": "Risotto con jamón ibérico",
+    "gallery.5": "Calamares rellenos con salsa y brotes",
+    "gallery.6": "Mariscada con gamba roja, cigalas y vieiras",
+    "gallery.7": "Porción de tarta de queso",
+    "reviews.video": "Videorreseña vertical de un cliente real, 20–30 s, con subtítulos",
+    "contact.bg": "Arroz con carne emplatado",
+    "menu.medida": "Buffet de un evento a medida frente al mar"
+  },
+  "landings": {
+    "sitges": {
+      "landing": {
+        "name": "Sitges y Garraf"
+      },
+      "meta": {
+        "title": "Chef privado en Sitges y el Garraf, a domicilio · MaziXeff",
+        "description": "Chef privado a domicilio en Sitges, Vilanova y el Garraf: cena de mercado o brasa en tu casa o villa desde 65 €/pers., servicio y limpieza incluidos."
+      },
+      "hero": {
+        "kicker": "Chef privado a domicilio · Sitges y Garraf",
+        "title": "Chef privado en Sitges. *Esta noche, el restaurante es tu terraza.*",
+        "lead": "En tu casa o en tu villa de vacaciones en Sitges, Vilanova o Sant Pere de Ribes: cena de mercado, servicio en mesa y la cocina impecable al terminar. Desplazamiento desde Barcelona: +60 €.",
+        "seal": "Chef privado · Sitges · a domicilio · "
+      }
+    },
+    "maresme": {
+      "landing": {
+        "name": "Maresme"
+      },
+      "meta": {
+        "title": "Chef a domicilio en el Maresme · MaziXeff",
+        "description": "Chef privado a domicilio en Alella, El Masnou, Mataró y todo el Maresme: menús de huerta, mar y brasa desde 65 €/pers., servicio y limpieza incluidos."
+      },
+      "hero": {
+        "kicker": "Chef privado a domicilio · Maresme",
+        "title": "Chef a domicilio en el Maresme: *la huerta y el mar, en tu mesa.*",
+        "lead": "Cocino en tu casa con producto de la comarca, de Alella a Arenys de Mar, pasando por El Masnou y Mataró. Servicio en mesa y cocina limpia al irme. Desplazamiento: +60 €.",
+        "seal": "Chef privado · Maresme · a domicilio · "
+      }
+    },
+    "empresas": {
+      "landing": {
+        "name": "Empresas"
+      },
+      "meta": {
+        "title": "Chef para eventos de empresa en Barcelona · MaziXeff",
+        "description": "Cenas de empresa y con clientes en Barcelona: chef privado en tu oficina, en casa o en un local alquilado. De 2 a 16 personas, IVA incluido y con factura."
+      },
+      "hero": {
+        "kicker": "Eventos de empresa · Barcelona",
+        "title": "Chef privado para tu evento de empresa, *sin reservar restaurante.*",
+        "lead": "Cenas con clientes o celebraciones de equipo en Barcelona, con menú a medida. En tu oficina, en casa o en un espacio alquilado, con factura."
+      }
+    }
+  },
+  "legalPages": {
+    "legalNotice": {
+      "meta": {
+        "title": "Aviso legal · MaziXeff",
+        "description": "Aviso legal de MaziXeff: titular, NIF, domicilio y contacto, condiciones de uso, propiedad intelectual e información de alérgenos (LSSI-CE)."
+      },
+      "title": "Aviso legal",
+      "intro": "Modelo orientativo (EJEMPLO): revísalo con tu asesor legal antes de publicar. Información exigida por el artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE). Última actualización: {updated}.",
+      "blocks": [
+        {
+          "h": "Titular del sitio web",
+          "p": [
+            "El sitio web {site} es titularidad de {owner}, con NIF {taxId} y domicilio en {address}.",
+            "Correo electrónico de contacto: {email}."
+          ]
+        },
+        {
+          "h": "Actividad",
+          "p": [
+            "Bajo la marca {brand}, el titular presta servicios de chef privado a domicilio: elaboración de menús en la casa o el espacio del cliente, con compra de producto, servicio en mesa y limpieza.",
+            "Los precios publicados incluyen IVA y son orientativos. El presupuesto definitivo se confirma por escrito antes de reservar."
+          ]
+        },
+        {
+          "h": "Condiciones de uso",
+          "p": [
+            "El acceso a esta web es gratuito y no requiere registro. Al usarla aceptas este aviso legal y te comprometes a hacerlo de forma lícita, sin dañar su funcionamiento ni sus contenidos.",
+            "La estimación del configurador no es una oferta vinculante: la reserva solo queda cerrada cuando el titular confirma fecha, menú y precio y se abona la señal."
+          ]
+        },
+        {
+          "h": "Propiedad intelectual e industrial",
+          "p": [
+            "Los textos, fotografías, vídeos, diseño y la marca {brand} pertenecen al titular o se usan con licencia. No está permitido reproducirlos, distribuirlos ni transformarlos sin autorización expresa, salvo para uso personal y privado."
+          ]
+        },
+        {
+          "h": "Responsabilidad",
+          "p": [
+            "El titular procura que la información sea correcta y esté actualizada, pero no garantiza la ausencia de errores ni la disponibilidad continua de la web.",
+            "No responde de los daños derivados de un uso indebido ni del contenido de los servicios de terceros enlazados (WhatsApp, redes sociales, Google Maps), que se rigen por sus propias condiciones."
+          ]
+        },
+        {
+          "h": "Información sobre alérgenos",
+          "p": [
+            "Conforme al Reglamento (UE) 1169/2011 y al Real Decreto 126/2015, la información sobre los 14 alérgenos de declaración obligatoria presentes en cada plato está disponible a petición, antes de reservar y el día del servicio. Indica tus alergias o intolerancias al hacer la reserva."
+          ]
+        },
+        {
+          "h": "Legislación y jurisdicción",
+          "p": [
+            "Este aviso legal se rige por la legislación española. Cualquier controversia se someterá a los juzgados y tribunales que correspondan según la ley; si actúas como consumidor, a los de tu domicilio."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "meta": {
+        "title": "Política de privacidad · MaziXeff",
+        "description": "Cómo trata MaziXeff tus datos al reservar por WhatsApp, correo o teléfono: finalidades, base jurídica, conservación y tus derechos (RGPD y LOPDGDD)."
+      },
+      "title": "Política de privacidad",
+      "intro": "Modelo orientativo (EJEMPLO): revísalo con tu asesor legal antes de publicar. Aquí te explicamos cómo tratamos tus datos personales conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD). Última actualización: {updated}.",
+      "blocks": [
+        {
+          "h": "Responsable del tratamiento",
+          "p": [
+            "{owner}, con NIF {taxId} y domicilio en {address}. Para cualquier cuestión de privacidad: {email}."
+          ]
+        },
+        {
+          "h": "Qué datos tratamos",
+          "p": [
+            "Esta web no tiene formularios que envíen datos a nuestro servidor. Solo tratamos los datos que tú nos envías por WhatsApp, correo electrónico o teléfono: nombre, teléfono o correo electrónico, fecha y lugar del servicio, número de comensales, menú y extras elegidos, y lo que decidas contarnos.",
+            "Las alergias, intolerancias o necesidades dietéticas son datos de salud (categoría especial). Solo los tratamos con tu consentimiento explícito (art. 9.2.a RGPD), que nos das al comunicárnoslos para este fin, y únicamente para preparar tu menú con seguridad.",
+            "El proveedor de alojamiento puede registrar datos técnicos de acceso (dirección IP, fecha y página visitada) con fines de seguridad."
+          ]
+        },
+        {
+          "h": "Para qué los usamos",
+          "p": [
+            "Responder a tus consultas y enviarte disponibilidad y presupuesto; gestionar la reserva, la señal, el servicio y la factura; adaptar el menú a tus alergias o dietas, y cumplir nuestras obligaciones legales.",
+            "No enviamos publicidad ni cedemos tus datos con fines comerciales."
+          ]
+        },
+        {
+          "h": "Base jurídica",
+          "p": [
+            "Medidas precontractuales a petición tuya y ejecución del contrato de servicio (art. 6.1.b RGPD): consultas, presupuesto y reserva.",
+            "Consentimiento explícito (arts. 6.1.a y 9.2.a RGPD): datos de salud sobre alergias o intolerancias. Puedes retirarlo cuando quieras, sin que afecte a lo tratado antes; sin ese dato no podremos garantizar un menú adaptado.",
+            "Obligación legal (art. 6.1.c RGPD): facturación y contabilidad. Interés legítimo (art. 6.1.f RGPD): seguridad de la web."
+          ]
+        },
+        {
+          "h": "Cuánto tiempo los conservamos",
+          "p": [
+            "Consultas que no acaban en reserva: hasta 12 meses desde el último contacto. Datos de clientes: mientras dure la relación y, después, durante los plazos legales (por ejemplo, 6 años para facturas y documentación contable).",
+            "Datos de alergias: hasta el día del servicio y, como máximo, 3 meses después, salvo que nos pidas guardarlos para próximas reservas."
+          ]
+        },
+        {
+          "h": "Destinatarios y transferencias internacionales",
+          "p": [
+            "No vendemos ni cedemos tus datos. Solo acceden a ellos:",
+            "WhatsApp (Meta Platforms Ireland Ltd.), si nos escribes por ese canal. Meta actúa como tercero bajo su propia política de privacidad y puede transferir datos fuera del Espacio Económico Europeo (por ejemplo, a EE. UU.) con garantías adecuadas: el Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo de la Comisión Europea.",
+            "Los proveedores de alojamiento web y de correo, como encargados del tratamiento con contrato (art. 28 RGPD), y la asesoría fiscal o las administraciones públicas cuando la ley lo exija."
+          ]
+        },
+        {
+          "h": "Tus derechos",
+          "p": [
+            "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento, escribiendo a {email}. Si hace falta, te pediremos que acredites tu identidad. Te respondemos en el plazo de un mes."
+          ]
+        },
+        {
+          "h": "Reclamación ante la AEPD",
+          "p": [
+            "Si crees que no hemos tratado bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es). Te agradeceremos que antes nos escribas para intentar resolverlo."
+          ]
+        },
+        {
+          "h": "Decisiones automatizadas",
+          "p": [
+            "No tomamos decisiones automatizadas ni elaboramos perfiles. El configurador calcula una estimación de precio en tu navegador; no se guarda ni se envía a ningún sitio hasta que tú decides mandarla por WhatsApp."
+          ]
+        },
+        {
+          "h": "Menores de edad",
+          "p": [
+            "Nuestros servicios se contratan por personas mayores de edad. Si tienes menos de 14 años, no nos envíes datos personales sin el consentimiento de tus padres o tutores (art. 7 LOPDGDD). Si detectamos datos de un menor sin ese consentimiento, los borraremos."
+          ]
+        },
+        {
+          "h": "Cambios en esta política",
+          "p": [
+            "Podemos actualizar esta política para adaptarla a cambios legales o del servicio. La fecha de la última versión aparece al principio."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Política de cookies · MaziXeff",
+        "description": "MaziXeff no usa cookies: sin analítica ni terceros. Solo guardamos tu preferencia de tema claro u oscuro en tu navegador, y te explicamos cómo borrarla."
+      },
+      "title": "Política de cookies",
+      "intro": "Modelo orientativo (EJEMPLO): revísalo con tu asesor legal antes de publicar. En resumen: esta web no usa cookies. Última actualización: {updated}.",
+      "blocks": [
+        {
+          "h": "¿Usa cookies esta web?",
+          "p": [
+            "No. {site} no instala cookies propias ni de terceros: ni de análisis, ni de publicidad, ni de redes sociales. Por eso no verás ningún banner de cookies."
+          ]
+        },
+        {
+          "h": "Qué guardamos en tu navegador",
+          "p": [
+            "Solo una cosa: si cambias entre modo claro y oscuro, guardamos esa preferencia en el almacenamiento local (localStorage) de tu navegador para recordarla en tu próxima visita.",
+            "Es un dato técnico que no te identifica, no se envía a ningún servidor y solo se guarda cuando tú lo pides. Por eso está exento de consentimiento (art. 22.2 LSSI-CE)."
+          ]
+        },
+        {
+          "h": "Sin analítica ni servicios de terceros",
+          "p": [
+            "No usamos herramientas de analítica, píxeles de seguimiento ni contenidos incrustados de terceros. Las tipografías se sirven desde nuestro propio servidor, así que al cargar la web tu navegador no se conecta a servicios externos."
+          ]
+        },
+        {
+          "h": "Enlaces externos",
+          "p": [
+            "Los botones de WhatsApp y los enlaces a redes sociales o a Google Maps te llevan a servicios de terceros. Al abrirlos se aplican sus propias políticas de privacidad y de cookies."
+          ]
+        },
+        {
+          "h": "Cómo borrar la preferencia guardada",
+          "p": [
+            "Puedes eliminarla cuando quieras borrando los datos de este sitio en la configuración de tu navegador (normalmente en Privacidad › Borrar datos de navegación › Cookies y otros datos de sitios). La web seguirá funcionando con el tema por defecto."
+          ]
+        },
+        {
+          "h": "Cambios en esta política",
+          "p": [
+            "Si algún día incorporamos cookies que necesiten tu consentimiento, como las de analítica, actualizaremos esta política y te pediremos permiso antes de instalarlas."
+          ]
+        }
+      ]
+    }
+  }
+}

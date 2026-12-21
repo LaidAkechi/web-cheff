@@ -21,7 +21,7 @@
   }
   .is-compact .hdr { min-height: 3.5rem; }
   .brand { margin-right: auto; text-decoration: none; }
-  /* Wordmark «Mazicheff»: una sola pieza tipográfica, con la llama como símbolo. */
+  /* Wordmark «MaziXeff»: una sola pieza tipográfica, con la campana (cloche) del logo como símbolo. */
   .brand-mark {
     display: inline-flex;
     align-items: center;
@@ -105,7 +105,7 @@
   [data-theme="light"] .theme-toggle .i-sun { display: block; }
   [data-theme="light"] .theme-toggle .i-moon { display: none; }
 
-  /* Texto solo para lectores de pantalla (como .vh) en el CTA del header < 26em (cabe «Mazicheff») y en el FAB < 48em. */
+  /* Texto solo para lectores de pantalla (como .vh) en el CTA del header < 26em (cabe «MaziXeff») y en el FAB < 48em. */
   @media (max-width: 25.99em) {
     .hdr-cta { width: 2.5rem; padding: 0; }
     .hdr-cta span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

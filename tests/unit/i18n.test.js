@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { tr, lookup, interpolate } from '../../src/lib/i18n.js';
 
 const read = (p) => readFileSync(new URL(`../../${p}`, import.meta.url), 'utf8');
-const site = JSON.parse(read('sites/mazicheff/site.json'));
+const site = JSON.parse(read('sites/mazixeff/site.json'));
 
 test('tr busca por ruta e interpola', () => {
   const d = { a: { b: 'Hola {name}', n: 3 }, list: [{ q: 'x' }] };
@@ -31,7 +31,7 @@ test('cada clave client.comanda.* / whatsapp.* que usa el cliente existe en todo
   ]);
   assert.ok(keys.size > 15, [...keys].join(' '));
   for (const locale of site.site.locales) {
-    const client = JSON.parse(read(`sites/mazicheff/content/${locale}.json`)).client;
+    const client = JSON.parse(read(`sites/mazixeff/content/${locale}.json`)).client;
     for (const k of keys) assert.equal(typeof lookup(client, k), 'string', `${locale}: client.${k}`);
   }
 });

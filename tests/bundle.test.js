@@ -90,7 +90,7 @@ describe('src/lib: puro (sin imports) y compatible con el bundler', () => {
   }
 });
 
-for (const [name, siteDir] of [['fixture mini-site', FIXTURE], ['sites/mazicheff', SITE]]) {
+for (const [name, siteDir] of [['fixture mini-site', FIXTURE], ['sites/mazixeff', SITE]]) {
   it(`bundle de ${name}: vm.Script y node --check`, async () => {
     const r = await buildTo(siteDir);
     for (const f of [r.assets.js, r.assets.theme]) {

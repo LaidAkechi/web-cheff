@@ -1,5 +1,5 @@
 // tests/html.test.js — structural/a11y/SEO/CSP checks over a dist built in a temp dir. Owner: devops.
-// Runs on the fixture and on Mazicheff.
+// Runs on the fixture and on MaziXeff.
 import { describe, it, before } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
@@ -9,7 +9,7 @@ import { loadHeadersConfig, cspString, analyticsInfo } from '../src/core/csp.js'
 
 const targets = [
   ['fixture mini-site', FIXTURE],
-  ['sites/mazicheff', SITE],
+  ['sites/mazixeff', SITE],
 ];
 const EMPH = /\*[^*\n]+\*/; // *énfasis* of headlines must never reach plain-text outputs
 const ldOf = (html) => JSON.parse(scripts(html).find((s) => s.attrs.type === 'application/ld+json').body)['@graph'];

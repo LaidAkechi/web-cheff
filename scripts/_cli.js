@@ -9,7 +9,7 @@ export { ROOT };
 if (Number(process.versions.node.split('.')[0]) < 22) fail(`Hace falta Node 22 o superior (tienes ${process.version})`);
 
 export const COMMON = {
-  site: { type: 'string', default: 'sites/mazicheff' },
+  site: { type: 'string', default: 'sites/mazixeff' },
   out: { type: 'string', default: 'dist' },
   target: { type: 'string', default: 'web' },
   strict: { type: 'boolean', default: false },

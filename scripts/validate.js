@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run validate [-- --site sites/mazicheff --strict]
+// npm run validate [-- --site sites/mazixeff --strict]
 // Schema of site.json + content (src/core/validate.js). Lists the media still without src (placeholders).
 import { resolve } from 'node:path';
 import { loadSite, loadEngine, engineDir } from '../src/core/load.js';

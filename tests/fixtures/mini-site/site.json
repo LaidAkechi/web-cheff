@@ -1,5 +1,5 @@
 {
-  "$comment": "Fixture del motor: 2 idiomas, 3 secciones, motor propio en ./engine. Demuestra que src/core no depende de Mazicheff.",
+  "$comment": "Fixture del motor: 2 idiomas, 3 secciones, motor propio en ./engine. Demuestra que src/core no depende de MaziXeff.",
   "demo": true,
   "verified": false,
   "engine": "engine",

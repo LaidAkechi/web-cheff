@@ -1,0 +1,206 @@
+{
+  "demo": true,
+  "verified": false,
+
+  "site": {
+    "brand": "MaziXeff",
+    "chefName": "Alex Maza",
+    "url": "https://mazixeff.example",
+    "defaultLocale": "es",
+    "locales": ["es", "ca", "en"],
+    "localeNames": { "es": "Español", "ca": "Català", "en": "English" },
+    "leadTimeDays": 3
+  },
+
+  "contact": {
+    "whatsapp": "34649632924",
+    "phone": "+34 649 63 29 24",
+    "email": "alex.maza@hotmail.com",
+    "address": {
+      "street": "Carrer de l'Exemple 12",
+      "showStreet": false,
+      "postalCode": "08001",
+      "locality": "Barcelona",
+      "region": "Catalunya",
+      "country": "ES"
+    },
+    "geo": { "lat": 41.3851, "lng": 2.1734 },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barcelona",
+    "openingHours": ["Mo-Su 10:00-23:00"]
+  },
+
+  "social": [
+    { "network": "instagram", "url": "https://instagram.com/" },
+    { "network": "tiktok", "url": "https://tiktok.com/" },
+    { "network": "facebook", "url": "https://facebook.com/" }
+  ],
+
+  "theme": {
+    "defaultMode": "light",
+    "tokens": {
+      "dark": {
+        "--c-bg": "#0A1724",
+        "--c-surface": "#12273A",
+        "--c-text": "#F5F9FC",
+        "--c-muted": "#A3B6C6",
+        "--c-accent": "#7CC8F5",
+        "--c-accent-ink": "#0A1724",
+        "--c-accent-2": "#FF8FB3",
+        "--c-olive": "#9BD58A",
+        "--c-glow": "#3FA9F5",
+        "--c-paper": "#F5FAFE",
+        "--c-paper-ink": "#0B1722",
+        "--c-paper-accent": "#0B6BC0",
+        "--c-tape": "#CFEAFB",
+        "--c-tape-ink": "#0B1722"
+      },
+      "light": {
+        "--c-bg": "#F3F9FD",
+        "--c-surface": "#FFFFFF",
+        "--c-text": "#0B1722",
+        "--c-muted": "#46596A",
+        "--c-accent": "#0B6BC0",
+        "--c-accent-ink": "#FFFFFF",
+        "--c-accent-2": "#C2185B",
+        "--c-olive": "#2E7D32",
+        "--c-glow": "#7CC8F5",
+        "--c-paper": "#FFFFFF",
+        "--c-paper-ink": "#0B1722",
+        "--c-paper-accent": "#0B6BC0",
+        "--c-tape": "#CFEAFB",
+        "--c-tape-ink": "#0B1722"
+      }
+    }
+  },
+
+  "seo": {
+    "ogImage": "media/fotos/og-mazixeff.jpg",
+    "priceRange": "65–120 €",
+    "servesCuisine": ["Mediterránea", "Tradicional", "Arroces", "Marisco"],
+    "includeRatingSchema": false,
+    "googleBusinessUrl": "",
+    "reviewWriteUrl": "",
+    "aiCrawlers": "allow",
+    "llmsTxt": true
+  },
+
+  "campaign": { "enabled": true, "until": "2027-01-06", "template": "campaign" },
+
+  "analytics": { "provider": "none", "domain": "", "src": "" },
+
+  "landings": [
+    { "slug": "sitges", "zone": "coast", "sections": ["hero", "proof", "menus", "configurator", "reviews", "area", "faq", "contact"] },
+    { "slug": "maresme", "zone": "coast", "sections": ["hero", "proof", "menus", "configurator", "reviews", "area", "faq", "contact"] },
+    { "slug": "empresas", "zone": "bcn", "sections": ["hero", "proof", "occasions", "menus", "configurator", "area", "faq", "contact"] }
+  ],
+
+  "budgets": { "htmlKb": 50, "cssKb": 30, "jsKb": 15, "fontsKb": 150 },
+
+  "sections": [
+    { "id": "hero", "enabled": true },
+    { "id": "proof", "enabled": false, "variant": "bar" },
+    { "id": "occasions", "enabled": false, "nav": true },
+    { "id": "menus", "enabled": true, "nav": true, "variant": "cards" },
+    { "id": "reviews", "enabled": true, "nav": true },
+    { "id": "journey", "enabled": true, "nav": true },
+    { "id": "configurator", "enabled": true, "nav": true, "variant": "ticket" },
+    { "id": "about", "enabled": true, "nav": true },
+    { "id": "gallery", "enabled": true, "props": { "items": ["gallery.1", "gallery.2", "gallery.3", "gallery.4", "gallery.5", "gallery.6", "gallery.7"] } },
+    { "id": "area", "enabled": false },
+    { "id": "faq", "enabled": true, "nav": true },
+    { "id": "contact", "enabled": true }
+  ],
+
+  "media": {
+    "hero":           { "type": "photo", "src": "media/fotos/alex-maza-chef-privado-emplatando.jpg", "width": 1148, "height": 1148, "ratio": "16/9", "focal": "top" },
+    "about.portrait": { "type": "photo", "src": "media/fotos/alex-maza-chef-privado-retrato.jpg", "width": 1200, "height": 1075, "ratio": "4/5", "focal": "top" },
+    "about.detail":   { "type": "photo", "src": "", "ratio": "1/1" },
+    "menu.mercado":   { "type": "photo", "src": "media/fotos/arroz-meloso-almejas.jpg", "width": 1080, "height": 812, "ratio": "4/3" },
+    "menu.brasa":     { "type": "photo", "src": "media/fotos/gambas-a-la-plancha.jpg", "width": 739, "height": 544, "ratio": "4/3" },
+    "menu.autor":     { "type": "photo", "src": "media/fotos/ceviche-mango-cebolla-morada.jpg", "width": 1200, "height": 1200, "ratio": "4/3" },
+    "menu.medida":    { "type": "photo", "src": "media/fotos/buffet-evento-frente-al-mar.jpg", "width": 768, "height": 768, "ratio": "4/3" },
+    "gallery.1":      { "type": "photo", "src": "media/fotos/arroz-de-montana-presa-iberica.jpg", "width": 960, "height": 1184, "ratio": "4/5", "span": "tall" },
+    "gallery.2":      { "type": "video", "src": "", "poster": "", "ratio": "16/9", "span": "wide" },
+    "gallery.3":      { "type": "photo", "src": "media/fotos/arroz-caldoso.jpg", "width": 899, "height": 899, "ratio": "1/1" },
+    "gallery.4":      { "type": "photo", "src": "media/fotos/risotto-jamon-iberico.jpg", "width": 924, "height": 695, "ratio": "1/1" },
+    "gallery.5":      { "type": "photo", "src": "media/fotos/calamar-relleno.jpg", "width": 1600, "height": 1202, "ratio": "16/9", "span": "wide" },
+    "gallery.6":      { "type": "photo", "src": "media/fotos/mariscada-gamba-roja-vieiras.jpg", "width": 1109, "height": 834, "ratio": "4/3" },
+    "gallery.7":      { "type": "photo", "src": "media/fotos/tarta-de-queso.jpg", "width": 1135, "height": 853, "ratio": "1/1" },
+    "reviews.video":  { "type": "photo", "src": "media/demo/resena-persona.svg", "width": 900, "height": 1600, "ratio": "9/16" },
+    "contact.bg":     { "type": "photo", "src": "media/fotos/arroz-con-carne-mesa.jpg", "width": 1135, "height": 853, "ratio": "21/9" }
+  },
+
+  "menus": [
+    { "id": "mercado", "pricePerGuest": 65, "minGuests": 2, "courses": 5, "diet": ["vegetarianOption", "veganOption", "glutenFreeOption"] },
+    { "id": "brasa", "pricePerGuest": 85, "minGuests": 4, "courses": 6, "diet": ["glutenFreeOption"], "featured": true },
+    { "id": "autor", "pricePerGuest": 120, "minGuests": 2, "courses": 9, "diet": ["glutenFreeOption"] },
+    { "id": "medida", "pricePerGuest": null, "minGuests": 2, "courses": null, "diet": ["vegetarianOption", "veganOption", "glutenFreeOption"] }
+  ],
+
+  "extras": [
+    { "id": "wine", "pricePerGuest": 32 },
+    { "id": "cocktails", "pricePerGuest": 18 },
+    { "id": "tableware", "pricePerGuest": 9 },
+    { "id": "waiter", "flat": 140 },
+    { "id": "class", "flat": 90 }
+  ],
+
+  "zones": [
+    { "id": "bcn", "fee": 0, "areaServed": ["Barcelona"] },
+    { "id": "metro", "fee": 30, "areaServed": ["L'Hospitalet de Llobregat", "Badalona", "Sant Cugat del Vallès", "Esplugues de Llobregat", "Castelldefels", "El Prat de Llobregat"] },
+    { "id": "coast", "fee": 60, "areaServed": ["Sitges", "Vilanova i la Geltrú", "Sant Pere de Ribes", "Alella", "El Masnou", "Mataró", "Arenys de Mar"] },
+    { "id": "other", "fee": null }
+  ],
+
+  "pricing": {
+    "currency": "EUR",
+    "minGuests": 2,
+    "quoteMaxGuests": 16,
+    "defaultGuests": 4,
+    "defaultMenu": "brasa",
+    "minimumSpend": 240,
+    "vatIncluded": true,
+    "waiterRecommendedFrom": 10,
+    "depositPct": 30,
+    "freeCancellationDays": 7
+  },
+
+  "occasions": [
+    { "id": "romantic", "icon": "heart", "menu": "autor", "guests": 2 },
+    { "id": "friends", "icon": "users", "menu": "brasa", "guests": 8 },
+    { "id": "family", "icon": "home", "menu": "mercado", "guests": 6 },
+    { "id": "corporate", "icon": "briefcase", "menu": "medida", "guests": 10, "landing": "empresas" },
+    { "id": "villa", "icon": "sun", "menu": "mercado", "guests": 8 },
+    { "id": "class", "icon": "chef", "menu": "mercado", "guests": 4 },
+    { "id": "gift", "icon": "gift", "menu": "autor", "guests": 2 }
+  ],
+
+  "stats": [
+    { "key": "years", "value": 12, "suffix": "" },
+    { "key": "dinners", "value": 850, "suffix": "+" },
+    { "key": "allergens", "value": 14, "suffix": "" },
+    { "key": "local", "value": 90, "suffix": "%" }
+  ],
+
+  "reviews": {
+    "rating": 4.9,
+    "count": 127,
+    "items": 3,
+    "sources": [{ "name": "Google", "url": "" }]
+  },
+
+  "legalEntity": {
+    "name": "Alex Maza (EJEMPLO)",
+    "taxId": "00000000T",
+    "address": "Dirección fiscal de ejemplo, 08001 Barcelona, España",
+    "email": "alex.maza@hotmail.com",
+    "registry": "",
+    "updated": "2026-12-21"
+  },
+
+  "pages": [
+    { "slug": "aviso-legal", "type": "legal", "key": "legalNotice" },
+    { "slug": "privacidad", "type": "legal", "key": "privacy" },
+    { "slug": "cookies", "type": "legal", "key": "cookies" }
+  ]
+}

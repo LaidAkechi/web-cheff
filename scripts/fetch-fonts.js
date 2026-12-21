@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// npm run fetch-fonts [-- --site sites/mazicheff --force]
+// npm run fetch-fonts [-- --site sites/mazixeff --force]
 // Downloads ONCE the self-hosted fonts (woff2) from jsDelivr (Fontsource, pinned versions) into sites/<slug>/fonts/, writes fonts.lock.json (sha256)
 // and OFL.txt. The fonts are versioned with the site: this only runs again to change families or versions.
 // Behind a corporate proxy on Node 22: set NODE_USE_ENV_PROXY=1 together with HTTPS_PROXY.

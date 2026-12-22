@@ -175,7 +175,9 @@
     background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--c-accent) 7%, var(--c-bg)));
   }
   .ft { display: grid; gap: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
-  .ft-word .brand-mark { font-size: clamp(3rem, 2rem + 6vw, 6rem); }
+  /* El tamaño sigue al ancho de su columna (cqi) para que «MaziXeff» nunca invada la columna de al lado. */
+  .ft-brand { container-type: inline-size; }
+  .ft-word .brand-mark { font-size: clamp(2.25rem, 17cqi, 4.5rem); }
   .ft-tag { max-width: 22rem; margin-block: 1rem; color: var(--c-muted); font: italic 400 var(--fs-1)/1.35 var(--ff-display); }
   .ft-h {
     margin-block: 0 1rem;

@@ -9,7 +9,7 @@ for (const m of Object.values(site.media)) { m.src = ''; delete m.width; delete 
 site.media.hero.type = 'video';
 site.media['reviews.video'].type = 'video';
 const content = { media: Object.fromEntries(Object.keys(site.media).map((k) => [k, `pista ${k}`])) };
-content.media['menu.brasa'] = 'Pescado <entero> & brasas';
+content.media['menu.gastronomico'] = 'Pescado <entero> & brasas';
 const UI = { 'ui.ph.photo': 'FOTO', 'ui.ph.video': 'VÍDEO', 'ui.ph.pending': 'Pendiente' };
 const ctx = (s = site) => ({ site: s, content, locale: 'es', t: (k) => UI[k], asset: (p) => `../${p}` });
 const withSrc = (key, m) => { const s = structuredClone(site); Object.assign(s.media[key], m); return s; };
@@ -18,13 +18,13 @@ const ALLOWED = new Set(['ph', 'media', ...RATIOS.map((r) => 'r-' + r.replace('/
 const classes = (html) => [...String(html).matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(/\s+/));
 
 test('placeholder visible: FOTO, pista escapada, clave solo en data-key, aria-label', () => {
-  const out = String(renderMedia(ctx(), 'menu.brasa'));
+  const out = String(renderMedia(ctx(), 'menu.gastronomico'));
   assert.match(out, /^<figure class="ph r-4-3 f-center"/);
   assert.match(out, /data-placeholder="photo"/);
   assert.match(out, /role="img"/);
   assert.match(out, /aria-label="Pendiente: foto — Pescado &lt;entero&gt; &amp; brasas"/);
   assert.match(out, /<b>FOTO<\/b>/);
-  assert.match(out, /data-key="menu\.brasa"/);
+  assert.match(out, /data-key="menu\.gastronomico"/);
   assert.ok(!out.includes('<code'), 'la clave técnica no se muestra al visitante');
   assert.ok(!out.includes('style='));
 });
@@ -43,15 +43,15 @@ test('placeholder de vídeo y span', () => {
 });
 
 test('con src: <img> lazy con width/height y alt; priority → eager + fetchpriority', () => {
-  const s = withSrc('menu.brasa', { src: 'media/brasa.jpg', width: 1600, height: 1200 });
-  const out = String(renderMedia(ctx(s), 'menu.brasa'));
+  const s = withSrc('menu.gastronomico', { src: 'media/brasa.jpg', width: 1600, height: 1200 });
+  const out = String(renderMedia(ctx(s), 'menu.gastronomico'));
   assert.match(out, /^<img /);
   assert.match(out, /src="\.\.\/media\/brasa\.jpg"/);
   assert.match(out, /loading="lazy"/);
   assert.match(out, /decoding="async"/);
   assert.match(out, /width="1600" height="1200"/);
   assert.match(out, /alt="Pescado &lt;entero&gt; &amp; brasas"/);
-  const pri = String(renderMedia(ctx(s), 'menu.brasa', { priority: true }));
+  const pri = String(renderMedia(ctx(s), 'menu.gastronomico', { priority: true }));
   assert.match(pri, /loading="eager"/);
   assert.match(pri, /fetchpriority="high"/);
 });

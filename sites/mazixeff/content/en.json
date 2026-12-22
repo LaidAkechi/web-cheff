@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Private chef in Barcelona, at your home or villa · MaziXeff",
-    "description": "Private chef in Barcelona for homes and villas. Healthy, cheeky cooking: rice, seafood and market menus from €65 pp. Shopping and clean-up included.",
+    "description": "Private chef in Barcelona for homes and villas. Healthy, cheeky cooking: live-cooked rice and seafood from €100 pp. Shopping and clean-up included.",
     "serviceName": "Private chef at home"
   },
   "ui": {
@@ -90,7 +90,7 @@
     "items": {
       "romantic": {
         "title": "A dinner for two you'll both remember",
-        "text": "An anniversary, a proposal or just because. Nine courses, candlelight and nobody rushing you."
+        "text": "An anniversary, a proposal or just because. Carabinero prawn rice, candlelight and nobody rushing you."
       },
       "friends": {
         "title": "Friends around the fire",
@@ -120,7 +120,7 @@
   },
   "menus": {
     "kicker": "Menus",
-    "title": "Three menus and one *made for you*",
+    "title": "Four menus and one *bespoke*",
     "lead": "Prices per guest, VAT included. Every menu adapts to allergies and diets.",
     "filter": {
       "label": "Filter by diet",
@@ -148,47 +148,56 @@
       "Same-day shopping at the market",
       "Cooking in your kitchen, with my own equipment",
       "Table service, course by course",
-      "A clean kitchen and rubbish taken out at the end"
+      "A clean kitchen and rubbish taken out at the end",
+      "Bread and water included"
     ],
     "allergens": "Information on the 14 EU allergens is available for every dish, in line with Regulation (EU) 1169/2011.",
     "items": {
-      "mercado": {
-        "name": "Market Menu",
-        "tagline": "The best of the market that same morning. The produce writes the menu.",
+      "temporada": {
+        "name": "Seasonal Menu",
+        "tagline": "It changes with every season: two starters of the moment, rice cooked live and a house dessert.",
         "dishes": [
-          "Catalan country bread, hanging tomatoes and Arbequina olive oil",
-          "Chilled seasonal soup",
-          "Creamy rice of the day",
-          "Fish fresh from the fish market, baked a la llauna",
-          "Crema catalana, caramelised to order"
+          "Two starters made with the produce of the season",
+          "Rice cooked live, your choice: Sea, Carnivore or Garden",
+          "Seasonal dessert",
+          "Spring: spring salad with strawberries, feta and avocado; chilled white asparagus soup with smoked salmon and burrata; Strawberry Cloud",
+          "Summer: beach salad with nectarine and burrata; queen scallops with mango sauce; Mediterranean Kiss",
+          "Autumn: autumn salad with pumpkin, feta and pomegranate; crispy pork cheek with sweet potato cream; Golden Autumn",
+          "Winter: winter salad with roast sweet potato and beetroot; prawn carpaccio with a citrus emulsion; Winter Orange"
         ]
       },
-      "brasa": {
-        "name": "Fire Menu",
-        "tagline": "Live fire on your terrace, sharing plates and the smell of embers until dessert.",
+      "experiencia": {
+        "name": "Experience Menu",
+        "tagline": "Sharing plates in the middle, rice cooked live in front of you and a sweet finish.",
         "dishes": [
-          "House gilda and vermouth",
-          "Chargrilled octopus with smoked potato",
-          "Vegetables roasted in the embers",
-          "Ibérico pork presa or whole fish over charcoal",
-          "Ember-baked potatoes with allioli",
-          "Grilled pineapple with vanilla ice cream"
-        ],
-        "note": "Needs a terrace, garden or barbecue. If there isn't one, I cook it on the plancha."
+          "Seasonal tomato salad with creamy burrata, basil oil and extra virgin olive oil",
+          "Crystal bread with Ibérico ham",
+          "Tuna tartare with Japanese dressing, mango, avocado and wakame",
+          "Rice cooked live, your choice: Sea, Carnivore or Garden",
+          "Cheesecake with passion fruit coulis and a crunchy crumble"
+        ]
       },
-      "autor": {
-        "name": "Signature Menu",
-        "tagline": "Nine courses, from oyster to chocolate and salt: this is where I let loose.",
+      "gastronomico": {
+        "name": "Gastronomic Menu",
+        "tagline": "Top-quality produce and Sea Fire: the carabinero prawn rice is cooked live, in full view.",
         "dishes": [
-          "Olive, anchovy and guindilla pepper in one bite",
-          "Crisp coca flatbread with escalivada",
-          "Oyster with cava granita",
-          "Red prawn tartare with citrus",
-          "Slow-cooked egg with wild mushrooms",
-          "Market fish al pil-pil",
-          "Lamb royale with its own jus",
-          "Yoghurt and red berry pre-dessert",
-          "Chocolate, olive oil and salt"
+          "Courgette carpaccio with candied grapes, burrata, Ibérico ham, toasted pine nuts and basil oil",
+          "Grandma's steak tartare on an umami yolk",
+          "Octopus asleep on a violet bed, with La Vera paprika oil and saffron allioli",
+          "Sea Fire, cooked live: carabinero prawn and queen scallop rice",
+          "The last indulgence: traditional Sacher"
+        ]
+      },
+      "estrella": {
+        "name": "Star Menu",
+        "tagline": "The house's big menu, for celebrating in style, with lobster rice cooked live.",
+        "dishes": [
+          "Aperitif: beetroot hummus with crudités",
+          "Artichoke essence, confit with Ibérico ham and grated foie gras",
+          "Mediterranean Red: marinated red prawn on toast",
+          "Pirate waffle with pulled pork, smoked cheese, cured yolk sauce and toasted corn",
+          "Poseidon's rice, cooked live: lobster rice",
+          "Little temptations: a tasting of the day's desserts"
         ]
       },
       "medida": {
@@ -370,7 +379,7 @@
     "facts": [
       "Chef: Alex Maza, creator of MaziXeff. Healthy, cheeky cooking rooted in tradition",
       "Area: Barcelona city (no supplement), Greater Barcelona (+€30), Maresme, Sitges and Garraf (+€60); other areas on request",
-      "Price: set menus at €65, €85 and €120 per guest, VAT included; bespoke menu on request; minimum €240 per booking",
+      "Price: set menus at €100, €140 and €180 per guest, VAT included; bespoke menu on request; minimum €240 per booking",
       "Guests: 2 to 16 (larger groups, bespoke event)",
       "Included: market shopping, cooking in your home or villa, table service and clean-up",
       "Allergies: menus adapted to all 14 EU allergens; vegetarian, vegan and gluten-free options",
@@ -399,7 +408,7 @@
         "meta": "Sample client · Anniversary · 2 guests"
       },
       {
-        "text": "The Fire Menu on the terrace was the heart of the party. We'll be back.",
+        "text": "The Star Menu on the terrace was the heart of the party. We'll be back.",
         "meta": "Sample client · Birthday · 8 guests"
       },
       {
@@ -433,11 +442,11 @@
     "items": [
       {
         "q": "How much does a private chef in Barcelona cost?",
-        "a": "Between €65 and €120 per guest depending on the menu, VAT included, with a minimum of €240 per booking. The bespoke menu is quoted with you. There's no travel supplement in Barcelona city."
+        "a": "Between €100 and €180 per guest depending on the menu, VAT included, with a minimum of €240 per booking. The bespoke menu is quoted with you. There's no travel supplement in Barcelona city."
       },
       {
         "q": "What does the price include?",
-        "a": "Market shopping, cooking in your home, table service and a clean kitchen at the end. Wine pairing, welcome cocktail, tableware, waiter and cooking class are optional extras."
+        "a": "Market shopping, cooking in your home, bread and water, table service and a clean kitchen at the end. Wine pairing, welcome cocktail, tableware, waiter and cooking class are optional extras."
       },
       {
         "q": "Can you adapt the menu to allergies, intolerances or diets?",
@@ -497,9 +506,10 @@
     "hero": "Alex Maza lifting a steaming paella off the fire outdoors",
     "about.portrait": "Alex Maza, MaziXeff private chef, in a burgundy chef's jacket outdoors",
     "about.detail": "Detail: hands holding market produce (tomatoes, herbs, olive oil)",
-    "menu.mercado": "Creamy rice with clams",
-    "menu.brasa": "Griddled prawns",
-    "menu.autor": "Ceviche with mango and red onion",
+    "menu.temporada": "Creamy rice with clams",
+    "menu.experiencia": "Tartare with mango and red onion",
+    "menu.gastronomico": "Grilled prawns",
+    "menu.estrella": "Brothy seafood rice",
     "gallery.1": "Mountain-style paella with Ibérico presa",
     "gallery.2": "Horizontal video: charcoal flame and grill, slow motion",
     "gallery.3": "Brothy rice",
@@ -518,7 +528,7 @@
       },
       "meta": {
         "title": "Private chef in Sitges for villas and homes · MaziXeff",
-        "description": "Private chef in Sitges, Vilanova and the Garraf coast: market or fire-cooked dinner at your villa or holiday home from €65 pp, clean-up included."
+        "description": "Private chef in Sitges, Vilanova and the Garraf coast: live-cooked rice and seafood at your villa or holiday home from €100 pp, clean-up included."
       },
       "hero": {
         "kicker": "Private chef at home · Sitges and Garraf",
@@ -533,7 +543,7 @@
       },
       "meta": {
         "title": "Private chef on the Maresme coast · MaziXeff",
-        "description": "Private chef at home in Alella, El Masnou, Mataró and along the Maresme coast: garden, seafood and fire menus from €65 pp, service and clean-up included."
+        "description": "Private chef at home in Alella, El Masnou, Mataró and along the Maresme coast: garden and seafood menus from €100 pp, service and clean-up included."
       },
       "hero": {
         "kicker": "Private chef at home · Maresme coast",

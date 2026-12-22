@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Chef privado a domicilio en Barcelona · MaziXeff",
-    "description": "Chef privado a domicilio en Barcelona. Cocina saludable y gamberra: arroces, marisco y menús de mercado desde 65 €/pers. Compra y limpieza incluidas.",
+    "description": "Chef privado a domicilio en Barcelona. Cocina saludable y gamberra: arroces en vivo y marisco, desde 100 €/pers. Compra y limpieza incluidas.",
     "serviceName": "Chef privado a domicilio"
   },
   "ui": {
@@ -90,7 +90,7 @@
     "items": {
       "romantic": {
         "title": "Una cena para dos que no se olvide",
-        "text": "Aniversario, pedida o porque sí. Nueve pases, velas y nadie que os meta prisa."
+        "text": "Aniversario, pedida o porque sí. Arroz de carabinero, velas y nadie que os meta prisa."
       },
       "friends": {
         "title": "Amigos alrededor del fuego",
@@ -120,7 +120,7 @@
   },
   "menus": {
     "kicker": "Menús",
-    "title": "Tres menús y uno *a medida*",
+    "title": "Cuatro menús y uno *a medida*",
     "lead": "Precio por persona, IVA incluido. Todos se adaptan a alergias y dietas.",
     "filter": {
       "label": "Filtrar por dieta",
@@ -148,47 +148,56 @@
       "Compra en el mercado el mismo día",
       "Cocina en tu casa, con mis utensilios",
       "Servicio en mesa, pase a pase",
-      "Cocina limpia y basura fuera al terminar"
+      "Cocina limpia y basura fuera al terminar",
+      "Pan y agua incluidos"
     ],
     "allergens": "Información sobre los 14 alérgenos disponible para cada plato, conforme al Reglamento (UE) 1169/2011.",
     "items": {
-      "mercado": {
-        "name": "Menú Mercado",
-        "tagline": "Lo mejor del mercado esa misma mañana. La carta la decide el producto.",
+      "temporada": {
+        "name": "Menú de Temporada",
+        "tagline": "Cambia con cada estación: dos entrantes del momento, arroz hecho en vivo y postre de la casa.",
         "dishes": [
-          "Pan de payés, tomate de colgar y arbequina",
-          "Crema fría de temporada",
-          "Arroz meloso del día",
-          "Pescado de lonja a la llauna",
-          "Crema catalana quemada al momento"
+          "Dos entrantes con el producto de la estación",
+          "Arroz en vivo a elegir: del Mar, Carnívoro o de la Huerta",
+          "Postre de temporada",
+          "Primavera: ensalada primaveral con fresas, feta y aguacate; crema fría de espárragos blancos con salmón ahumado y burrata; Nube de fresa",
+          "Verano: ensalada playera con nectarina y burrata; zamburiñas con salsa de mango; Beso mediterráneo",
+          "Otoño: ensalada otoñal con calabaza, feta y granada; crujiente de carrillera con crema de boniato; Otoño dorado",
+          "Invierno: ensalada invernal con boniato asado y remolacha; carpaccio de gamba con emulsión cítrica; Naranja de invierno"
         ]
       },
-      "brasa": {
-        "name": "Menú Brasa",
-        "tagline": "Fuego vivo en tu terraza, platos al centro y olor a brasa hasta la sobremesa.",
+      "experiencia": {
+        "name": "Menú Experiencia",
+        "tagline": "Para compartir al centro, el arroz hecho en vivo delante de vosotros y un final dulce.",
         "dishes": [
-          "Gilda de la casa y vermut",
-          "Pulpo a la brasa con patata ahumada",
-          "Verduras al rescoldo",
-          "Presa ibérica o pescado entero al carbón",
-          "Patatas de la ceniza con alioli",
-          "Piña asada con helado de vainilla"
-        ],
-        "note": "Necesita terraza, jardín o barbacoa. Si no hay, lo cocino a la plancha."
+          "Ensalada de tomates de temporada con burrata cremosa, aceite de albahaca y AOVE",
+          "Pan de cristal con jamón ibérico",
+          "Tartar de atún con salsa japonesa, mango, aguacate y alga wakame",
+          "Arroz en vivo a elegir: del Mar, Carnívoro o de la Huerta",
+          "Cheesecake con coulis de fruta de la pasión y crumble crujiente"
+        ]
       },
-      "autor": {
-        "name": "Menú Autor",
-        "tagline": "Nueve pases, de la ostra al chocolate con sal: aquí es donde más me suelto.",
+      "gastronomico": {
+        "name": "Menú Gastronómico",
+        "tagline": "Producto de primera y Fuego Marino: el arroz de carabinero se hace en vivo, a la vista.",
         "dishes": [
-          "Aceituna, anchoa y piparra en un bocado",
-          "Coca crujiente de escalivada",
-          "Ostra con granizado de cava",
-          "Tartar de gamba roja con cítricos",
-          "Huevo a baja temperatura y setas",
-          "Pescado de lonja al pil-pil",
-          "Royal de cordero con su jugo",
-          "Prepostre de yogur y frutos rojos",
-          "Chocolate, aceite y sal"
+          "Carpaccio de calabacín, uvas confitadas, burrata, jamón ibérico, piñones tostados y aceite de albahaca",
+          "Steak tartar de la abuela en su yema umami",
+          "Pulpo durmiendo en su cama violeta, con aceite de pimentón de la Vera y allioli de azafrán",
+          "Fuego Marino, en vivo: arroz de carabinero y zamburiñas",
+          "El último capricho: Sacher tradicional"
+        ]
+      },
+      "estrella": {
+        "name": "Menú Estrella",
+        "tagline": "El menú grande de la casa para celebrarlo a lo grande, con arroz de bogavante en vivo.",
+        "dishes": [
+          "Aperitivo: hummus de remolacha con crudités",
+          "Alcachofa en esencia, confitada con jamón ibérico y foie rallado",
+          "Rojo del Mediterráneo: tosta de gamba roja marinada",
+          "Gofre pirata con pulled pork, queso ahumado, salsa de yema curada y kikos",
+          "Arroz de Poseidón, en vivo: arroz de bogavante",
+          "Pequeñas tentaciones: degustación de postres del día"
         ]
       },
       "medida": {
@@ -370,7 +379,7 @@
     "facts": [
       "Chef: Alex Maza, creador de MaziXeff. Cocina saludable y gamberra, de raíz tradicional",
       "Zona: Barcelona ciudad (sin suplemento), área metropolitana (+30 €), Maresme, Sitges y Garraf (+60 €); otras zonas, a consultar",
-      "Precio: menús de 65, 85 y 120 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €",
+      "Precio: menús de 100, 140 y 180 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €",
       "Comensales: de 2 a 16 (grupos mayores, evento a medida)",
       "Incluye: compra en el mercado, cocina en tu casa, servicio en mesa y limpieza",
       "Alergias: menús adaptados a los 14 alérgenos; opciones vegetariana, vegana y sin gluten",
@@ -399,7 +408,7 @@
         "meta": "Cliente de ejemplo · Aniversario · 2 pers."
       },
       {
-        "text": "El Menú Brasa en la terraza fue el centro de la fiesta. Repetiremos.",
+        "text": "El Menú Estrella en la terraza fue el centro de la fiesta. Repetiremos.",
         "meta": "Cliente de ejemplo · Cumpleaños · 8 pers."
       },
       {
@@ -433,11 +442,11 @@
     "items": [
       {
         "q": "¿Cuánto cuesta un chef privado a domicilio en Barcelona?",
-        "a": "Entre 65 y 120 € por persona según el menú, IVA incluido, con un mínimo de 240 € por servicio. El menú a medida se presupuesta contigo. En Barcelona ciudad no hay suplemento de desplazamiento."
+        "a": "Entre 100 y 180 € por persona según el menú, IVA incluido, con un mínimo de 240 € por servicio. El menú a medida se presupuesta contigo. En Barcelona ciudad no hay suplemento de desplazamiento."
       },
       {
         "q": "¿Qué incluye el precio?",
-        "a": "La compra en el mercado, la cocina en tu casa, el servicio en mesa y la cocina limpia al terminar. Maridaje, cóctel, vajilla, camarero y clase de cocina son extras opcionales."
+        "a": "La compra en el mercado, la cocina en tu casa, el pan y el agua, el servicio en mesa y la cocina limpia al terminar. Maridaje, cóctel, vajilla, camarero y clase de cocina son extras opcionales."
       },
       {
         "q": "¿Adaptas el menú a alergias, intolerancias o dietas?",
@@ -497,9 +506,10 @@
     "hero": "Alex Maza sacando del fuego una paella humeante al aire libre",
     "about.portrait": "Alex Maza, chef privado de MaziXeff, con chaqueta de cocina granate al aire libre",
     "about.detail": "Detalle: manos con producto del mercado (tomates, hierbas, aceite)",
-    "menu.mercado": "Arroz meloso con almejas",
-    "menu.brasa": "Gambas a la plancha",
-    "menu.autor": "Ceviche con mango y cebolla morada",
+    "menu.temporada": "Arroz meloso con almejas",
+    "menu.experiencia": "Tartar con mango y cebolla morada",
+    "menu.gastronomico": "Gambas a la plancha",
+    "menu.estrella": "Arroz caldoso de marisco",
     "gallery.1": "Arroz de montaña con presa ibérica en paella",
     "gallery.2": "Vídeo horizontal: llama del carbón y parrilla, cámara lenta",
     "gallery.3": "Arroz caldoso",
@@ -518,7 +528,7 @@
       },
       "meta": {
         "title": "Chef privado en Sitges y el Garraf, a domicilio · MaziXeff",
-        "description": "Chef privado a domicilio en Sitges, Vilanova y el Garraf: cena de mercado o brasa en tu casa o villa desde 65 €/pers., servicio y limpieza incluidos."
+        "description": "Chef privado a domicilio en Sitges, Vilanova y el Garraf: arroz en vivo y marisco en tu casa o villa desde 100 €/pers., servicio y limpieza incluidos."
       },
       "hero": {
         "kicker": "Chef privado a domicilio · Sitges y Garraf",
@@ -533,7 +543,7 @@
       },
       "meta": {
         "title": "Chef a domicilio en el Maresme · MaziXeff",
-        "description": "Chef privado a domicilio en Alella, El Masnou, Mataró y todo el Maresme: menús de huerta, mar y brasa desde 65 €/pers., servicio y limpieza incluidos."
+        "description": "Chef privado a domicilio en Alella, El Masnou, Mataró y todo el Maresme: menús de huerta y mar desde 100 €/pers., servicio y limpieza incluidos."
       },
       "hero": {
         "kicker": "Chef privado a domicilio · Maresme",

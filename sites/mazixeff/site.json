@@ -75,7 +75,7 @@
 
   "seo": {
     "ogImage": "media/fotos/og-mazixeff.jpg",
-    "priceRange": "65–120 €",
+    "priceRange": "100–180 €",
     "servesCuisine": ["Mediterránea", "Tradicional", "Arroces", "Marisco"],
     "includeRatingSchema": false,
     "googleBusinessUrl": "",
@@ -115,9 +115,10 @@
     "hero":           { "type": "video", "src": "media/video/alex-maza-paella-al-fuego.mp4", "poster": "media/video/alex-maza-paella-al-fuego.jpg", "width": 1080, "height": 1268, "ratio": "4/5", "focal": "top" },
     "about.portrait": { "type": "photo", "src": "media/fotos/alex-maza-chef-privado-retrato.jpg", "width": 1200, "height": 1075, "ratio": "4/5", "focal": "top" },
     "about.detail":   { "type": "photo", "src": "", "ratio": "1/1" },
-    "menu.mercado":   { "type": "photo", "src": "media/fotos/arroz-meloso-almejas.jpg", "width": 1080, "height": 812, "ratio": "4/3" },
-    "menu.brasa":     { "type": "photo", "src": "media/fotos/gambas-a-la-plancha.jpg", "width": 739, "height": 544, "ratio": "4/3" },
-    "menu.autor":     { "type": "photo", "src": "media/fotos/ceviche-mango-cebolla-morada.jpg", "width": 1200, "height": 1200, "ratio": "4/3" },
+    "menu.temporada":    { "type": "photo", "src": "media/fotos/arroz-meloso-almejas.jpg", "width": 1080, "height": 812, "ratio": "4/3" },
+    "menu.experiencia":  { "type": "photo", "src": "media/fotos/ceviche-mango-cebolla-morada.jpg", "width": 1200, "height": 1200, "ratio": "4/3" },
+    "menu.gastronomico": { "type": "photo", "src": "media/fotos/gambas-a-la-plancha.jpg", "width": 739, "height": 544, "ratio": "4/3" },
+    "menu.estrella":     { "type": "photo", "src": "media/fotos/arroz-caldoso.jpg", "width": 899, "height": 899, "ratio": "4/3" },
     "menu.medida":    { "type": "photo", "src": "media/fotos/buffet-evento-frente-al-mar.jpg", "width": 768, "height": 768, "ratio": "4/3" },
     "gallery.1":      { "type": "photo", "src": "media/fotos/arroz-de-montana-presa-iberica.jpg", "width": 960, "height": 1184, "ratio": "4/5", "span": "tall" },
     "gallery.2":      { "type": "video", "src": "", "poster": "", "ratio": "16/9", "span": "wide" },
@@ -131,9 +132,10 @@
   },
 
   "menus": [
-    { "id": "mercado", "pricePerGuest": 65, "minGuests": 2, "courses": 5, "diet": ["vegetarianOption", "veganOption", "glutenFreeOption"] },
-    { "id": "brasa", "pricePerGuest": 85, "minGuests": 4, "courses": 6, "diet": ["glutenFreeOption"], "featured": true },
-    { "id": "autor", "pricePerGuest": 120, "minGuests": 2, "courses": 9, "diet": ["glutenFreeOption"] },
+    { "id": "temporada", "pricePerGuest": 100, "minGuests": 2, "courses": null, "diet": ["vegetarianOption", "glutenFreeOption"] },
+    { "id": "experiencia", "pricePerGuest": 100, "minGuests": 2, "courses": 5, "diet": ["vegetarianOption", "glutenFreeOption"] },
+    { "id": "gastronomico", "pricePerGuest": 140, "minGuests": 2, "courses": 5, "diet": ["glutenFreeOption"], "featured": true },
+    { "id": "estrella", "pricePerGuest": 180, "minGuests": 4, "courses": 6, "diet": ["glutenFreeOption"] },
     { "id": "medida", "pricePerGuest": null, "minGuests": 2, "courses": null, "diet": ["vegetarianOption", "veganOption", "glutenFreeOption"] }
   ],
 
@@ -157,7 +159,7 @@
     "minGuests": 2,
     "quoteMaxGuests": 16,
     "defaultGuests": 4,
-    "defaultMenu": "brasa",
+    "defaultMenu": "gastronomico",
     "minimumSpend": 240,
     "vatIncluded": true,
     "waiterRecommendedFrom": 10,
@@ -166,13 +168,13 @@
   },
 
   "occasions": [
-    { "id": "romantic", "icon": "heart", "menu": "autor", "guests": 2 },
-    { "id": "friends", "icon": "users", "menu": "brasa", "guests": 8 },
-    { "id": "family", "icon": "home", "menu": "mercado", "guests": 6 },
+    { "id": "romantic", "icon": "heart", "menu": "gastronomico", "guests": 2 },
+    { "id": "friends", "icon": "users", "menu": "experiencia", "guests": 8 },
+    { "id": "family", "icon": "home", "menu": "temporada", "guests": 6 },
     { "id": "corporate", "icon": "briefcase", "menu": "medida", "guests": 10, "landing": "empresas" },
-    { "id": "villa", "icon": "sun", "menu": "mercado", "guests": 8 },
-    { "id": "class", "icon": "chef", "menu": "mercado", "guests": 4 },
-    { "id": "gift", "icon": "gift", "menu": "autor", "guests": 2 }
+    { "id": "villa", "icon": "sun", "menu": "estrella", "guests": 8 },
+    { "id": "class", "icon": "chef", "menu": "experiencia", "guests": 4 },
+    { "id": "gift", "icon": "gift", "menu": "gastronomico", "guests": 2 }
   ],
 
   "stats": [

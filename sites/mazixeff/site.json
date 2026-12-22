@@ -84,7 +84,7 @@
     "llmsTxt": true
   },
 
-  "campaign": { "enabled": true, "until": "2027-01-06", "template": "campaign" },
+  "campaign": { "enabled": false, "until": "2027-01-06", "template": "campaign" },
 
   "analytics": { "provider": "none", "domain": "", "src": "" },
 

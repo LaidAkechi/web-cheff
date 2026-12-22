@@ -33,10 +33,12 @@ function heroCtx(today, campaign = site.campaign) {
 }
 
 test('hero: la campaña sale con data-until mientras está vigente y desaparece al caducar', () => {
-  const on = String(renderHero(heroCtx('2026-12-21')));
+  // Prueba el mecanismo aunque la campaña real del sitio esté apagada.
+  const active = { ...site.campaign, enabled: true };
+  const on = String(renderHero(heroCtx('2026-12-21', active)));
   assert.match(on, /class="hero-campaign" data-until="2027-01-06"/);
   assert.match(on, /data-wa="campaign"/);
-  assert.doesNotMatch(String(renderHero(heroCtx('2027-01-07'))), /hero-campaign/);
+  assert.doesNotMatch(String(renderHero(heroCtx('2027-01-07', active))), /hero-campaign/);
   assert.doesNotMatch(String(renderHero(heroCtx('2026-12-21', { ...site.campaign, enabled: false }))), /hero-campaign/);
 });
 

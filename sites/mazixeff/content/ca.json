@@ -121,7 +121,7 @@
   "menus": {
     "kicker": "Menús",
     "title": "Quatre menús i un *a mida*",
-    "lead": "Preu per persona, IVA inclòs. Tots s'adapten a al·lèrgies i dietes.",
+    "lead": "Preu per persona, IVA inclòs. Al·lèrgies o una dieta especial? Digues-m'ho en reservar.",
     "filter": {
       "label": "Filtra per dieta",
       "all": "Tots",
@@ -382,7 +382,7 @@
       "Preu: menús de 100, 140 i 180 € per persona, IVA inclòs; menú a mida, a consultar; mínim per servei de 240 €",
       "Comensals: de 2 a 16 (grups més grans, esdeveniment a mida)",
       "Inclou: compra al mercat, cuina a casa teva, servei a taula i neteja",
-      "Al·lèrgies: menús adaptats als 14 al·lèrgens; opcions vegetariana, vegana i sense gluten",
+      "Al·lèrgies i dietes: es revisen plat a plat en reservar; per a dieta vegetariana, vegana o sense gluten, menú a mida",
       "Idiomes: català, castellà i anglès",
       "Reserva: per WhatsApp, amb un mínim de 3 dies d'antelació i paga i senyal del 30 % en confirmar"
     ],
@@ -450,7 +450,7 @@
       },
       {
         "q": "Adaptes el menú a al·lèrgies, intoleràncies o dietes?",
-        "a": "Sí. Tots els menús s'adapten als 14 al·lèrgens i hi ha opcions vegetarianes, veganes i sense gluten. Digues-m'ho en reservar i ho tinc en compte des de la compra. La informació d'al·lèrgens de cada plat està disponible a petició."
+        "a": "Digues-m'ho en reservar i ho revisem plat a plat des de la compra. Els menús de la carta porten peix, marisc o carn, i diversos plats porten gluten, així que per a una dieta vegetariana, vegana o sense gluten en parlem i preparem un menú a mida. La informació d'al·lèrgens de cada plat està disponible a petició."
       },
       {
         "q": "A quines zones et desplaces?",
@@ -507,15 +507,15 @@
     "about.portrait": "Alex Maza, xef privat de MaziXeff, amb jaqueta de cuina granat a l'aire lliure",
     "about.detail": "Detall: mans amb producte del mercat (tomàquets, herbes, oli)",
     "menu.temporada": "Arròs melós amb cloïsses",
-    "menu.experiencia": "Tàrtar amb mango i ceba morada",
-    "menu.gastronomico": "Gambes a la planxa",
+    "menu.experiencia": "Tàrtar de tonyina amb alvocat i alga wakame",
+    "menu.gastronomico": "Mariscada amb gamba vermella, escamarlans i vieires",
     "menu.estrella": "Arròs caldós de marisc",
     "gallery.1": "Arròs de muntanya amb presa ibèrica a la paella",
     "gallery.2": "Vídeo horitzontal: flama del carbó i graella, càmera lenta",
-    "gallery.3": "Arròs caldós",
+    "gallery.3": "Ceviche amb mango i ceba morada",
     "gallery.4": "Risotto amb pernil ibèric",
     "gallery.5": "Calamars farcits amb salsa i brots",
-    "gallery.6": "Mariscada amb gamba vermella, escamarlans i vieires",
+    "gallery.6": "Gambes a la planxa",
     "gallery.7": "Porció de pastís de formatge",
     "reviews.video": "Videoressenya vertical d'un client real, 20–30 s, amb subtítols",
     "contact.bg": "Arròs amb carn emplatat",

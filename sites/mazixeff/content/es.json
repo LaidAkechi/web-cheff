@@ -121,7 +121,7 @@
   "menus": {
     "kicker": "Menús",
     "title": "Cuatro menús y uno *a medida*",
-    "lead": "Precio por persona, IVA incluido. Todos se adaptan a alergias y dietas.",
+    "lead": "Precio por persona, IVA incluido. ¿Alergias o una dieta especial? Dímelo al reservar.",
     "filter": {
       "label": "Filtrar por dieta",
       "all": "Todos",
@@ -382,7 +382,7 @@
       "Precio: menús de 100, 140 y 180 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €",
       "Comensales: de 2 a 16 (grupos mayores, evento a medida)",
       "Incluye: compra en el mercado, cocina en tu casa, servicio en mesa y limpieza",
-      "Alergias: menús adaptados a los 14 alérgenos; opciones vegetariana, vegana y sin gluten",
+      "Alergias y dietas: se revisan plato a plato al reservar; para dieta vegetariana, vegana o sin gluten, menú a medida",
       "Idiomas: castellano, catalán e inglés",
       "Reserva: por WhatsApp, con al menos 3 días de antelación y señal del 30 % al confirmar"
     ],
@@ -450,7 +450,7 @@
       },
       {
         "q": "¿Adaptas el menú a alergias, intolerancias o dietas?",
-        "a": "Sí. Todos los menús se adaptan a los 14 alérgenos y hay opciones vegetarianas, veganas y sin gluten. Dímelo al reservar y lo tengo en cuenta desde la compra. La información de alérgenos de cada plato está disponible a petición."
+        "a": "Dímelo al reservar y lo revisamos plato a plato desde la compra. Los menús de la carta llevan pescado, marisco o carne, y varios platos llevan gluten, así que para una dieta vegetariana, vegana o sin gluten lo hablamos y preparamos un menú a medida. La información de alérgenos de cada plato está disponible a petición."
       },
       {
         "q": "¿A qué zonas te desplazas?",
@@ -507,15 +507,15 @@
     "about.portrait": "Alex Maza, chef privado de MaziXeff, con chaqueta de cocina granate al aire libre",
     "about.detail": "Detalle: manos con producto del mercado (tomates, hierbas, aceite)",
     "menu.temporada": "Arroz meloso con almejas",
-    "menu.experiencia": "Tartar con mango y cebolla morada",
-    "menu.gastronomico": "Gambas a la plancha",
+    "menu.experiencia": "Tartar de atún con aguacate y alga wakame",
+    "menu.gastronomico": "Mariscada con gamba roja, cigalas y vieiras",
     "menu.estrella": "Arroz caldoso de marisco",
     "gallery.1": "Arroz de montaña con presa ibérica en paella",
     "gallery.2": "Vídeo horizontal: llama del carbón y parrilla, cámara lenta",
-    "gallery.3": "Arroz caldoso",
+    "gallery.3": "Ceviche con mango y cebolla morada",
     "gallery.4": "Risotto con jamón ibérico",
     "gallery.5": "Calamares rellenos con salsa y brotes",
-    "gallery.6": "Mariscada con gamba roja, cigalas y vieiras",
+    "gallery.6": "Gambas a la plancha",
     "gallery.7": "Porción de tarta de queso",
     "reviews.video": "Videorreseña vertical de un cliente real, 20–30 s, con subtítulos",
     "contact.bg": "Arroz con carne emplatado",

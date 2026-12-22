@@ -121,7 +121,7 @@
   "menus": {
     "kicker": "Menus",
     "title": "Four menus and one *bespoke*",
-    "lead": "Prices per guest, VAT included. Every menu adapts to allergies and diets.",
+    "lead": "Prices per guest, VAT included. Allergies or a special diet? Tell me when you book.",
     "filter": {
       "label": "Filter by diet",
       "all": "All",
@@ -382,7 +382,7 @@
       "Price: set menus at €100, €140 and €180 per guest, VAT included; bespoke menu on request; minimum €240 per booking",
       "Guests: 2 to 16 (larger groups, bespoke event)",
       "Included: market shopping, cooking in your home or villa, table service and clean-up",
-      "Allergies: menus adapted to all 14 EU allergens; vegetarian, vegan and gluten-free options",
+      "Allergies and diets: checked dish by dish when you book; for vegetarian, vegan or gluten-free diets, a bespoke menu",
       "Languages: English, Spanish and Catalan",
       "Booking: on WhatsApp, at least 3 days ahead, with a 30% deposit on confirmation"
     ],
@@ -450,7 +450,7 @@
       },
       {
         "q": "Can you adapt the menu to allergies, intolerances or diets?",
-        "a": "Yes. Every menu adapts to the 14 EU allergens, with vegetarian, vegan and gluten-free options. Tell me when you book and I plan for it from the shopping onwards. Allergen information for each dish is available on request."
+        "a": "Tell me when you book and we go through it dish by dish, from the shopping onwards. The set menus include fish, seafood or meat, and several dishes contain gluten, so for a vegetarian, vegan or gluten-free diet we talk it through and put together a bespoke menu. Allergen information for each dish is available on request."
       },
       {
         "q": "Which areas do you cover?",
@@ -507,15 +507,15 @@
     "about.portrait": "Alex Maza, MaziXeff private chef, in a burgundy chef's jacket outdoors",
     "about.detail": "Detail: hands holding market produce (tomatoes, herbs, olive oil)",
     "menu.temporada": "Creamy rice with clams",
-    "menu.experiencia": "Tartare with mango and red onion",
-    "menu.gastronomico": "Grilled prawns",
+    "menu.experiencia": "Tuna tartare with avocado and wakame",
+    "menu.gastronomico": "Seafood platter with red prawns, langoustines and scallops",
     "menu.estrella": "Brothy seafood rice",
     "gallery.1": "Mountain-style paella with Ibérico presa",
     "gallery.2": "Horizontal video: charcoal flame and grill, slow motion",
-    "gallery.3": "Brothy rice",
+    "gallery.3": "Ceviche with mango and red onion",
     "gallery.4": "Risotto with Iberian ham",
     "gallery.5": "Stuffed squid with sauce and microgreens",
-    "gallery.6": "Seafood platter with red prawns, langoustines and scallops",
+    "gallery.6": "Grilled prawns",
     "gallery.7": "Slice of cheesecake",
     "reviews.video": "Vertical video review from a real client, 20–30 s, with subtitles",
     "contact.bg": "Plated rice with meat",

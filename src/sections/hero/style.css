@@ -141,6 +141,22 @@
     .hero-copy { padding-top: 5.5rem; }
   }
   @media (max-width: 59.99em) {
+    /* Móvil y tablet: el texto ocupa todo el ancho, así que el vídeo va en una franja propia arriba
+       (se funde con el fondo por abajo) y el texto empieza debajo: el vídeo se ve, no queda tapado. */
+    .s-hero:has(.hero-bg) {
+      --hero-band: clamp(11rem, min(62vw, 42svh), 26rem);
+      align-items: start;
+      min-height: 0;
+      padding-top: calc(var(--header-h) + var(--hero-band) - 2.5rem);
+    }
+    .s-hero:has(.hero-bg) .hero-copy { padding-top: 0; }
+    .s-hero:has(.hero-bg) .video-toggle { top: calc(var(--header-h) + var(--hero-band) - 6rem); bottom: auto; }
+    .hero-media:has(.hero-bg) { inset: 0 0 auto; height: calc(var(--header-h) + var(--hero-band)); }
+    .hero-media:has(.hero-bg)::after {
+      background:
+        linear-gradient(to bottom, color-mix(in oklab, var(--c-bg) 55%, transparent), transparent 28%),
+        linear-gradient(to top, var(--c-bg) 3%, color-mix(in oklab, var(--c-bg) 55%, transparent) 30%, transparent 62%);
+    }
     /* Placeholder en móvil: solo la cinta, arriba a la izquierda, en la franja libre junto al sello
        (la pista sigue en el aria-label). z-index 1: por encima de la veladura, por debajo del texto. */
     .hero-media .ph { z-index: 1; place-content: start start; justify-items: start; padding: calc(var(--header-h) + .75rem) calc(var(--gutter) + 7rem) 0 var(--gutter); }

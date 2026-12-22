@@ -135,6 +135,7 @@ define('fab', (fab) => {
 // src/client/modules/video.js
 define('video', (btn, ctx) => {
   const v = btn.parentElement.querySelector('video[data-autoplay]');
+  v.muted = true; // iOS/Android solo permiten autoplay si la propiedad (no solo el atributo) está en silencio
   const set = (paused) => {
     btn.setAttribute('aria-pressed', String(paused));
     if (paused) v.pause();

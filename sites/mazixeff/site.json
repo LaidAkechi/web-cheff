@@ -112,7 +112,7 @@
   ],
 
   "media": {
-    "hero":           { "type": "photo", "src": "media/fotos/alex-maza-chef-privado-emplatando.jpg", "width": 1148, "height": 1148, "ratio": "16/9", "focal": "top" },
+    "hero":           { "type": "video", "src": "media/video/alex-maza-paella-al-fuego.mp4", "poster": "media/video/alex-maza-paella-al-fuego.jpg", "width": 1080, "height": 1268, "ratio": "4/5", "focal": "top" },
     "about.portrait": { "type": "photo", "src": "media/fotos/alex-maza-chef-privado-retrato.jpg", "width": 1200, "height": 1075, "ratio": "4/5", "focal": "top" },
     "about.detail":   { "type": "photo", "src": "", "ratio": "1/1" },
     "menu.mercado":   { "type": "photo", "src": "media/fotos/arroz-meloso-almejas.jpg", "width": 1080, "height": 812, "ratio": "4/3" },

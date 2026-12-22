@@ -19,7 +19,7 @@ function seal(ctx) {
       <circle class="seal-ring seal-ring-in" cx="100" cy="100" r="60"/>
       <g class="seal-spin"><text class="seal-text"><textPath href="#seal-path" textLength="486" lengthAdjust="spacing">${text}</textPath></text></g>
     </svg>
-    <span class="seal-core">${icon('flame')}${year ? html`<span class="seal-year">${year}</span>` : ''}</span>
+    <span class="seal-core">${icon('cloche')}${year ? html`<span class="seal-year">${year}</span>` : ''}</span>
   </div>`;
 }
 

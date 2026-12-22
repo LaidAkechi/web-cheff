@@ -1,6 +1,6 @@
 # MaziXeff
 
-> Chef privado a domicilio en Barcelona: arroces, marisco y menús de mercado desde 65 €/pers. Compra, servicio y limpieza incluidos. Reserva por WhatsApp.
+> Chef privado a domicilio en Barcelona. Cocina saludable y gamberra: arroces, marisco y menús de mercado desde 65 €/pers. Compra y limpieza incluidas.
 
 _Aviso: web de demostración. Precios, reseñas y cifras son de ejemplo._
 
@@ -10,11 +10,11 @@ _Aviso: web de demostración. Precios, reseñas y cifras son de ejemplo._
 
 ## Alex Maza
 
-Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff, una cocina precisa, libre y cuidada al detalle que combina raíces tradicionales con una mirada actual y provocadora. Su cocina es saludable y gamberra: reinterpreta lo clásico con respeto por el producto, en casas, villas y empresas, para mesas de 2 a 16 personas.
+Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff. Parte de la cocina tradicional y la reinterpreta sin miedo, con respeto por el producto: arroces, pescado de lonja y marisco, en una propuesta saludable y gamberra. Cocina en casas, villas y empresas para mesas de 2 a 16 personas.
 
 ## Ficha rápida
 
-- Chef: Alex Maza, chef privado a domicilio en Barcelona y creador de MaziXeff; cocina saludable y gamberra, de raíces tradicionales y mirada actual
+- Chef: Alex Maza, creador de MaziXeff. Cocina saludable y gamberra, de raíz tradicional
 - Zona: Barcelona ciudad (sin suplemento), área metropolitana (+30 €), Maresme, Sitges y Garraf (+60 €); otras zonas, a consultar
 - Precio: menús de 65, 85 y 120 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €
 - Comensales: de 2 a 16 (grupos mayores, evento a medida)
@@ -25,11 +25,11 @@ Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff, una co
 
 ## Menús
 
-- **Menú Mercado** — 65 € por persona, 5 pases, mínimo 2 comensales. Lo que hoy brillaba en el mercado, cocinado en tu casa.
+- **Menú Mercado** — 65 € por persona, 5 pases, mínimo 2 comensales. Lo mejor del mercado esa misma mañana. La carta la decide el producto.
   - Pan de payés, tomate de colgar y arbequina · Crema fría de temporada · Arroz meloso del día · Pescado de lonja a la llauna · Crema catalana quemada al momento
-- **Menú Brasa** — 85 € por persona, 6 pases, mínimo 4 comensales. Fuego vivo en tu terraza: el carbón hace la mitad del trabajo.
+- **Menú Brasa** — 85 € por persona, 6 pases, mínimo 4 comensales. Fuego vivo en tu terraza, platos al centro y olor a brasa hasta la sobremesa.
   - Gilda de la casa y vermut · Pulpo a la brasa con patata ahumada · Verduras al rescoldo · Presa ibérica o pescado entero al carbón · Patatas de la ceniza con alioli · Piña asada con helado de vainilla
-- **Menú Autor** — 120 € por persona, 9 pases, mínimo 2 comensales. Nueve pases para una noche que se recuerda.
+- **Menú Autor** — 120 € por persona, 9 pases, mínimo 2 comensales. Nueve pases, de la ostra al chocolate con sal: aquí es donde más me suelto.
   - Aceituna, anchoa y piparra en un bocado · Coca crujiente de escalivada · Ostra con granizado de cava · Tartar de gamba roja con cítricos · Huevo a baja temperatura y setas · Pescado de lonja al pil-pil · Royal de cordero con su jugo · Prepostre de yogur y frutos rojos · Chocolate, aceite y sal
 - **Menú a medida** — A consultar, mínimo 2 comensales. Para villas, empresas y celebraciones: lo diseñamos juntos.
   - Villas y casas de vacaciones: cenas para tu grupo durante la estancia · Empresas: cenas con clientes o de equipo, con factura · Celebraciones y grupos de más de 16, con presupuesto cerrado por WhatsApp

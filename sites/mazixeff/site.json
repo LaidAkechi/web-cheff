@@ -36,7 +36,7 @@
   ],
 
   "theme": {
-    "defaultMode": "light",
+    "defaultMode": "dark",
     "tokens": {
       "dark": {
         "--c-bg": "#0E1620",

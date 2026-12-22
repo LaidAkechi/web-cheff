@@ -29,6 +29,8 @@ const PAIRS = [
   ['--c-accent-2', '--c-surface'],
   ['--c-olive', '--c-bg'],
   ['--c-olive', '--c-surface'],
+  ['--c-paper-ink', '--c-paper'],
+  ['--c-tape-ink', '--c-tape'],
 ];
 
 test('fórmula WCAG: casos conocidos', () => {
@@ -65,9 +67,9 @@ for (const mode of ['dark', 'light']) {
   });
 }
 
-test('colores fijos del CSS (ticket y cinta) ≥ 4.5:1', () => {
-  assert.ok(contrast('#1E1A16', '#F4EEE3') >= 4.5); // tinta del ticket sobre papel (oscuro)
-  assert.ok(contrast('#1E1A16', '#FFFDF8') >= 4.5); // papel (claro)
-  assert.ok(contrast('#B4441A', '#F4EEE3') >= 3); // icono de acento en el ticket (no texto)
-  assert.ok(contrast('#2A231C', '#E7D7B4') >= 4.5); // cinta de carrocero
-});
+for (const mode of ['dark', 'light']) {
+  test(`tokens ${mode}: icono de acento del ticket (--c-paper-accent) ≥ 3:1 sobre el papel`, () => {
+    const t = site.theme.tokens[mode];
+    assert.ok(contrast(t['--c-paper-accent'], t['--c-paper']) >= 3);
+  });
+}

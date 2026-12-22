@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Xef a domicili a Barcelona · MaziXeff",
-    "description": "Xef privat a domicili a Barcelona: arrossos, marisc i menús de mercat des de 65 €/pers., amb compra, servei i neteja inclosos. Reserva per WhatsApp.",
+    "description": "Xef privat a domicili a Barcelona. Cuina saludable i trapella: arrossos, marisc i menús de mercat des de 65 €/pers. Compra i neteja incloses.",
     "serviceName": "Xef a domicili"
   },
   "ui": {
@@ -52,8 +52,8 @@
   },
   "hero": {
     "kicker": "Xef privat a domicili · Barcelona",
-    "title": "Xef a domicili a Barcelona. *Casa teva és el restaurant.*",
-    "lead": "L'Alex Maza cuina a cases, vil·les i empreses per a grups de 2 a 16 persones. Cuina saludable i trapella, servei a taula i la teva cuina, impecable quan se'n va.",
+    "title": "Xef privat a Barcelona. *Cuina saludable i trapella.*",
+    "lead": "L'Alex Maza compra al mercat, cuina a casa teva i serveix plat a plat, per a taules de 2 a 16 a cases, vil·les i empreses. Quan se'n va, la cuina queda endreçada.",
     "fromLabel": "Des de",
     "fromUnit": "per persona · IVA inclòs",
     "rating": "{rating} · {count} ressenyes a {source}",
@@ -154,7 +154,7 @@
     "items": {
       "mercado": {
         "name": "Menú Mercat",
-        "tagline": "El que avui lluïa al mercat, cuinat a casa teva.",
+        "tagline": "El millor del mercat aquell mateix matí. La carta la decideix el producte.",
         "dishes": [
           "Pa de pagès, tomàquet de penjar i arbequina",
           "Crema freda de temporada",
@@ -165,7 +165,7 @@
       },
       "brasa": {
         "name": "Menú Brasa",
-        "tagline": "Foc viu a la teva terrassa: el carbó fa la meitat de la feina.",
+        "tagline": "Foc viu a la teva terrassa, plats al mig i olor de brasa fins a la sobretaula.",
         "dishes": [
           "Gilda de la casa i vermut",
           "Pop a la brasa amb patata fumada",
@@ -178,7 +178,7 @@
       },
       "autor": {
         "name": "Menú Autor",
-        "tagline": "Nou passis per a una nit que es recorda.",
+        "tagline": "Nou passis, de l'ostra a la xocolata amb sal: aquí és on més em deixo anar.",
         "dishes": [
           "Oliva, anxova i piparra en un mos",
           "Coca cruixent d'escalivada",
@@ -206,7 +206,7 @@
   "journey": {
     "kicker": "La vetllada",
     "title": "Del mercat a la *sobretaula*",
-    "lead": "Una nit amb MaziXeff, hora a hora. Tu només gaudeixes.",
+    "lead": "Així va una nit amb MaziXeff, hora a hora. De la compra a l'última copa, me n'encarrego jo.",
     "steps": [
       {
         "time": "18:30",
@@ -358,17 +358,17 @@
   },
   "about": {
     "kicker": "El xef",
-    "title": "Alex Maza, *cuina saludable i trapella*",
-    "lead": "Arrels tradicionals, mirada actual i provocadora.",
+    "title": "Alex Maza: *el clàssic, sense por*",
+    "lead": "Cuino des de la tradició, però sense demanar-li permís.",
     "body": [
-      "MaziXeff és el nom amb què dono vida a una cuina precisa, lliure i cuidada al detall. Amb una base sòlida en la tradició, però sense etiquetes: el clàssic es reinterpreta sense por, amb respecte pel producte i ganes de sorprendre.",
-      "És per a qui busca una experiència honesta, sense floritures i amb caràcter propi, a casa seva."
+      "MaziXeff és el nom de la meva manera de cuinar: precisa, lliure i molt pendent del detall. Parteixo de plats que tothom coneix —un arròs, un peix de llotja, una crema catalana— i els reinterpreto sense tocar el que el producte ja fa bé.",
+      "Saludable, perquè el producte mana i no s'ha d'amagar. Trapella, perquè un plat previsible m'avorreix. Res d'ornaments que no sumin: el que arriba a la teva taula hi és per alguna cosa."
     ],
     "quote": "Cada plat és una declaració d'intencions: tècnica, sabor i actitud.",
     "sign": "— Alex",
     "factsTitle": "Fitxa ràpida",
     "facts": [
-      "Xef: Alex Maza, xef privat a domicili a Barcelona i creador de MaziXeff; cuina saludable i trapella, d'arrels tradicionals i mirada actual",
+      "Xef: Alex Maza, creador de MaziXeff. Cuina saludable i trapella, d'arrel tradicional",
       "Zona: Barcelona ciutat (sense suplement), àrea metropolitana (+30 €), Maresme, Sitges i Garraf (+60 €); altres zones, a consultar",
       "Preu: menús de 65, 85 i 120 € per persona, IVA inclòs; menú a mida, a consultar; mínim per servei de 240 €",
       "Comensals: de 2 a 16 (grups més grans, esdeveniment a mida)",
@@ -377,7 +377,7 @@
       "Idiomes: català, castellà i anglès",
       "Reserva: per WhatsApp, amb un mínim de 3 dies d'antelació i paga i senyal del 30 % en confirmar"
     ],
-    "bio": "Alex Maza és xef privat a domicili a Barcelona i creador de MaziXeff, una cuina precisa, lliure i cuidada al detall que combina arrels tradicionals amb una mirada actual i provocadora. La seva cuina és saludable i trapella: reinterpreta el clàssic amb respecte pel producte, a cases, vil·les i empreses, per a taules de 2 a 16 persones.",
+    "bio": "Alex Maza és xef privat a domicili a Barcelona i creador de MaziXeff. Parteix de la cuina tradicional i la reinterpreta sense por, amb respecte pel producte: arrossos, peix de llotja i marisc, en una proposta saludable i trapella. Cuina a cases, vil·les i empreses per a taules de 2 a 16 persones.",
     "jobTitle": "Xef privat"
   },
   "reviews": {
@@ -411,7 +411,7 @@
   "gallery": {
     "kicker": "Galeria",
     "title": "Arrossos, mar i *taula*",
-    "lead": "Plats reals de l'Alex, tal com arriben a taula."
+    "lead": "De la paella al plat: arrossos a la llenya, marisc, ceviche i postres de serveis reals."
   },
   "area": {
     "kicker": "Zona de servei",
@@ -428,7 +428,7 @@
   "faq": {
     "kicker": "Preguntes freqüents",
     "title": "El que tothom *pregunta*",
-    "more": "No hi trobes el teu dubte? Pregunta-m'ho directament: et responc jo mateix.",
+    "more": "El teu dubte no hi és? Escriu-me i en parlem.",
     "ask": "Pregunta per WhatsApp",
     "items": [
       {
@@ -473,7 +473,7 @@
     "follow": "Segueix-me a les xarxes"
   },
   "footer": {
-    "tagline": "Alta cuina que s'encén a casa teva.",
+    "tagline": "Chef privé a Barcelona. Mercat, foc i sobretaula.",
     "demo": "Web de demostració · dades d'exemple",
     "napTitle": "Contacte",
     "hours": "Responc cada dia de 10:00 a 23:00",

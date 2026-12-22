@@ -25,7 +25,7 @@
   .zone-fee { color: var(--c-accent-2); font: 700 .85rem/1.6 var(--ff-mono); white-space: nowrap; }
 
   .area-map { width: 100%; height: auto; border: 1px solid var(--c-line); border-radius: var(--radius-lg); background: var(--c-surface); }
-  .area-map .sea { fill: color-mix(in oklab, var(--c-accent-2) 7%, var(--c-bg)); }
+  .area-map .sea { fill: color-mix(in oklab, var(--c-accent) 8%, var(--c-bg)); }
   .area-map .wave { fill: none; stroke: color-mix(in oklab, var(--c-text) 14%, transparent); stroke-width: 1; }
   .area-map .ring { fill: color-mix(in oklab, var(--c-accent) 9%, transparent); stroke: var(--c-accent); stroke-width: 1.5; stroke-dasharray: 4 5; }
   .area-map .ring-0 { fill: color-mix(in oklab, var(--c-accent) 26%, transparent); stroke-dasharray: none; }

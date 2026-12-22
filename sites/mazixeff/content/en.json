@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Private chef in Barcelona, at your home or villa · MaziXeff",
-    "description": "Private chef in Barcelona for homes, villas and holiday rentals: rice dishes, seafood and market menus from €65 pp, with shopping, service and clean-up.",
+    "description": "Private chef in Barcelona for homes and villas. Healthy, cheeky cooking: rice, seafood and market menus from €65 pp. Shopping and clean-up included.",
     "serviceName": "Private chef at home"
   },
   "ui": {
@@ -52,8 +52,8 @@
   },
   "hero": {
     "kicker": "Private chef at home · Barcelona",
-    "title": "Private chef in Barcelona. *Your home is the restaurant.*",
-    "lead": "Alex Maza cooks for homes, villas and companies, for groups of 2 to 16. Healthy cooking with attitude, table service and a spotless kitchen afterwards.",
+    "title": "Private chef in Barcelona. *Healthy, cheeky cooking.*",
+    "lead": "Alex Maza shops at the market, cooks in your kitchen and serves course by course, for tables of 2 to 16 in homes, villas and offices. When the evening ends, your kitchen is spotless.",
     "fromLabel": "From",
     "fromUnit": "per guest · VAT included",
     "rating": "{rating} · {count} reviews on {source}",
@@ -154,7 +154,7 @@
     "items": {
       "mercado": {
         "name": "Market Menu",
-        "tagline": "Whatever looked best at the market today, cooked in your home.",
+        "tagline": "The best of the market that same morning. The produce writes the menu.",
         "dishes": [
           "Catalan country bread, hanging tomatoes and Arbequina olive oil",
           "Chilled seasonal soup",
@@ -165,7 +165,7 @@
       },
       "brasa": {
         "name": "Fire Menu",
-        "tagline": "Live fire on your terrace: the charcoal does half the work.",
+        "tagline": "Live fire on your terrace, sharing plates and the smell of embers until dessert.",
         "dishes": [
           "House gilda and vermouth",
           "Chargrilled octopus with smoked potato",
@@ -178,7 +178,7 @@
       },
       "autor": {
         "name": "Signature Menu",
-        "tagline": "Nine courses for a night to remember.",
+        "tagline": "Nine courses, from oyster to chocolate and salt: this is where I let loose.",
         "dishes": [
           "Olive, anchovy and guindilla pepper in one bite",
           "Crisp coca flatbread with escalivada",
@@ -206,7 +206,7 @@
   "journey": {
     "kicker": "The evening",
     "title": "From the market to the *last glass*",
-    "lead": "An evening with MaziXeff, hour by hour. You just enjoy it.",
+    "lead": "This is how an evening with MaziXeff runs, hour by hour. From the shopping to the last glass, I handle it.",
     "steps": [
       {
         "time": "18:30",
@@ -358,17 +358,17 @@
   },
   "about": {
     "kicker": "The chef",
-    "title": "Alex Maza, *healthy cooking with attitude*",
-    "lead": "Traditional roots, a modern and provocative eye.",
+    "title": "Alex Maza: *the classics, fearlessly*",
+    "lead": "I cook from tradition, but I don't ask its permission.",
     "body": [
-      "MaziXeff is the name I cook under: precise, free-spirited food, crafted down to the last detail. Solid roots in tradition, but no labels: the classics reinvented fearlessly, with respect for the produce and a drive to surprise.",
-      "It's for anyone who wants an honest experience at their own table: no needless frills, plenty of character."
+      "MaziXeff is the name for the way I cook: precise, free and obsessed with detail. I start from dishes everyone knows (a rice, a market-fresh fish, a crema catalana) and rework them without touching what the produce already does well.",
+      "Healthy, because the produce leads and has nothing to hide. Cheeky, because a predictable dish bores me. No frills that don't earn their place: everything on your plate is there for a reason."
     ],
     "quote": "Every dish is a statement of intent: technique, flavour and attitude.",
     "sign": "— Alex",
     "factsTitle": "Quick facts",
     "facts": [
-      "Chef: Alex Maza, private chef in Barcelona and creator of MaziXeff; healthy cooking with attitude, traditional roots and a modern eye",
+      "Chef: Alex Maza, creator of MaziXeff. Healthy, cheeky cooking rooted in tradition",
       "Area: Barcelona city (no supplement), Greater Barcelona (+€30), Maresme, Sitges and Garraf (+€60); other areas on request",
       "Price: set menus at €65, €85 and €120 per guest, VAT included; bespoke menu on request; minimum €240 per booking",
       "Guests: 2 to 16 (larger groups, bespoke event)",
@@ -377,7 +377,7 @@
       "Languages: English, Spanish and Catalan",
       "Booking: on WhatsApp, at least 3 days ahead, with a 30% deposit on confirmation"
     ],
-    "bio": "Alex Maza is a private chef in Barcelona and the creator of MaziXeff: precise, free-spirited cooking that blends traditional roots with a modern, provocative eye. Healthy and full of attitude, it reinvents the classics with respect for the produce, in homes, villas and companies, for tables of 2 to 16 guests.",
+    "bio": "Alex Maza is a private chef in Barcelona and the creator of MaziXeff, which starts from traditional cooking and reworks it fearlessly, with respect for the produce: rice dishes, market fish and seafood, healthy and cheeky. Alex cooks in homes, villas and offices for tables of 2 to 16.",
     "jobTitle": "Private chef"
   },
   "reviews": {
@@ -411,7 +411,7 @@
   "gallery": {
     "kicker": "Gallery",
     "title": "Rice, seafood and the *table*",
-    "lead": "Real dishes by Alex, just as they reach the table."
+    "lead": "From pan to plate: wood-fired rice, seafood, ceviche and desserts from real services."
   },
   "area": {
     "kicker": "Service area",
@@ -428,7 +428,7 @@
   "faq": {
     "kicker": "FAQ",
     "title": "What everyone *asks*",
-    "more": "Can't find your question? Ask me directly: I answer every message myself.",
+    "more": "Can't find your question? Message me and we'll talk it through.",
     "ask": "Ask on WhatsApp",
     "items": [
       {
@@ -473,7 +473,7 @@
     "follow": "Follow me"
   },
   "footer": {
-    "tagline": "Fine dining, lit up in your home.",
+    "tagline": "Chef privé in Barcelona. Market, fire and long dinners.",
     "demo": "Demo website · example data",
     "napTitle": "Contact",
     "hours": "I reply every day from 10:00 to 23:00",

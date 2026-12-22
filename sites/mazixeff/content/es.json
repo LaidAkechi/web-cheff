@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Chef privado a domicilio en Barcelona · MaziXeff",
-    "description": "Chef privado a domicilio en Barcelona: arroces, marisco y menús de mercado desde 65 €/pers. Compra, servicio y limpieza incluidos. Reserva por WhatsApp.",
+    "description": "Chef privado a domicilio en Barcelona. Cocina saludable y gamberra: arroces, marisco y menús de mercado desde 65 €/pers. Compra y limpieza incluidas.",
     "serviceName": "Chef privado a domicilio"
   },
   "ui": {
@@ -52,8 +52,8 @@
   },
   "hero": {
     "kicker": "Chef privado a domicilio · Barcelona",
-    "title": "Chef privado en Barcelona. *Tu casa es el restaurante.*",
-    "lead": "Alex Maza cocina en casas, villas y empresas para grupos de 2 a 16 personas. Cocina saludable y gamberra, servicio en mesa y tu cocina, impecable cuando se va.",
+    "title": "Chef privado en Barcelona. *Cocina saludable y gamberra.*",
+    "lead": "Alex Maza compra en el mercado, cocina en tu casa y sirve pase a pase, para mesas de 2 a 16 en casas, villas y empresas. Cuando se va, tu cocina queda recogida.",
     "fromLabel": "Desde",
     "fromUnit": "por persona · IVA incluido",
     "rating": "{rating} · {count} reseñas en {source}",
@@ -154,7 +154,7 @@
     "items": {
       "mercado": {
         "name": "Menú Mercado",
-        "tagline": "Lo que hoy brillaba en el mercado, cocinado en tu casa.",
+        "tagline": "Lo mejor del mercado esa misma mañana. La carta la decide el producto.",
         "dishes": [
           "Pan de payés, tomate de colgar y arbequina",
           "Crema fría de temporada",
@@ -165,7 +165,7 @@
       },
       "brasa": {
         "name": "Menú Brasa",
-        "tagline": "Fuego vivo en tu terraza: el carbón hace la mitad del trabajo.",
+        "tagline": "Fuego vivo en tu terraza, platos al centro y olor a brasa hasta la sobremesa.",
         "dishes": [
           "Gilda de la casa y vermut",
           "Pulpo a la brasa con patata ahumada",
@@ -178,7 +178,7 @@
       },
       "autor": {
         "name": "Menú Autor",
-        "tagline": "Nueve pases para una noche que se recuerda.",
+        "tagline": "Nueve pases, de la ostra al chocolate con sal: aquí es donde más me suelto.",
         "dishes": [
           "Aceituna, anchoa y piparra en un bocado",
           "Coca crujiente de escalivada",
@@ -206,7 +206,7 @@
   "journey": {
     "kicker": "La velada",
     "title": "Del mercado a la *sobremesa*",
-    "lead": "Una noche con MaziXeff, hora a hora. Tú solo disfrutas.",
+    "lead": "Así va una noche con MaziXeff, hora a hora. De la compra a la última copa, me encargo yo.",
     "steps": [
       {
         "time": "18:30",
@@ -358,17 +358,17 @@
   },
   "about": {
     "kicker": "El chef",
-    "title": "Alex Maza, *cocina saludable y gamberra*",
-    "lead": "Raíces tradicionales, mirada actual y provocadora.",
+    "title": "Alex Maza: *lo clásico, sin miedo*",
+    "lead": "Cocino desde la tradición, pero sin pedirle permiso.",
     "body": [
-      "MaziXeff es el nombre bajo el que doy vida a una cocina precisa, libre y cuidada al detalle. Con una base sólida en la tradición, pero sin etiquetas: lo clásico se reinterpreta sin miedo, con respeto por el producto y ganas de sorprender.",
-      "Es para quien busca una experiencia honesta, sin adornos innecesarios y con carácter propio, en su propia mesa."
+      "MaziXeff es el nombre de mi manera de cocinar: precisa, libre y muy pendiente del detalle. Parto de platos que todo el mundo conoce —un arroz, un pescado de lonja, una crema catalana— y los reinterpreto sin tocar lo que el producto ya hace bien.",
+      "Saludable, porque el producto manda y no necesita esconderse. Gamberra, porque un plato previsible me aburre. Nada de adornos que no sumen: lo que llega a tu mesa está ahí por algo."
     ],
     "quote": "Cada plato es una declaración de intenciones: técnica, sabor y actitud.",
     "sign": "— Alex",
     "factsTitle": "Ficha rápida",
     "facts": [
-      "Chef: Alex Maza, chef privado a domicilio en Barcelona y creador de MaziXeff; cocina saludable y gamberra, de raíces tradicionales y mirada actual",
+      "Chef: Alex Maza, creador de MaziXeff. Cocina saludable y gamberra, de raíz tradicional",
       "Zona: Barcelona ciudad (sin suplemento), área metropolitana (+30 €), Maresme, Sitges y Garraf (+60 €); otras zonas, a consultar",
       "Precio: menús de 65, 85 y 120 € por persona, IVA incluido; menú a medida, a consultar; mínimo por servicio de 240 €",
       "Comensales: de 2 a 16 (grupos mayores, evento a medida)",
@@ -377,7 +377,7 @@
       "Idiomas: castellano, catalán e inglés",
       "Reserva: por WhatsApp, con al menos 3 días de antelación y señal del 30 % al confirmar"
     ],
-    "bio": "Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff, una cocina precisa, libre y cuidada al detalle que combina raíces tradicionales con una mirada actual y provocadora. Su cocina es saludable y gamberra: reinterpreta lo clásico con respeto por el producto, en casas, villas y empresas, para mesas de 2 a 16 personas.",
+    "bio": "Alex Maza es chef privado a domicilio en Barcelona y creador de MaziXeff. Parte de la cocina tradicional y la reinterpreta sin miedo, con respeto por el producto: arroces, pescado de lonja y marisco, en una propuesta saludable y gamberra. Cocina en casas, villas y empresas para mesas de 2 a 16 personas.",
     "jobTitle": "Chef privado"
   },
   "reviews": {
@@ -411,7 +411,7 @@
   "gallery": {
     "kicker": "Galería",
     "title": "Arroces, mar y *mesa*",
-    "lead": "Platos reales de Alex, tal como llegan a la mesa."
+    "lead": "De la paellera al plato: arroces a la leña, marisco, ceviche y postres de servicios reales."
   },
   "area": {
     "kicker": "Zona de servicio",
@@ -428,7 +428,7 @@
   "faq": {
     "kicker": "Preguntas frecuentes",
     "title": "Lo que todo el mundo *pregunta*",
-    "more": "¿No encuentras tu duda? Pregúntame directamente: te respondo yo mismo.",
+    "more": "¿Tu duda no está aquí? Escríbeme y lo hablamos.",
     "ask": "Preguntar por WhatsApp",
     "items": [
       {
@@ -473,7 +473,7 @@
     "follow": "Sígueme en redes"
   },
   "footer": {
-    "tagline": "Alta cocina que se enciende en tu casa.",
+    "tagline": "Chef privé en Barcelona. Mercado, fuego y sobremesa.",
     "demo": "Web de demostración · datos de ejemplo",
     "napTitle": "Contacto",
     "hours": "Respondo todos los días de 10:00 a 23:00",
